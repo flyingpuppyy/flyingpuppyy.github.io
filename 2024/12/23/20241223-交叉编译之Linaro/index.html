@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -236,53 +239,53 @@
 <p>一般来说，现在大部分软件都可以直接从主线下，他们直接就会支持ARM。但如果你要特定的新平台和新特性的支持，就可以从Linaro下。</p>
 <p>Linaro的解决方案现在主要聚焦在云解决方案，手机解决方案，边缘解决方案（现在叫雾解决方案，从原来的LNG，网络设备解决方案发展过来），IoT，AI等领域。</p>
 <p>Linaro另一个比较大的项目是96Board，主要工作是为ARM生态提供统一的开发板，让所有开发者“有ARM开发板可用”，最早提供的是海思的HiKey，现在已经成为Android AOSP项目的唯一的默认支持开发板。2018年香港的Linaro Connect上，<a class="link"   target="_blank" rel="noopener" href="http://xn--Linaro96Board-uw0yu4xc0qcg3h.ai" >Linaro宣布成立96Board.ai<i class="fas fa-external-link-alt"></i></a>，一口气推出3块聚焦inference的AI开发板，分别来自瑞芯微，海思和Xilinx。</p>
-<p>Linaro Connect是Linaro每年两次的开发者聚会，一次在欧洲或者美洲，一次在亚洲。每次会有数百人参加，但参会费用不低（2500刀一个人），有兴趣的也可以直接看Youtube上的会议视频，那个不要钱，会有很多ARM领域的最新进展和讨论。<br />
+<p>Linaro Connect是Linaro每年两次的开发者聚会，一次在欧洲或者美洲，一次在亚洲。每次会有数百人参加，但参会费用不低（2500刀一个人），有兴趣的也可以直接看Youtube上的会议视频，那个不要钱，会有很多ARM领域的最新进展和讨论。<br>
 ————————————————</p>
 <p>原文链接：<a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/qq_41076734/article/details/84940621" >https://blog.csdn.net/qq_41076734/article/details/84940621<i class="fas fa-external-link-alt"></i></a></p>
-<h1 id="文件的区别"><a class="markdownIt-Anchor" href="#文件的区别"></a> 文件的区别</h1>
+<h1>文件的区别</h1>
 <p>这几个文件是 Linaro 发布的与 AArch64 架构相关的交叉编译工具链和运行时环境。它们包含了为该平台构建和开发程序所需的不同组件。具体来说，每个文件的区别如下：</p>
-<h3 id="1-gcc-linaro-1221-202212-linux-manifesttxt"><a class="markdownIt-Anchor" href="#1-gcc-linaro-1221-202212-linux-manifesttxt"></a> 1. <strong>gcc-linaro-12.2.1-2022.12-linux-manifest.txt</strong></h3>
+<h3 id="1-gcc-linaro-12-2-1-2022-12-linux-manifest-txt">1. <strong>gcc-linaro-12.2.1-2022.12-linux-manifest.txt</strong></h3>
 <ul>
 <li><strong>类型</strong>: 文本文件</li>
 <li><strong>内容</strong>: 这是一个清单文件，列出 <code>gcc-linaro-12.2.1-2022.12</code> 工具链的所有组件及其版本。它包含了该工具链中的所有文件及其路径信息，通常用于查看工具链中包含的内容。</li>
 </ul>
-<h3 id="2-gcc-linaro-1221-202212-x86_64_aarch64-linux-gnutarxz"><a class="markdownIt-Anchor" href="#2-gcc-linaro-1221-202212-x86_64_aarch64-linux-gnutarxz"></a> 2. <strong>gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz</strong></h3>
+<h3 id="2-gcc-linaro-12-2-1-2022-12-x86-64-aarch64-linux-gnu-tar-xz">2. <strong>gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz</strong></h3>
 <ul>
 <li><strong>类型</strong>: 压缩文件（tar.xz）</li>
 <li><strong>内容</strong>: 这是 Linaro 发布的完整交叉编译工具链，包含用于开发 AArch64 架构程序的 GCC 编译器、库和相关工具。</li>
 <li><strong>用途</strong>: 安装并使用此工具链进行交叉编译，可以将程序从 x86_64 架构编译为 AArch64 架构。</li>
 </ul>
-<h3 id="3-gcc-linaro-1221-202212-x86_64_aarch64-linux-gnutarxzasc"><a class="markdownIt-Anchor" href="#3-gcc-linaro-1221-202212-x86_64_aarch64-linux-gnutarxzasc"></a> 3. <strong>gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz.asc</strong></h3>
+<h3 id="3-gcc-linaro-12-2-1-2022-12-x86-64-aarch64-linux-gnu-tar-xz-asc">3. <strong>gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz.asc</strong></h3>
 <ul>
 <li><strong>类型</strong>: ASCII 文件（签名文件）</li>
 <li><strong>内容</strong>: 这是 <code>gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz</code> 文件的 GPG 签名文件，用于验证下载的 <code>.tar.xz</code> 文件是否被篡改。</li>
 <li><strong>用途</strong>: 使用 GPG 公钥验证下载的工具链文件是否是官方发布，确保文件的完整性和来源的可信度。</li>
 </ul>
-<h3 id="4-runtime-gcc-linaro-1221-202212-aarch64-linux-gnutarxz"><a class="markdownIt-Anchor" href="#4-runtime-gcc-linaro-1221-202212-aarch64-linux-gnutarxz"></a> 4. <strong>runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz</strong></h3>
+<h3 id="4-runtime-gcc-linaro-12-2-1-2022-12-aarch64-linux-gnu-tar-xz">4. <strong>runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz</strong></h3>
 <ul>
 <li><strong>类型</strong>: 压缩文件（tar.xz）</li>
 <li><strong>内容</strong>: 这是 Linaro 发布的运行时环境，包含用于 AArch64 架构的运行时库，通常是为了支持 GCC 编译器生成的程序。它可能包含标准 C 库（如 glibc）以及其他运行时依赖项。</li>
 <li><strong>用途</strong>: 此包是运行时环境，确保编译后的程序可以在目标平台（AArch64）上正确运行。它提供了程序运行所需的必要库和依赖项。</li>
 </ul>
-<h3 id="5-runtime-gcc-linaro-1221-202212-aarch64-linux-gnutarxzasc"><a class="markdownIt-Anchor" href="#5-runtime-gcc-linaro-1221-202212-aarch64-linux-gnutarxzasc"></a> 5. <strong>runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz.asc</strong></h3>
+<h3 id="5-runtime-gcc-linaro-12-2-1-2022-12-aarch64-linux-gnu-tar-xz-asc">5. <strong>runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz.asc</strong></h3>
 <ul>
 <li><strong>类型</strong>: ASCII 文件（签名文件）</li>
 <li><strong>内容</strong>: 这是 <code>runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz</code> 文件的 GPG 签名文件，用于验证下载的运行时环境文件的完整性和来源。</li>
 <li><strong>用途</strong>: 用于确保下载的运行时环境包未被篡改。</li>
 </ul>
-<h3 id="6-sysroot-glibc-linaro-236-202212-aarch64-linux-gnutarxz"><a class="markdownIt-Anchor" href="#6-sysroot-glibc-linaro-236-202212-aarch64-linux-gnutarxz"></a> 6. <strong>sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz</strong></h3>
+<h3 id="6-sysroot-glibc-linaro-2-36-2022-12-aarch64-linux-gnu-tar-xz">6. <strong>sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz</strong></h3>
 <ul>
 <li><strong>类型</strong>: 压缩文件（tar.xz）</li>
 <li><strong>内容</strong>: 这是 Linaro 发布的 sysroot 包，包含用于 AArch64 架构的 glibc 系统根目录文件。它提供了一个用于交叉编译的完整环境，通常包含系统头文件、库文件和其他系统级资源。</li>
 <li><strong>用途</strong>: 用于交叉编译时提供一个完整的目标系统环境。sysroot 是一个必要的部分，它包含了目标架构的系统库和头文件，使得交叉编译器能够在构建过程中使用这些资源。</li>
 </ul>
-<h3 id="7-sysroot-glibc-linaro-236-202212-aarch64-linux-gnutarxzasc"><a class="markdownIt-Anchor" href="#7-sysroot-glibc-linaro-236-202212-aarch64-linux-gnutarxzasc"></a> 7. <strong>sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz.asc</strong></h3>
+<h3 id="7-sysroot-glibc-linaro-2-36-2022-12-aarch64-linux-gnu-tar-xz-asc">7. <strong>sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz.asc</strong></h3>
 <ul>
 <li><strong>类型</strong>: ASCII 文件（签名文件）</li>
 <li><strong>内容</strong>: 这是 <code>sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz</code> 文件的 GPG 签名文件，用于验证下载的 sysroot 包是否未被篡改。</li>
 <li><strong>用途</strong>: 确保 sysroot 包文件的完整性和来源的可信度。</li>
 </ul>
-<h3 id="总结"><a class="markdownIt-Anchor" href="#总结"></a> 总结</h3>
+<h3 id="总结">总结</h3>
 <ul>
 <li><strong>GCC 工具链（gcc-linaro-12.2.1-2022.12）</strong>: 这是交叉编译所需的工具链，包含编译器及其相关工具。</li>
 <li><strong>运行时环境（runtime-gcc-linaro-12.2.1-2022.12）</strong>: 包含运行时所需的库和依赖项，用于确保编译后的程序在目标平台上能够运行。</li>
@@ -441,7 +444,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%96%87%E4%BB%B6%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="nav-number">1.</span> <span class="nav-text"> 文件的区别</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-gcc-linaro-1221-202212-linux-manifesttxt"><span class="nav-number">1.0.1.</span> <span class="nav-text"> 1. gcc-linaro-12.2.1-2022.12-linux-manifest.txt</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-gcc-linaro-1221-202212-x86_64_aarch64-linux-gnutarxz"><span class="nav-number">1.0.2.</span> <span class="nav-text"> 2. gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-gcc-linaro-1221-202212-x86_64_aarch64-linux-gnutarxzasc"><span class="nav-number">1.0.3.</span> <span class="nav-text"> 3. gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-runtime-gcc-linaro-1221-202212-aarch64-linux-gnutarxz"><span class="nav-number">1.0.4.</span> <span class="nav-text"> 4. runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-runtime-gcc-linaro-1221-202212-aarch64-linux-gnutarxzasc"><span class="nav-number">1.0.5.</span> <span class="nav-text"> 5. runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#6-sysroot-glibc-linaro-236-202212-aarch64-linux-gnutarxz"><span class="nav-number">1.0.6.</span> <span class="nav-text"> 6. sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#7-sysroot-glibc-linaro-236-202212-aarch64-linux-gnutarxzasc"><span class="nav-number">1.0.7.</span> <span class="nav-text"> 7. sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">1.0.8.</span> <span class="nav-text"> 总结</span></a></li></ol></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">文件的区别</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-gcc-linaro-12-2-1-2022-12-linux-manifest-txt"><span class="nav-number">1.0.1.</span> <span class="nav-text">1. gcc-linaro-12.2.1-2022.12-linux-manifest.txt</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-gcc-linaro-12-2-1-2022-12-x86-64-aarch64-linux-gnu-tar-xz"><span class="nav-number">1.0.2.</span> <span class="nav-text">2. gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-gcc-linaro-12-2-1-2022-12-x86-64-aarch64-linux-gnu-tar-xz-asc"><span class="nav-number">1.0.3.</span> <span class="nav-text">3. gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-runtime-gcc-linaro-12-2-1-2022-12-aarch64-linux-gnu-tar-xz"><span class="nav-number">1.0.4.</span> <span class="nav-text">4. runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-runtime-gcc-linaro-12-2-1-2022-12-aarch64-linux-gnu-tar-xz-asc"><span class="nav-number">1.0.5.</span> <span class="nav-text">5. runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#6-sysroot-glibc-linaro-2-36-2022-12-aarch64-linux-gnu-tar-xz"><span class="nav-number">1.0.6.</span> <span class="nav-text">6. sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#7-sysroot-glibc-linaro-2-36-2022-12-aarch64-linux-gnu-tar-xz-asc"><span class="nav-number">1.0.7.</span> <span class="nav-text">7. sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">1.0.8.</span> <span class="nav-text">总结</span></a></li></ol></li></ol></li></ol>
     </div>
 </div>
 
@@ -594,7 +597,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%96%87%E4%BB%B6%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="nav-number">1.</span> <span class="nav-text"> 文件的区别</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-gcc-linaro-1221-202212-linux-manifesttxt"><span class="nav-number">1.0.1.</span> <span class="nav-text"> 1. gcc-linaro-12.2.1-2022.12-linux-manifest.txt</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-gcc-linaro-1221-202212-x86_64_aarch64-linux-gnutarxz"><span class="nav-number">1.0.2.</span> <span class="nav-text"> 2. gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-gcc-linaro-1221-202212-x86_64_aarch64-linux-gnutarxzasc"><span class="nav-number">1.0.3.</span> <span class="nav-text"> 3. gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-runtime-gcc-linaro-1221-202212-aarch64-linux-gnutarxz"><span class="nav-number">1.0.4.</span> <span class="nav-text"> 4. runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-runtime-gcc-linaro-1221-202212-aarch64-linux-gnutarxzasc"><span class="nav-number">1.0.5.</span> <span class="nav-text"> 5. runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#6-sysroot-glibc-linaro-236-202212-aarch64-linux-gnutarxz"><span class="nav-number">1.0.6.</span> <span class="nav-text"> 6. sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#7-sysroot-glibc-linaro-236-202212-aarch64-linux-gnutarxzasc"><span class="nav-number">1.0.7.</span> <span class="nav-text"> 7. sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">1.0.8.</span> <span class="nav-text"> 总结</span></a></li></ol></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">文件的区别</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-gcc-linaro-12-2-1-2022-12-linux-manifest-txt"><span class="nav-number">1.0.1.</span> <span class="nav-text">1. gcc-linaro-12.2.1-2022.12-linux-manifest.txt</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-gcc-linaro-12-2-1-2022-12-x86-64-aarch64-linux-gnu-tar-xz"><span class="nav-number">1.0.2.</span> <span class="nav-text">2. gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-gcc-linaro-12-2-1-2022-12-x86-64-aarch64-linux-gnu-tar-xz-asc"><span class="nav-number">1.0.3.</span> <span class="nav-text">3. gcc-linaro-12.2.1-2022.12-x86_64_aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-runtime-gcc-linaro-12-2-1-2022-12-aarch64-linux-gnu-tar-xz"><span class="nav-number">1.0.4.</span> <span class="nav-text">4. runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-runtime-gcc-linaro-12-2-1-2022-12-aarch64-linux-gnu-tar-xz-asc"><span class="nav-number">1.0.5.</span> <span class="nav-text">5. runtime-gcc-linaro-12.2.1-2022.12-aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#6-sysroot-glibc-linaro-2-36-2022-12-aarch64-linux-gnu-tar-xz"><span class="nav-number">1.0.6.</span> <span class="nav-text">6. sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#7-sysroot-glibc-linaro-2-36-2022-12-aarch64-linux-gnu-tar-xz-asc"><span class="nav-number">1.0.7.</span> <span class="nav-text">7. sysroot-glibc-linaro-2.36-2022.12-aarch64-linux-gnu.tar.xz.asc</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">1.0.8.</span> <span class="nav-text">总结</span></a></li></ol></li></ol></li></ol>
     </div>
 </div>
 

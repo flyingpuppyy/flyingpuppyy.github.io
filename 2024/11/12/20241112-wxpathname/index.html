@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -237,21 +240,21 @@
 <li><strong>文件夹路径</strong>是 <code>C:\\Users\\Example\\Documents</code></li>
 <li><strong>文件名</strong>是 <code>file.txt</code></li>
 </ul>
-<h3 id="使用-getpath-和-getfullpath"><a class="markdownIt-Anchor" href="#使用-getpath-和-getfullpath"></a> 使用 <code>GetPath</code> 和 <code>GetFullPath</code></h3>
+<h3 id="使用-GetPath-和-GetFullPath">使用 <code>GetPath</code> 和 <code>GetFullPath</code></h3>
 <ul>
-<li><code>file.GetPath(wxPATH_NATIVE, wxPATH_GET_VOLUME | wxPATH_GET_SEPARATOR)</code><br />
-返回：<code>&quot;C:\\Users\\Example\\Documents\\&quot;</code><br />
+<li><code>file.GetPath(wxPATH_NATIVE, wxPATH_GET_VOLUME | wxPATH_GET_SEPARATOR)</code><br>
+返回：<code>&quot;C:\\Users\\Example\\Documents\\&quot;</code><br>
 <code>GetPath</code> 结果包含了驱动器（<code>C:</code>）和完整文件夹路径，并且结尾带有路径分隔符。</li>
-<li><code>file.GetFullPath()</code><br />
-返回：<code>&quot;C:\\Users\\Example\\Documents\\file.txt&quot;</code><br />
+<li><code>file.GetFullPath()</code><br>
+返回：<code>&quot;C:\\Users\\Example\\Documents\\file.txt&quot;</code><br>
 <code>GetFullPath</code> 返回文件的完整路径，包括驱动器、目录路径和文件名。</li>
 </ul>
-<h3 id="说明"><a class="markdownIt-Anchor" href="#说明"></a> 说明</h3>
+<h3 id="说明">说明</h3>
 <ul>
 <li><code>GetPath(wxPATH_NATIVE, wxPATH_GET_VOLUME | wxPATH_GET_SEPARATOR)</code> 组合了 <code>wxPATH_GET_VOLUME</code> 和 <code>wxPATH_GET_SEPARATOR</code> 标志，因此会返回路径的驱动器部分，并在路径末尾添加分隔符。</li>
 <li><code>GetFullPath()</code> 是最完整的形式，适合需要完整访问文件路径的场景。</li>
 </ul>
-<h1 id="qt路径获取"><a class="markdownIt-Anchor" href="#qt路径获取"></a> qt路径获取</h1>
+<h1>qt路径获取</h1>
 <p>好的，以下是一个具体的例子来演示如何使用 absoluteDir()、absolutePath() 和 absoluteFilePath() 来处理文件路径。</p>
 <p>/home/user/documents/project/test/file.txt</p>
 <pre><code>#include &lt;QCoreApplication&gt;
@@ -436,7 +439,7 @@ return a.exec();
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8-getpath-%E5%92%8C-getfullpath"><span class="nav-number">1.</span> <span class="nav-text"> 使用 GetPath 和 GetFullPath</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AF%B4%E6%98%8E"><span class="nav-number">2.</span> <span class="nav-text"> 说明</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#qt%E8%B7%AF%E5%BE%84%E8%8E%B7%E5%8F%96"><span class="nav-number"></span> <span class="nav-text"> qt路径获取</span></a>
+        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8-GetPath-%E5%92%8C-GetFullPath"><span class="nav-number">1.</span> <span class="nav-text">使用 GetPath 和 GetFullPath</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AF%B4%E6%98%8E"><span class="nav-number">2.</span> <span class="nav-text">说明</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number"></span> <span class="nav-text">qt路径获取</span></a>
     </div>
 </div>
 
@@ -589,7 +592,7 @@ return a.exec();
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8-getpath-%E5%92%8C-getfullpath"><span class="nav-number">1.</span> <span class="nav-text"> 使用 GetPath 和 GetFullPath</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AF%B4%E6%98%8E"><span class="nav-number">2.</span> <span class="nav-text"> 说明</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#qt%E8%B7%AF%E5%BE%84%E8%8E%B7%E5%8F%96"><span class="nav-number"></span> <span class="nav-text"> qt路径获取</span></a>
+        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8-GetPath-%E5%92%8C-GetFullPath"><span class="nav-number">1.</span> <span class="nav-text">使用 GetPath 和 GetFullPath</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AF%B4%E6%98%8E"><span class="nav-number">2.</span> <span class="nav-text">说明</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number"></span> <span class="nav-text">qt路径获取</span></a>
     </div>
 </div>
 

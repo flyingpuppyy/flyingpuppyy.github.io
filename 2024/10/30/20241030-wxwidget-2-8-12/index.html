@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -230,354 +233,354 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="编译帮助手册原文和调用代码"><a class="markdownIt-Anchor" href="#编译帮助手册原文和调用代码"></a> 编译帮助手册原文和调用代码</h1>
+                    <h1>编译帮助手册原文和调用代码</h1>
 <p>进入wxwdiget后新建一个放编译文件的文件夹后</p>
 <p>输入 …/configure --help</p>
-<hr />
+<hr>
 <p>`configure’ configures wxWidgets 2.8.12 to adapt to many kinds of systems.</p>
 <p>Usage: …/configure [OPTION]… [VAR=VALUE]…</p>
-<p>To assign environment variables (e.g., CC, CFLAGS…), specify them as<br />
+<p>To assign environment variables (e.g., CC, CFLAGS…), specify them as<br>
 VAR=VALUE.  See below for descriptions of some of the useful variables.</p>
 <p>Defaults for the options are specified in brackets.</p>
-<p>Configuration:<br />
--h, --help              display this help and exit<br />
-–help=short        display options specific to this package<br />
-–help=recursive    display the short help of all the included packages<br />
--V, --version           display version information and exit<br />
--q, --quiet, --silent   do not print <code>checking...' messages       --cache-file=FILE   cache test results in FILE [disabled]   -C, --config-cache      alias for </code>–cache-file=config.cache’<br />
--n, --no-create         do not create output files<br />
+<p>Configuration:<br>
+-h, --help              display this help and exit<br>
+–help=short        display options specific to this package<br>
+–help=recursive    display the short help of all the included packages<br>
+-V, --version           display version information and exit<br>
+-q, --quiet, --silent   do not print <code>checking...' messages       --cache-file=FILE   cache test results in FILE [disabled]   -C, --config-cache      alias for </code>–cache-file=config.cache’<br>
+-n, --no-create         do not create output files<br>
 –srcdir=DIR        find the sources in DIR [configure dir or `…']</p>
-<p>Installation directories:<br />
-–prefix=PREFIX         install architecture-independent files in PREFIX<br />
-[/usr/local]<br />
-–exec-prefix=EPREFIX   install architecture-dependent files in EPREFIX<br />
+<p>Installation directories:<br>
+–prefix=PREFIX         install architecture-independent files in PREFIX<br>
+[/usr/local]<br>
+–exec-prefix=EPREFIX   install architecture-dependent files in EPREFIX<br>
 [PREFIX]</p>
 <p>By default, <code>make install' will install all the files in </code>/usr/local/bin’, <code>/usr/local/lib' etc.  You can specify an installation prefix other than </code>/usr/local’ using <code>--prefix', for instance </code>–prefix=$HOME’.</p>
 <p>For better control, use the options below.</p>
-<p>Fine tuning of the installation directories:<br />
-–bindir=DIR           user executables [EPREFIX/bin]<br />
-–sbindir=DIR          system admin executables [EPREFIX/sbin]<br />
-–libexecdir=DIR       program executables [EPREFIX/libexec]<br />
-–datadir=DIR          read-only architecture-independent data [PREFIX/share]<br />
-–sysconfdir=DIR       read-only single-machine data [PREFIX/etc]<br />
-–sharedstatedir=DIR   modifiable architecture-independent data [PREFIX/com]<br />
-–localstatedir=DIR    modifiable single-machine data [PREFIX/var]<br />
-–libdir=DIR           object code libraries [EPREFIX/lib]<br />
-–includedir=DIR       C header files [PREFIX/include]<br />
-–oldincludedir=DIR    C header files for non-gcc [/usr/include]<br />
-–infodir=DIR          info documentation [PREFIX/info]<br />
+<p>Fine tuning of the installation directories:<br>
+–bindir=DIR           user executables [EPREFIX/bin]<br>
+–sbindir=DIR          system admin executables [EPREFIX/sbin]<br>
+–libexecdir=DIR       program executables [EPREFIX/libexec]<br>
+–datadir=DIR          read-only architecture-independent data [PREFIX/share]<br>
+–sysconfdir=DIR       read-only single-machine data [PREFIX/etc]<br>
+–sharedstatedir=DIR   modifiable architecture-independent data [PREFIX/com]<br>
+–localstatedir=DIR    modifiable single-machine data [PREFIX/var]<br>
+–libdir=DIR           object code libraries [EPREFIX/lib]<br>
+–includedir=DIR       C header files [PREFIX/include]<br>
+–oldincludedir=DIR    C header files for non-gcc [/usr/include]<br>
+–infodir=DIR          info documentation [PREFIX/info]<br>
 –mandir=DIR           man documentation [PREFIX/man]</p>
-<p>X features:<br />
-–x-includes=DIR    X include files are in DIR<br />
+<p>X features:<br>
+–x-includes=DIR    X include files are in DIR<br>
 –x-libraries=DIR   X library files are in DIR</p>
-<p>System types:<br />
-–build=BUILD     configure for building on BUILD [guessed]<br />
-–host=HOST       cross-compile to build programs to run on HOST [BUILD]<br />
+<p>System types:<br>
+–build=BUILD     configure for building on BUILD [guessed]<br>
+–host=HOST       cross-compile to build programs to run on HOST [BUILD]<br>
 –target=TARGET   configure for building compilers for TARGET [HOST]</p>
-<p>Optional Features:<br />
-–disable-FEATURE       do not include FEATURE (same as --enable-FEATURE=no)<br />
-–enable-FEATURE[=ARG]  include FEATURE [ARG=yes]<br />
-–enable-gui            use GUI classes<br />
-–enable-monolithic     build wxWidgets as single library<br />
-–enable-plugins        build parts of wxWidgets as loadable components<br />
-–enable-universal      use wxWidgets GUI controls instead of native ones<br />
-–enable-nanox          use NanoX<br />
-–disable-gtk2          use GTK+ 1.2 instead of 2.0<br />
-–enable-gpe            use GNOME PDA Environment features if possible<br />
-–enable-shared         create shared library code<br />
-–enable-optimise       compile without optimisations<br />
-–enable-debug          same as debug_flag and debug_info<br />
-–enable-stl            use STL for containers<br />
-–enable-omf            use OMF object format<br />
-–enable-debug_flag     set <strong>WXDEBUG</strong> flag (recommended for developers!)<br />
-–enable-debug_info     create code with debugging information<br />
-–enable-debug_gdb      create code with extra GDB debugging information<br />
-–enable-debug_cntxt    use wxDebugContext<br />
-–enable-mem_tracing    create code with memory tracing<br />
-–enable-profile        create code with profiling information<br />
-–enable-no_rtti        create code without RTTI information<br />
-–enable-no_exceptions  create code without C++ exceptions handling<br />
-–enable-permissive     compile code disregarding strict ANSI<br />
-–enable-no_deps        create code without dependency information<br />
-–disable-vararg_macros don’t use vararg macros, even if they are supported<br />
-–enable-universal_binary  create Mac PowerPC and Intel Universal binary<br />
-–enable-compat24       enable wxWidgets 2.4 compatibility<br />
-–disable-compat26      disable wxWidgets 2.6 compatibility<br />
-–disable-rpath         disable use of rpath for uninstalled builds<br />
-–enable-objc_uniquifying enable Objective-C class name uniquifying<br />
-–enable-abi-incompatible-features Enables features that break ABI compatibility<br />
-–enable-intl           use internationalization system<br />
-–enable-config         use wxConfig (and derived) classes<br />
-–enable-protocols      use wxProtocol and derived classes<br />
-–enable-ftp            use wxFTP (requires wxProtocol<br />
-–enable-http           use wxHTTP (requires wxProtocol<br />
-–enable-fileproto      use wxFileProto class (requires wxProtocol<br />
-–enable-sockets        use socket/network classes<br />
-–enable-ole            use OLE classes (Win32 only)<br />
-–enable-dataobj        use data object classes<br />
-–enable-ipc            use interprocess communication (wxSocket etc.)<br />
-–enable-apple_ieee     use the Apple IEEE codec<br />
-–enable-arcstream      use wxArchive streams<br />
-–enable-backtrace      use wxStackWalker class for getting backtraces<br />
-–enable-catch_segvs    catch signals in wxApp::OnFatalException (Unix only)<br />
-–enable-cmdline        use wxCmdLineParser class<br />
-–enable-datetime       use wxDateTime class<br />
-–enable-debugreport    use wxDebugReport class<br />
-–enable-dialupman      use dialup network classes<br />
-–enable-dynlib         use wxLibrary class for DLL loading<br />
-–enable-dynamicloader  use (new) wxDynamicLibrary class<br />
-–enable-exceptions     build exception-safe library<br />
-–enable-ffile          use wxFFile class<br />
-–enable-file           use wxFile class<br />
-–enable-filesystem     use virtual file systems classes<br />
-–enable-fontmap        use font encodings conversion classes<br />
-–enable-fs_archive     use virtual archive filesystems<br />
-–enable-fs_inet        use virtual HTTP/FTP filesystems<br />
-–enable-fs_zip         now replaced by fs_archive<br />
-–enable-geometry       use geometry class<br />
-–enable-log            use logging system<br />
-–enable-longlong       use wxLongLong class<br />
-–enable-mimetype       use wxMimeTypesManager<br />
-–enable-mslu           use MS Layer for Unicode on Windows 9x (Win32 only)<br />
-–enable-snglinst       use wxSingleInstanceChecker class<br />
-–enable-std_iostreams  use standard C++ stream classes<br />
-–enable-std_string     use standard C++ string classes<br />
-–enable-stdpaths       use wxStandardPaths class<br />
-–enable-stopwatch      use wxStopWatch class<br />
-–enable-streams        use wxStream etc classes<br />
-–enable-sysoptions     use wxSystemOptions<br />
-–enable-tarstream      use wxTar streams<br />
-–enable-textbuf        use wxTextBuffer class<br />
-–enable-textfile       use wxTextFile class<br />
-–enable-timer          use wxTimer class<br />
-–enable-unicode        compile wxString with Unicode support<br />
-–enable-sound          use wxSound class<br />
-–enable-mediactrl      use wxMediaCtrl class<br />
-–enable-gstreamer8     force GStreamer 0.8 instead of 0.10 with the wxMediaCtrl class on unix<br />
-–enable-printfposparam use wxVsnprintf() which supports positional parameters<br />
-–enable-zipstream      use wxZip streams<br />
-–enable-url            use wxURL class<br />
-–enable-variant        use wxVariant class<br />
-–enable-protocol       use wxProtocol class<br />
-–enable-protocol-http  HTTP support in wxProtocol<br />
-–enable-protocol-ftp   FTP support in wxProtocol<br />
-–enable-protocol-file  FILE support in wxProtocol<br />
-–enable-threads        use threads<br />
-–enable-docview        use document view architecture<br />
-–enable-help           use help subsystem<br />
-–enable-mshtmlhelp     use MS HTML Help (win32)<br />
-–enable-html           use wxHTML sub-library<br />
-–enable-htmlhelp       use wxHTML-based help<br />
-–enable-xrc            use XRC resources sub-library<br />
-–enable-aui            use AUI docking library<br />
-–enable-constraints    use layout-constraints system<br />
-–enable-printarch      use printing architecture<br />
-–enable-mdi            use multiple document interface architecture<br />
-–enable-mdidoc         use docview architecture with MDI<br />
-–enable-loggui         use standard GUI logger<br />
-–enable-logwin         use wxLogWindow<br />
-–enable-logdialog      use wxLogDialog<br />
-–enable-webkit         use wxWebKitCtrl (Mac)<br />
-–enable-richtext       use wxRichTextCtrl<br />
-–enable-graphics_ctx   use graphics context 2D drawing API<br />
-–enable-postscript     use wxPostscriptDC device context (default for gtk+)<br />
-–enable-prologio       not available; see contrib<br />
-–enable-resources      not available; see contrib<br />
-–enable-clipboard      use wxClipboard class<br />
-–enable-dnd            use Drag’n’Drop classes<br />
-–enable-metafile       use win32 metafiles<br />
-–enable-controls       use all usual controls<br />
-–enable-accel          use accelerators<br />
-–enable-animatectrl    use wxAnimationCtrl class<br />
-–enable-button         use wxButton class<br />
-–enable-bmpbutton      use wxBitmapButton class<br />
-–enable-bmpcombobox    use wxBitmapComboBox class<br />
-–enable-calendar       use wxCalendarCtrl class<br />
-–enable-caret          use wxCaret class<br />
-–enable-checkbox       use wxCheckBox class<br />
-–enable-checklst       use wxCheckListBox (listbox with checkboxes) class<br />
-–enable-choice         use wxChoice class<br />
-–enable-choicebook     use wxChoicebook class<br />
-–enable-collpane       use wxCollapsiblePane class<br />
-–enable-colourpicker   use wxColourPickerCtrl class<br />
-–enable-combobox       use wxComboBox class<br />
-–enable-comboctrl      use wxComboCtrl class<br />
-–enable-datepick       use wxDatePickerCtrl class<br />
-–enable-dirpicker      use wxDirPickerCtrl class<br />
-–enable-display        use wxDisplay class<br />
-–enable-detect_sm      use code to detect X11 session manager<br />
-–enable-filepicker     use wxFilePickerCtrl class<br />
-–enable-fontpicker     use wxFontPickerCtrl class<br />
-–enable-gauge          use wxGauge class<br />
-–enable-grid           use wxGrid class<br />
-–enable-dataviewctrl   use wxDataViewCtrl class<br />
-–enable-hyperlink      use wxHyperlinkCtrl class<br />
-–enable-imaglist       use wxImageList class<br />
-–enable-listbook       use wxListbook class<br />
-–enable-listbox        use wxListBox class<br />
-–enable-listctrl       use wxListCtrl class<br />
-–enable-notebook       use wxNotebook class<br />
-–enable-odcombobox     use wxOwnerDrawnComboBox class<br />
-–enable-radiobox       use wxRadioBox class<br />
-–enable-radiobtn       use wxRadioButton class<br />
-–enable-sash           use wxSashWindow class<br />
-–enable-scrollbar      use wxScrollBar class and scrollable windows<br />
-–enable-searchctrl     use wxSearchCtrl class<br />
-–enable-slider         use wxSlider class<br />
-–enable-spinbtn        use wxSpinButton class<br />
-–enable-spinctrl       use wxSpinCtrl class<br />
-–enable-splitter       use wxSplitterWindow class<br />
-–enable-statbmp        use wxStaticBitmap class<br />
-–enable-statbox        use wxStaticBox class<br />
-–enable-statline       use wxStaticLine class<br />
-–enable-stattext       use wxStaticText class<br />
-–enable-statusbar      use wxStatusBar class<br />
-–enable-tabdialog      use wxTabControl class<br />
-–enable-textctrl       use wxTextCtrl class<br />
-–enable-togglebtn      use wxToggleButton class<br />
-–enable-toolbar        use wxToolBar class<br />
-–enable-tbarnative     use native wxToolBar class<br />
-–enable-treebook       use wxTreebook class<br />
-–enable-toolbook       use wxToolbook class<br />
-–enable-treectrl       use wxTreeCtrl class<br />
-–enable-tipwindow      use wxTipWindow class<br />
-–enable-popupwin       use wxPopUpWindow class<br />
-–enable-commondlg      use all common dialogs<br />
-–enable-aboutdlg       use wxAboutBox<br />
-–enable-choicedlg      use wxChoiceDialog<br />
-–enable-coldlg         use wxColourDialog<br />
-–enable-filedlg        use wxFileDialog<br />
-–enable-finddlg        use wxFindReplaceDialog<br />
-–enable-fontdlg        use wxFontDialog<br />
-–enable-dirdlg         use wxDirDialog<br />
-–enable-msgdlg         use wxMessageDialog<br />
-–enable-numberdlg      use wxNumberEntryDialog<br />
-–enable-splash         use wxSplashScreen<br />
-–enable-textdlg        use wxTextDialog<br />
-–enable-tipdlg         use startup tips<br />
-–enable-progressdlg    use wxProgressDialog<br />
-–enable-wizarddlg      use wxWizard<br />
-–enable-menus          use wxMenu/wxMenuBar/wxMenuItem classes<br />
-–enable-miniframe      use wxMiniFrame class<br />
-–enable-tooltips       use wxToolTip class<br />
-–enable-splines        use spline drawing code<br />
-–enable-mousewheel     use mousewheel<br />
-–enable-validators     use wxValidator and derived classes<br />
-–enable-busyinfo       use wxBusyInfo<br />
-–enable-joystick       use wxJoystick<br />
-–enable-metafiles      use wxMetaFile (Win32 only)<br />
-–enable-dragimage      use wxDragImage<br />
-–enable-accessibility  enable accessibility support<br />
-–enable-dccache        cache temporary wxDC objects (Win32 only)<br />
-–enable-palette        use wxPalette class<br />
-–enable-image          use wxImage class<br />
-–enable-gif            use gif images (GIF file format)<br />
-–enable-pcx            use pcx images (PCX file format)<br />
-–enable-tga            use tga images (TGA file format)<br />
-–enable-iff            use iff images (IFF file format)<br />
-–enable-pnm            use pnm images (PNM file format)<br />
-–enable-xpm            use xpm images (XPM file format)<br />
-–enable-icocur         use Windows ICO and CUR formats<br />
-–enable-official_build official build of wxWidgets (win32 DLL only)<br />
-–enable-vendor=VENDOR  vendor name (win32 DLL only)<br />
-–disable-largefile     omit support for large files<br />
-–disable-gtktest       do not try to compile and run a test GTK+ program<br />
-–disable-gtktest       Do not try to compile and run a test GTK program<br />
-–disable-sdltest       Do not try to compile and run a test SDL program<br />
-–enable-omf            use OMF object format (OS/2)<br />
-–disable-dependency-tracking<br />
-don’t use dependency tracking even if the compiler<br />
-can<br />
-–disable-precomp-headers<br />
+<p>Optional Features:<br>
+–disable-FEATURE       do not include FEATURE (same as --enable-FEATURE=no)<br>
+–enable-FEATURE[=ARG]  include FEATURE [ARG=yes]<br>
+–enable-gui            use GUI classes<br>
+–enable-monolithic     build wxWidgets as single library<br>
+–enable-plugins        build parts of wxWidgets as loadable components<br>
+–enable-universal      use wxWidgets GUI controls instead of native ones<br>
+–enable-nanox          use NanoX<br>
+–disable-gtk2          use GTK+ 1.2 instead of 2.0<br>
+–enable-gpe            use GNOME PDA Environment features if possible<br>
+–enable-shared         create shared library code<br>
+–enable-optimise       compile without optimisations<br>
+–enable-debug          same as debug_flag and debug_info<br>
+–enable-stl            use STL for containers<br>
+–enable-omf            use OMF object format<br>
+–enable-debug_flag     set <strong>WXDEBUG</strong> flag (recommended for developers!)<br>
+–enable-debug_info     create code with debugging information<br>
+–enable-debug_gdb      create code with extra GDB debugging information<br>
+–enable-debug_cntxt    use wxDebugContext<br>
+–enable-mem_tracing    create code with memory tracing<br>
+–enable-profile        create code with profiling information<br>
+–enable-no_rtti        create code without RTTI information<br>
+–enable-no_exceptions  create code without C++ exceptions handling<br>
+–enable-permissive     compile code disregarding strict ANSI<br>
+–enable-no_deps        create code without dependency information<br>
+–disable-vararg_macros don’t use vararg macros, even if they are supported<br>
+–enable-universal_binary  create Mac PowerPC and Intel Universal binary<br>
+–enable-compat24       enable wxWidgets 2.4 compatibility<br>
+–disable-compat26      disable wxWidgets 2.6 compatibility<br>
+–disable-rpath         disable use of rpath for uninstalled builds<br>
+–enable-objc_uniquifying enable Objective-C class name uniquifying<br>
+–enable-abi-incompatible-features Enables features that break ABI compatibility<br>
+–enable-intl           use internationalization system<br>
+–enable-config         use wxConfig (and derived) classes<br>
+–enable-protocols      use wxProtocol and derived classes<br>
+–enable-ftp            use wxFTP (requires wxProtocol<br>
+–enable-http           use wxHTTP (requires wxProtocol<br>
+–enable-fileproto      use wxFileProto class (requires wxProtocol<br>
+–enable-sockets        use socket/network classes<br>
+–enable-ole            use OLE classes (Win32 only)<br>
+–enable-dataobj        use data object classes<br>
+–enable-ipc            use interprocess communication (wxSocket etc.)<br>
+–enable-apple_ieee     use the Apple IEEE codec<br>
+–enable-arcstream      use wxArchive streams<br>
+–enable-backtrace      use wxStackWalker class for getting backtraces<br>
+–enable-catch_segvs    catch signals in wxApp::OnFatalException (Unix only)<br>
+–enable-cmdline        use wxCmdLineParser class<br>
+–enable-datetime       use wxDateTime class<br>
+–enable-debugreport    use wxDebugReport class<br>
+–enable-dialupman      use dialup network classes<br>
+–enable-dynlib         use wxLibrary class for DLL loading<br>
+–enable-dynamicloader  use (new) wxDynamicLibrary class<br>
+–enable-exceptions     build exception-safe library<br>
+–enable-ffile          use wxFFile class<br>
+–enable-file           use wxFile class<br>
+–enable-filesystem     use virtual file systems classes<br>
+–enable-fontmap        use font encodings conversion classes<br>
+–enable-fs_archive     use virtual archive filesystems<br>
+–enable-fs_inet        use virtual HTTP/FTP filesystems<br>
+–enable-fs_zip         now replaced by fs_archive<br>
+–enable-geometry       use geometry class<br>
+–enable-log            use logging system<br>
+–enable-longlong       use wxLongLong class<br>
+–enable-mimetype       use wxMimeTypesManager<br>
+–enable-mslu           use MS Layer for Unicode on Windows 9x (Win32 only)<br>
+–enable-snglinst       use wxSingleInstanceChecker class<br>
+–enable-std_iostreams  use standard C++ stream classes<br>
+–enable-std_string     use standard C++ string classes<br>
+–enable-stdpaths       use wxStandardPaths class<br>
+–enable-stopwatch      use wxStopWatch class<br>
+–enable-streams        use wxStream etc classes<br>
+–enable-sysoptions     use wxSystemOptions<br>
+–enable-tarstream      use wxTar streams<br>
+–enable-textbuf        use wxTextBuffer class<br>
+–enable-textfile       use wxTextFile class<br>
+–enable-timer          use wxTimer class<br>
+–enable-unicode        compile wxString with Unicode support<br>
+–enable-sound          use wxSound class<br>
+–enable-mediactrl      use wxMediaCtrl class<br>
+–enable-gstreamer8     force GStreamer 0.8 instead of 0.10 with the wxMediaCtrl class on unix<br>
+–enable-printfposparam use wxVsnprintf() which supports positional parameters<br>
+–enable-zipstream      use wxZip streams<br>
+–enable-url            use wxURL class<br>
+–enable-variant        use wxVariant class<br>
+–enable-protocol       use wxProtocol class<br>
+–enable-protocol-http  HTTP support in wxProtocol<br>
+–enable-protocol-ftp   FTP support in wxProtocol<br>
+–enable-protocol-file  FILE support in wxProtocol<br>
+–enable-threads        use threads<br>
+–enable-docview        use document view architecture<br>
+–enable-help           use help subsystem<br>
+–enable-mshtmlhelp     use MS HTML Help (win32)<br>
+–enable-html           use wxHTML sub-library<br>
+–enable-htmlhelp       use wxHTML-based help<br>
+–enable-xrc            use XRC resources sub-library<br>
+–enable-aui            use AUI docking library<br>
+–enable-constraints    use layout-constraints system<br>
+–enable-printarch      use printing architecture<br>
+–enable-mdi            use multiple document interface architecture<br>
+–enable-mdidoc         use docview architecture with MDI<br>
+–enable-loggui         use standard GUI logger<br>
+–enable-logwin         use wxLogWindow<br>
+–enable-logdialog      use wxLogDialog<br>
+–enable-webkit         use wxWebKitCtrl (Mac)<br>
+–enable-richtext       use wxRichTextCtrl<br>
+–enable-graphics_ctx   use graphics context 2D drawing API<br>
+–enable-postscript     use wxPostscriptDC device context (default for gtk+)<br>
+–enable-prologio       not available; see contrib<br>
+–enable-resources      not available; see contrib<br>
+–enable-clipboard      use wxClipboard class<br>
+–enable-dnd            use Drag’n’Drop classes<br>
+–enable-metafile       use win32 metafiles<br>
+–enable-controls       use all usual controls<br>
+–enable-accel          use accelerators<br>
+–enable-animatectrl    use wxAnimationCtrl class<br>
+–enable-button         use wxButton class<br>
+–enable-bmpbutton      use wxBitmapButton class<br>
+–enable-bmpcombobox    use wxBitmapComboBox class<br>
+–enable-calendar       use wxCalendarCtrl class<br>
+–enable-caret          use wxCaret class<br>
+–enable-checkbox       use wxCheckBox class<br>
+–enable-checklst       use wxCheckListBox (listbox with checkboxes) class<br>
+–enable-choice         use wxChoice class<br>
+–enable-choicebook     use wxChoicebook class<br>
+–enable-collpane       use wxCollapsiblePane class<br>
+–enable-colourpicker   use wxColourPickerCtrl class<br>
+–enable-combobox       use wxComboBox class<br>
+–enable-comboctrl      use wxComboCtrl class<br>
+–enable-datepick       use wxDatePickerCtrl class<br>
+–enable-dirpicker      use wxDirPickerCtrl class<br>
+–enable-display        use wxDisplay class<br>
+–enable-detect_sm      use code to detect X11 session manager<br>
+–enable-filepicker     use wxFilePickerCtrl class<br>
+–enable-fontpicker     use wxFontPickerCtrl class<br>
+–enable-gauge          use wxGauge class<br>
+–enable-grid           use wxGrid class<br>
+–enable-dataviewctrl   use wxDataViewCtrl class<br>
+–enable-hyperlink      use wxHyperlinkCtrl class<br>
+–enable-imaglist       use wxImageList class<br>
+–enable-listbook       use wxListbook class<br>
+–enable-listbox        use wxListBox class<br>
+–enable-listctrl       use wxListCtrl class<br>
+–enable-notebook       use wxNotebook class<br>
+–enable-odcombobox     use wxOwnerDrawnComboBox class<br>
+–enable-radiobox       use wxRadioBox class<br>
+–enable-radiobtn       use wxRadioButton class<br>
+–enable-sash           use wxSashWindow class<br>
+–enable-scrollbar      use wxScrollBar class and scrollable windows<br>
+–enable-searchctrl     use wxSearchCtrl class<br>
+–enable-slider         use wxSlider class<br>
+–enable-spinbtn        use wxSpinButton class<br>
+–enable-spinctrl       use wxSpinCtrl class<br>
+–enable-splitter       use wxSplitterWindow class<br>
+–enable-statbmp        use wxStaticBitmap class<br>
+–enable-statbox        use wxStaticBox class<br>
+–enable-statline       use wxStaticLine class<br>
+–enable-stattext       use wxStaticText class<br>
+–enable-statusbar      use wxStatusBar class<br>
+–enable-tabdialog      use wxTabControl class<br>
+–enable-textctrl       use wxTextCtrl class<br>
+–enable-togglebtn      use wxToggleButton class<br>
+–enable-toolbar        use wxToolBar class<br>
+–enable-tbarnative     use native wxToolBar class<br>
+–enable-treebook       use wxTreebook class<br>
+–enable-toolbook       use wxToolbook class<br>
+–enable-treectrl       use wxTreeCtrl class<br>
+–enable-tipwindow      use wxTipWindow class<br>
+–enable-popupwin       use wxPopUpWindow class<br>
+–enable-commondlg      use all common dialogs<br>
+–enable-aboutdlg       use wxAboutBox<br>
+–enable-choicedlg      use wxChoiceDialog<br>
+–enable-coldlg         use wxColourDialog<br>
+–enable-filedlg        use wxFileDialog<br>
+–enable-finddlg        use wxFindReplaceDialog<br>
+–enable-fontdlg        use wxFontDialog<br>
+–enable-dirdlg         use wxDirDialog<br>
+–enable-msgdlg         use wxMessageDialog<br>
+–enable-numberdlg      use wxNumberEntryDialog<br>
+–enable-splash         use wxSplashScreen<br>
+–enable-textdlg        use wxTextDialog<br>
+–enable-tipdlg         use startup tips<br>
+–enable-progressdlg    use wxProgressDialog<br>
+–enable-wizarddlg      use wxWizard<br>
+–enable-menus          use wxMenu/wxMenuBar/wxMenuItem classes<br>
+–enable-miniframe      use wxMiniFrame class<br>
+–enable-tooltips       use wxToolTip class<br>
+–enable-splines        use spline drawing code<br>
+–enable-mousewheel     use mousewheel<br>
+–enable-validators     use wxValidator and derived classes<br>
+–enable-busyinfo       use wxBusyInfo<br>
+–enable-joystick       use wxJoystick<br>
+–enable-metafiles      use wxMetaFile (Win32 only)<br>
+–enable-dragimage      use wxDragImage<br>
+–enable-accessibility  enable accessibility support<br>
+–enable-dccache        cache temporary wxDC objects (Win32 only)<br>
+–enable-palette        use wxPalette class<br>
+–enable-image          use wxImage class<br>
+–enable-gif            use gif images (GIF file format)<br>
+–enable-pcx            use pcx images (PCX file format)<br>
+–enable-tga            use tga images (TGA file format)<br>
+–enable-iff            use iff images (IFF file format)<br>
+–enable-pnm            use pnm images (PNM file format)<br>
+–enable-xpm            use xpm images (XPM file format)<br>
+–enable-icocur         use Windows ICO and CUR formats<br>
+–enable-official_build official build of wxWidgets (win32 DLL only)<br>
+–enable-vendor=VENDOR  vendor name (win32 DLL only)<br>
+–disable-largefile     omit support for large files<br>
+–disable-gtktest       do not try to compile and run a test GTK+ program<br>
+–disable-gtktest       Do not try to compile and run a test GTK program<br>
+–disable-sdltest       Do not try to compile and run a test SDL program<br>
+–enable-omf            use OMF object format (OS/2)<br>
+–disable-dependency-tracking<br>
+don’t use dependency tracking even if the compiler<br>
+can<br>
+–disable-precomp-headers<br>
 don’t use precompiled headers even if compiler can</p>
-<p>Optional Packages:<br />
-–with-PACKAGE[=ARG]    use PACKAGE [ARG=yes]<br />
-–without-PACKAGE       do not use PACKAGE (same as --with-PACKAGE=no)<br />
-–without-subdirs       don’t generate makefiles for samples/demos/…<br />
-–with-gtk[=VERSION]    use GTK+, VERSION can be 2 (default), 1 or “any”<br />
-–with-motif            use Motif/Lesstif<br />
-–with-mac              use Mac OS X<br />
-–with-cocoa            use Cocoa<br />
-–with-wine             use Wine<br />
-–with-msw              use MS-Windows<br />
-–with-pm               use OS/2 Presentation Manager<br />
-–with-mgl              use SciTech MGL<br />
-–with-directfb         use DirectFB<br />
-–with-microwin         use MicroWindows<br />
-–with-x11              use X11<br />
-–with-libpng           use libpng (PNG image format)<br />
-–with-libjpeg          use libjpeg (JPEG file format)<br />
-–with-libtiff          use libtiff (TIFF file format)<br />
-–with-libxpm           use libxpm (XPM file format)<br />
-–with-libmspack        use libmspack (CHM help files loading)<br />
-–with-sdl              use SDL for audio on Unix<br />
-–with-gnomeprint       use GNOME print for printing under GNOME<br />
-–with-gnomevfs         use GNOME VFS for associating MIME types<br />
-–with-hildon           use Hildon framework for Nokia 770<br />
-–with-opengl           use OpenGL (or Mesa)<br />
-–with-themes=all|list  use only the specified comma-separated list of wxUniversal themes<br />
-–with-dmalloc          use dmalloc library (<a class="link"   target="_blank" rel="noopener" href="http://dmalloc.com/" >http://dmalloc.com/<i class="fas fa-external-link-alt"></i></a>)<br />
-–with-regex            enable support for wxRegEx class<br />
-–with-zlib             use zlib for LZW compression<br />
-–with-odbc             use the IODBC and wxODBC classes<br />
-–with-expat            enable XML support using expat parser<br />
-–with-macosx-sdk=PATH  use an OS X SDK at PATH<br />
-–with-macosx-version-min=VER   build binaries which require at least this OS X version<br />
-–with-flavour=NAME     specify a name to identify this build<br />
-–with-gtk-prefix=PFX   Prefix where GTK is installed (optional)<br />
-–with-gtk-exec-prefix=PFX Exec prefix where GTK is installed (optional)<br />
-–with-x                use the X Window System<br />
-–with-libiconv-prefix=DIR  search for libiconv in DIR/include and DIR/lib<br />
-–with-sdl-prefix=PFX   Prefix where SDL is installed (optional)<br />
-–with-sdl-exec-prefix=PFX Exec prefix where SDL is installed (optional)<br />
-–with-cppunit-prefix=PFX   Prefix where CppUnit is installed (optional)<br />
+<p>Optional Packages:<br>
+–with-PACKAGE[=ARG]    use PACKAGE [ARG=yes]<br>
+–without-PACKAGE       do not use PACKAGE (same as --with-PACKAGE=no)<br>
+–without-subdirs       don’t generate makefiles for samples/demos/…<br>
+–with-gtk[=VERSION]    use GTK+, VERSION can be 2 (default), 1 or “any”<br>
+–with-motif            use Motif/Lesstif<br>
+–with-mac              use Mac OS X<br>
+–with-cocoa            use Cocoa<br>
+–with-wine             use Wine<br>
+–with-msw              use MS-Windows<br>
+–with-pm               use OS/2 Presentation Manager<br>
+–with-mgl              use SciTech MGL<br>
+–with-directfb         use DirectFB<br>
+–with-microwin         use MicroWindows<br>
+–with-x11              use X11<br>
+–with-libpng           use libpng (PNG image format)<br>
+–with-libjpeg          use libjpeg (JPEG file format)<br>
+–with-libtiff          use libtiff (TIFF file format)<br>
+–with-libxpm           use libxpm (XPM file format)<br>
+–with-libmspack        use libmspack (CHM help files loading)<br>
+–with-sdl              use SDL for audio on Unix<br>
+–with-gnomeprint       use GNOME print for printing under GNOME<br>
+–with-gnomevfs         use GNOME VFS for associating MIME types<br>
+–with-hildon           use Hildon framework for Nokia 770<br>
+–with-opengl           use OpenGL (or Mesa)<br>
+–with-themes=all|list  use only the specified comma-separated list of wxUniversal themes<br>
+–with-dmalloc          use dmalloc library (<a class="link"   target="_blank" rel="noopener" href="http://dmalloc.com/" >http://dmalloc.com/<i class="fas fa-external-link-alt"></i></a>)<br>
+–with-regex            enable support for wxRegEx class<br>
+–with-zlib             use zlib for LZW compression<br>
+–with-odbc             use the IODBC and wxODBC classes<br>
+–with-expat            enable XML support using expat parser<br>
+–with-macosx-sdk=PATH  use an OS X SDK at PATH<br>
+–with-macosx-version-min=VER   build binaries which require at least this OS X version<br>
+–with-flavour=NAME     specify a name to identify this build<br>
+–with-gtk-prefix=PFX   Prefix where GTK is installed (optional)<br>
+–with-gtk-exec-prefix=PFX Exec prefix where GTK is installed (optional)<br>
+–with-x                use the X Window System<br>
+–with-libiconv-prefix=DIR  search for libiconv in DIR/include and DIR/lib<br>
+–with-sdl-prefix=PFX   Prefix where SDL is installed (optional)<br>
+–with-sdl-exec-prefix=PFX Exec prefix where SDL is installed (optional)<br>
+–with-cppunit-prefix=PFX   Prefix where CppUnit is installed (optional)<br>
 –with-cppunit-exec-prefix=PFX  Exec prefix where CppUnit is installed (optional)</p>
-<p>Some influential environment variables:<br />
-CC          C compiler command<br />
-CFLAGS      C compiler flags<br />
-LDFLAGS     linker flags, e.g. -L<lib dir> if you have libraries in a<br />
-nonstandard directory <lib dir><br />
-CPPFLAGS    C/C++ preprocessor flags, e.g. -I<include dir> if you have<br />
-headers in a nonstandard directory <include dir><br />
-CPP         C preprocessor<br />
-CXX         C++ compiler command<br />
-CXXFLAGS    C++ compiler flags<br />
-PKG_CONFIG  path to pkg-config utility<br />
-DIRECTFB_CFLAGS<br />
-C compiler flags for DIRECTFB, overriding pkg-config<br />
-DIRECTFB_LIBS<br />
-linker flags for DIRECTFB, overriding pkg-config<br />
-PANGOX_CFLAGS<br />
-C compiler flags for PANGOX, overriding pkg-config<br />
-PANGOX_LIBS linker flags for PANGOX, overriding pkg-config<br />
-PANGOFT2_CFLAGS<br />
-C compiler flags for PANGOFT2, overriding pkg-config<br />
-PANGOFT2_LIBS<br />
-linker flags for PANGOFT2, overriding pkg-config<br />
-PANGOXFT_CFLAGS<br />
-C compiler flags for PANGOXFT, overriding pkg-config<br />
-PANGOXFT_LIBS<br />
-linker flags for PANGOXFT, overriding pkg-config<br />
-LIBGNOMEPRINTUI_CFLAGS<br />
-C compiler flags for LIBGNOMEPRINTUI, overriding pkg-config<br />
-LIBGNOMEPRINTUI_LIBS<br />
-linker flags for LIBGNOMEPRINTUI, overriding pkg-config<br />
-GNOMEVFS_CFLAGS<br />
-C compiler flags for GNOMEVFS, overriding pkg-config<br />
-GNOMEVFS_LIBS<br />
-linker flags for GNOMEVFS, overriding pkg-config<br />
-HILDON_CFLAGS<br />
-C compiler flags for HILDON, overriding pkg-config<br />
-HILDON_LIBS linker flags for HILDON, overriding pkg-config<br />
-CAIRO_CFLAGS<br />
-C compiler flags for CAIRO, overriding pkg-config<br />
-CAIRO_LIBS  linker flags for CAIRO, overriding pkg-config<br />
-GST_CFLAGS  C compiler flags for GST, overriding pkg-config<br />
+<p>Some influential environment variables:<br>
+CC          C compiler command<br>
+CFLAGS      C compiler flags<br>
+LDFLAGS     linker flags, e.g. -L<lib dir> if you have libraries in a<br>
+nonstandard directory <lib dir><br>
+CPPFLAGS    C/C++ preprocessor flags, e.g. -I<include dir> if you have<br>
+headers in a nonstandard directory <include dir><br>
+CPP         C preprocessor<br>
+CXX         C++ compiler command<br>
+CXXFLAGS    C++ compiler flags<br>
+PKG_CONFIG  path to pkg-config utility<br>
+DIRECTFB_CFLAGS<br>
+C compiler flags for DIRECTFB, overriding pkg-config<br>
+DIRECTFB_LIBS<br>
+linker flags for DIRECTFB, overriding pkg-config<br>
+PANGOX_CFLAGS<br>
+C compiler flags for PANGOX, overriding pkg-config<br>
+PANGOX_LIBS linker flags for PANGOX, overriding pkg-config<br>
+PANGOFT2_CFLAGS<br>
+C compiler flags for PANGOFT2, overriding pkg-config<br>
+PANGOFT2_LIBS<br>
+linker flags for PANGOFT2, overriding pkg-config<br>
+PANGOXFT_CFLAGS<br>
+C compiler flags for PANGOXFT, overriding pkg-config<br>
+PANGOXFT_LIBS<br>
+linker flags for PANGOXFT, overriding pkg-config<br>
+LIBGNOMEPRINTUI_CFLAGS<br>
+C compiler flags for LIBGNOMEPRINTUI, overriding pkg-config<br>
+LIBGNOMEPRINTUI_LIBS<br>
+linker flags for LIBGNOMEPRINTUI, overriding pkg-config<br>
+GNOMEVFS_CFLAGS<br>
+C compiler flags for GNOMEVFS, overriding pkg-config<br>
+GNOMEVFS_LIBS<br>
+linker flags for GNOMEVFS, overriding pkg-config<br>
+HILDON_CFLAGS<br>
+C compiler flags for HILDON, overriding pkg-config<br>
+HILDON_LIBS linker flags for HILDON, overriding pkg-config<br>
+CAIRO_CFLAGS<br>
+C compiler flags for CAIRO, overriding pkg-config<br>
+CAIRO_LIBS  linker flags for CAIRO, overriding pkg-config<br>
+GST_CFLAGS  C compiler flags for GST, overriding pkg-config<br>
 GST_LIBS    linker flags for GST, overriding pkg-config</p>
-<p>Use these variables to override the choices made by `configure’ or to help<br />
+<p>Use these variables to override the choices made by `configure’ or to help<br>
 it to find libraries and programs with nonstandard names/locations.</p>
 <p>Report bugs to <a class="link"   href="mailto:wx-dev@lists.wxwidgets.org" >wx-dev@lists.wxwidgets.org<i class="fas fa-external-link-alt"></i></a>.</p>
-<h1 id="编译帮助手册"><a class="markdownIt-Anchor" href="#编译帮助手册"></a> 编译帮助手册</h1>
+<h1>编译帮助手册</h1>
 <p><code>configure</code> 用于配置 wxWidgets 2.8.12，以适应多种系统。</p>
 <p>用法：<code>../configure [选项]... [变量=值]...</code></p>
 <p>要指定环境变量（例如，CC、CFLAGS…），请将它们设置为 VAR=VALUE。有关一些有用变量的描述，请参见下文。</p>
@@ -618,7 +621,7 @@ it to find libraries and programs with nonstandard names/locations.</p>
 <p>–enable-gpe 如果可能，使用 GNOME PDA 环境特性</p>
 <p>–enable-shared 创建共享库代码</p>
 <p>–enable-optimise 在不进行优化的情况下编译</p>
-<p><mark>–enable-debug 同 debug_flag 和 debug_info</mark></p>
+<p>==–enable-debug 同 debug_flag 和 debug_info==</p>
 <p>–enable-stl 使用 STL 作为容器</p>
 <p>–enable-omf 使用 OMF 对象格式</p>
 <p>–enable-debug_flag 设置 <strong>WXDEBUG</strong> 标志（推荐给开发者！）</p>
@@ -688,7 +691,7 @@ it to find libraries and programs with nonstandard names/locations.</p>
 <p>–fortran=COMPILER 使用指定的 Fortran 编译器</p>
 <p>–gc=COMPILER 使用指定的 GC 编译器 --link=LINKER 使用指定的链接器</p>
 <p>最后，您可以通过在 <code>./configure</code> 之后指定特定的路径和参数来设置 wxWidgets 的构建。这样，您就可以定制其行为以适应特定的开发环境或需求。</p>
-<h1 id="最后使用"><a class="markdownIt-Anchor" href="#最后使用"></a> 最后使用</h1>
+<h1>最后使用</h1>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">../configure --<span class="built_in">enable</span>—debug --enable-compat24 --disable-shared</span><br></pre></td></tr></table></figure>
                 </div>
                 
@@ -841,7 +844,7 @@ it to find libraries and programs with nonstandard names/locations.</p>
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%BC%96%E8%AF%91%E5%B8%AE%E5%8A%A9%E6%89%8B%E5%86%8C%E5%8E%9F%E6%96%87%E5%92%8C%E8%B0%83%E7%94%A8%E4%BB%A3%E7%A0%81"><span class="nav-number">1.</span> <span class="nav-text"> 编译帮助手册原文和调用代码</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%BC%96%E8%AF%91%E5%B8%AE%E5%8A%A9%E6%89%8B%E5%86%8C"><span class="nav-number">2.</span> <span class="nav-text"> 编译帮助手册</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9C%80%E5%90%8E%E4%BD%BF%E7%94%A8"><span class="nav-number">3.</span> <span class="nav-text"> 最后使用</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">编译帮助手册原文和调用代码</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">编译帮助手册</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">最后使用</span></a></li></ol>
     </div>
 </div>
 
@@ -994,7 +997,7 @@ it to find libraries and programs with nonstandard names/locations.</p>
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%BC%96%E8%AF%91%E5%B8%AE%E5%8A%A9%E6%89%8B%E5%86%8C%E5%8E%9F%E6%96%87%E5%92%8C%E8%B0%83%E7%94%A8%E4%BB%A3%E7%A0%81"><span class="nav-number">1.</span> <span class="nav-text"> 编译帮助手册原文和调用代码</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%BC%96%E8%AF%91%E5%B8%AE%E5%8A%A9%E6%89%8B%E5%86%8C"><span class="nav-number">2.</span> <span class="nav-text"> 编译帮助手册</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9C%80%E5%90%8E%E4%BD%BF%E7%94%A8"><span class="nav-number">3.</span> <span class="nav-text"> 最后使用</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">编译帮助手册原文和调用代码</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">编译帮助手册</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">最后使用</span></a></li></ol>
     </div>
 </div>
 

@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -230,10 +233,10 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="基本开发思路"><a class="markdownIt-Anchor" href="#基本开发思路"></a> 基本开发思路</h1>
+                    <h1>基本开发思路</h1>
 <p>GDAL库 解析获取S57数据 （所以到底要怎样解析数据以及用什么数据结构来存储）</p>
 <p>在QT中采用 QGraphicsScene *scene;    QGraphicsView *view;来进行绘制和展示</p>
-<h1 id="基本概念了解"><a class="markdownIt-Anchor" href="#基本概念了解"></a> 基本概念了解</h1>
+<h1>基本概念了解</h1>
 <p>电子海图( Electronic Chart，EC)和电子海图显示与信息系统( ElectronicChart Display and System， ECDIS)及电子海图系统( Electronic Chart System，ECS)是二十世纪七十年代开始的一门新技术，兴起于二十世纪九十年代。术语“电子海图”按照国际权威定义口，它是“用以描述能够显示海图信息的数据，软件和电子的系统，是一个含义广泛的术语”。因此<strong>电子海图从狭义上解释就是以数字形式出现的海图</strong>，即数字海图，而在广义上理解，则可认为是对所有有关电子海图的生产或应用、软件或硬件的技术泛称。</p>
 <blockquote>
 <p>EC 电子海图</p>
@@ -260,7 +263,7 @@
 <p>ENC电子导航海图是采用<strong>矢量化</strong>的方式制作的，所以也叫矢量海图；</p>
 <p>SENC是电子海图的一个数据库</p>
 </blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407191017576.png"  alt="image-20240719101727521" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407191017576.png"  alt="image-20240719101727521"></p>
 <p>其中，ENC为电子导航海图( Electronic Navigational Chart)，它是指在内容、结构和格式上均已标准化，专为 ECIDS使用而由政府授权的海道测量局(HO 发行的数据库。ENC包括安全航行需要的全部海图信息，也可以包含纸海图上没有的而对安全航行认为是需要的补充信息。</p>
 <p>电子导航海图是采用矢量化的方式制作的，所以也叫矢量海图；</p>
 <p><strong>SENC为系统电子导航海图( System Electronic Navigational Chart)，它是 ECDIS内部的一个数据库。</strong></p>
@@ -268,7 +271,7 @@
 <p><strong>SENC供 ECDIS显示存取以及完成其他航海功能，且是ECIDS的一个组成部分，它还包含来自其他信息源的信息，如航海通告等。</strong></p>
 <p><strong>SENC 是 ECDIS中直接读取和显示的数据库，它是由 ECDIS对ENC进行格式转换而得到的，目的是为了快速显示ENC。</strong></p>
 <p>原文链接：<a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/l329831342/article/details/106172736" >https://blog.csdn.net/l329831342/article/details/106172736<i class="fas fa-external-link-alt"></i></a></p>
-<h1 id="天津大学电子海图开源引擎"><a class="markdownIt-Anchor" href="#天津大学电子海图开源引擎"></a> 天津大学电子海图开源引擎</h1>
+<h1>天津大学电子海图开源引擎</h1>
 <p><a class="link"   target="_blank" rel="noopener" href="http://aimip.tju.edu.cn/dzhtkj.htm" >http://aimip.tju.edu.cn/dzhtkj.htm<i class="fas fa-external-link-alt"></i></a></p>
 <blockquote>
 <p>这货怎么下载了之后打开之后闪退啊</p>
@@ -279,10 +282,10 @@
 <p>包美的</p>
 <p>可惜是C#</p>
 <p>后面再看看别人的解析和展示思路好了</p>
-<hr />
+<hr>
 <p>这个已经是封装之后的了</p>
 <p>反编译不能得到相关库的源码我放弃了</p>
-<h1 id="读取海图qtdemo"><a class="markdownIt-Anchor" href="#读取海图qtdemo"></a> 读取海图QTdemo</h1>
+<h1>读取海图QTdemo</h1>
 <p>几个思路</p>
 <p><strong>GDAL库</strong></p>
 <p><strong>用别人的显示引擎</strong></p>
@@ -292,15 +295,15 @@
 <p>我寻思这个海图那么大</p>
 <p>佳哥说别太牛 怎么一个人还能把引擎给写出来完了</p>
 <p>这个引擎也是人家实验室开发了老久开源了</p>
-<hr />
+<hr>
 <blockquote>
 <p>所以说为什么不能用GDAL库？</p>
 </blockquote>
 </blockquote>
 <p><strong>QGIS库来进行显示</strong></p>
 <p>头说不行</p>
-<hr />
-<h1 id="s57格式分析"><a class="markdownIt-Anchor" href="#s57格式分析"></a> s57格式分析</h1>
+<hr>
+<h1>s57格式分析</h1>
 
                 </div>
                 
@@ -453,7 +456,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%9F%BA%E6%9C%AC%E5%BC%80%E5%8F%91%E6%80%9D%E8%B7%AF"><span class="nav-number">1.</span> <span class="nav-text"> 基本开发思路</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5%E4%BA%86%E8%A7%A3"><span class="nav-number">2.</span> <span class="nav-text"> 基本概念了解</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%A4%A9%E6%B4%A5%E5%A4%A7%E5%AD%A6%E7%94%B5%E5%AD%90%E6%B5%B7%E5%9B%BE%E5%BC%80%E6%BA%90%E5%BC%95%E6%93%8E"><span class="nav-number">3.</span> <span class="nav-text"> 天津大学电子海图开源引擎</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%AF%BB%E5%8F%96%E6%B5%B7%E5%9B%BEqtdemo"><span class="nav-number">4.</span> <span class="nav-text"> 读取海图QTdemo</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#s57%E6%A0%BC%E5%BC%8F%E5%88%86%E6%9E%90"><span class="nav-number">5.</span> <span class="nav-text"> s57格式分析</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">基本开发思路</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">基本概念了解</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">天津大学电子海图开源引擎</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">读取海图QTdemo</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">s57格式分析</span></a></li></ol>
     </div>
 </div>
 
@@ -606,7 +609,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%9F%BA%E6%9C%AC%E5%BC%80%E5%8F%91%E6%80%9D%E8%B7%AF"><span class="nav-number">1.</span> <span class="nav-text"> 基本开发思路</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5%E4%BA%86%E8%A7%A3"><span class="nav-number">2.</span> <span class="nav-text"> 基本概念了解</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%A4%A9%E6%B4%A5%E5%A4%A7%E5%AD%A6%E7%94%B5%E5%AD%90%E6%B5%B7%E5%9B%BE%E5%BC%80%E6%BA%90%E5%BC%95%E6%93%8E"><span class="nav-number">3.</span> <span class="nav-text"> 天津大学电子海图开源引擎</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%AF%BB%E5%8F%96%E6%B5%B7%E5%9B%BEqtdemo"><span class="nav-number">4.</span> <span class="nav-text"> 读取海图QTdemo</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#s57%E6%A0%BC%E5%BC%8F%E5%88%86%E6%9E%90"><span class="nav-number">5.</span> <span class="nav-text"> s57格式分析</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">基本开发思路</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">基本概念了解</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">天津大学电子海图开源引擎</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">读取海图QTdemo</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">s57格式分析</span></a></li></ol>
     </div>
 </div>
 

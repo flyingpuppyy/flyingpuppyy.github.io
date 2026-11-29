@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -239,9 +242,9 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="前言"><a class="markdownIt-Anchor" href="#前言"></a> 前言</h1>
+                    <h1>前言</h1>
 <p>第一遍看到啥写啥</p>
-<h1 id="迭代递归"><a class="markdownIt-Anchor" href="#迭代递归"></a> 迭代递归</h1>
+<h1>迭代递归</h1>
 <ul>
 <li>
 <p>递</p>
@@ -267,63 +270,63 @@
 </blockquote>
 </li>
 </ul>
-<h1 id="时间复杂度"><a class="markdownIt-Anchor" href="#时间复杂度"></a> 时间复杂度</h1>
-<h2 id="记忆一般的比较"><a class="markdownIt-Anchor" href="#记忆一般的比较"></a> 记忆一般的比较</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628154213212.png"  alt="image-20240628154213212" ></p>
-<h2 id="时间复杂度分析要点"><a class="markdownIt-Anchor" href="#时间复杂度分析要点"></a> 时间复杂度分析要点</h2>
+<h1>时间复杂度</h1>
+<h2 id="记忆一般的比较">记忆一般的比较</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628154213212.png"  alt="image-20240628154213212"></p>
+<h2 id="时间复杂度分析要点">时间复杂度分析要点</h2>
 <ul>
 <li>输入数据的规模（一般来说是看个数n）</li>
 <li>输入数据本身的排序状态</li>
 </ul>
-<h2 id="一般分析方法"><a class="markdownIt-Anchor" href="#一般分析方法"></a> 一般分析方法</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628143055534.png"  alt="image-20240628143055534" ></p>
+<h2 id="一般分析方法">一般分析方法</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628143055534.png"  alt="image-20240628143055534"></p>
 <blockquote>
 <p>判断该评估方法的优势以及合理性</p>
 <p>1.泛而不具体</p>
 <p>2.更多的是在评估一种时间增长的趋势，而非实际体量的运行时间（实际中，<strong>实际体量非常重要</strong>）</p>
 </blockquote>
-<h2 id="不同类型时间复杂度分析实例"><a class="markdownIt-Anchor" href="#不同类型时间复杂度分析实例"></a> 不同类型时间复杂度分析实例</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628151250690.png"  alt="image-20240628151250690" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628151304941.png"  alt="image-20240628151304941" ></p>
+<h2 id="不同类型时间复杂度分析实例">不同类型时间复杂度分析实例</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628151250690.png"  alt="image-20240628151250690"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628151304941.png"  alt="image-20240628151304941"></p>
 <blockquote>
 <p>对于递归例子的分析</p>
 <p>1.函数内部是否又调用函数本身</p>
 <p>2.递归到底最后return 在递什么，又在归什么！</p>
 </blockquote>
-<hr />
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628151830855.png"  alt="image-20240628151830855" ></p>
+<hr>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628151830855.png"  alt="image-20240628151830855"></p>
 <blockquote>
 <p>发现一个问题</p>
 <p>我将并列出现特征与 *本身结合起来了，这个可不是一个很好的关联关系</p>
 <p>递归存在的时候， 外塔延申和向内存在是必然的</p>
 <p>在递归内部相关n的调用 和递归本身指数阶关系也是值得讨论的</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628152136258.png"  alt="image-20240628152136258" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628152136258.png"  alt="image-20240628152136258"></p>
 <p>看看这个分析路径</p>
 </blockquote>
-<hr />
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628152329446.png"  alt="image-20240628152329446" ></p>
+<hr>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628152329446.png"  alt="image-20240628152329446"></p>
 <blockquote>
 <p>这个例子的话</p>
 <p>递归相关的分析变量</p>
 <p>第一层的n形态</p>
 <p>第二层的形态的数量与n是什么关系 是* 2的关系吗？还是  *（n-1）  的关系</p>
 <p>然后看看层数和n的联系在哪</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628152637469.png"  alt="image-20240628152637469" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628152637469.png"  alt="image-20240628152637469"></p>
 </blockquote>
-<h2 id="对数阶一分为多"><a class="markdownIt-Anchor" href="#对数阶一分为多"></a> 对数阶/一分为多</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628151524104.png"  alt="image-20240628151524104" ></p>
-<h2 id="平均时间复杂度"><a class="markdownIt-Anchor" href="#平均时间复杂度"></a> 平均时间复杂度</h2>
+<h2 id="对数阶-一分为多">对数阶/一分为多</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628151524104.png"  alt="image-20240628151524104"></p>
+<h2 id="平均时间复杂度">平均时间复杂度</h2>
 <ul>
 <li>
 <p>特殊数据出现概率 导致最好最坏情况出现</p>
 </li>
 <li>
 <p>平均时间复杂度</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628154123012.png"  alt="image-20240628154123012" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628154123012.png"  alt="image-20240628154123012"></p>
 </li>
 </ul>
-<h1 id="空间复杂度"><a class="markdownIt-Anchor" href="#空间复杂度"></a> 空间复杂度</h1>
-<h2 id="过程中几个涉及空间的概念"><a class="markdownIt-Anchor" href="#过程中几个涉及空间的概念"></a> 过程中几个涉及空间的概念</h2>
+<h1>空间复杂度</h1>
+<h2 id="过程中几个涉及空间的概念">过程中几个涉及空间的概念</h2>
 <p>算法在运行过程中使用的内存空间主要包括以下几种。</p>
 <ul>
 <li><strong>输入空间</strong>：用于存储算法的输入数据。</li>
@@ -338,10 +341,10 @@
 <li><strong>指令空间</strong>：用于保存编译后的程序指令，在实际统计中通常忽略不计。</li>
 </ul>
 <p>在分析一段程序的空间复杂度时，<strong>我们通常统计暂存数据、栈帧空间和输出数据三部分</strong>，如图 2-15 所示。</p>
-<p>[<img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/space_types.png"  alt="算法使用的相关空间" ></p>
+<p>[<img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/space_types.png"  alt="算法使用的相关空间"></p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://www.hello-algo.com/chapter_computational_complexity/space_complexity.assets/space_types.png" ><i class="fas fa-external-link-alt"></i></a></p>
 <figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">/* 结构体 */</span></span><br><span class="line"><span class="keyword">struct</span> <span class="title class_">Node</span> &#123;</span><br><span class="line">    <span class="type">int</span> val;</span><br><span class="line">    Node *next;</span><br><span class="line">    <span class="built_in">Node</span>(<span class="type">int</span> x) : <span class="built_in">val</span>(x), <span class="built_in">next</span>(<span class="literal">nullptr</span>) &#123;&#125;</span><br><span class="line">&#125;;</span><br><span class="line"></span><br><span class="line"><span class="comment">/* 函数 */</span></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">func</span><span class="params">()</span> </span>&#123;</span><br><span class="line">    <span class="comment">// 执行某些操作...</span></span><br><span class="line">    <span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int</span> <span class="title">algorithm</span><span class="params">(<span class="type">int</span> n)</span> </span>&#123;        <span class="comment">// 输入数据</span></span><br><span class="line">    <span class="type">const</span> <span class="type">int</span> a = <span class="number">0</span>;          <span class="comment">// 暂存数据（常量）</span></span><br><span class="line">    <span class="type">int</span> b = <span class="number">0</span>;                <span class="comment">// 暂存数据（变量）</span></span><br><span class="line">    Node* node = <span class="keyword">new</span> <span class="built_in">Node</span>(<span class="number">0</span>); <span class="comment">// 暂存数据（对象）</span></span><br><span class="line">    <span class="type">int</span> c = <span class="built_in">func</span>();           <span class="comment">// 栈帧空间（调用函数）</span></span><br><span class="line">    <span class="keyword">return</span> a + b + c;         <span class="comment">// 输出数据</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<h2 id="一般分析角度"><a class="markdownIt-Anchor" href="#一般分析角度"></a> 一般分析角度</h2>
+<h2 id="一般分析角度">一般分析角度</h2>
 <ul>
 <li>
 <p>空间复杂度的推算方法与时间复杂度大致相同，只需将统计对象从“操作数量”转为“使用空间大小”。</p>
@@ -349,7 +352,7 @@
 <li>
 <p><strong>只关注最差空间复杂度</strong>。这是因为内存空间是一项硬性要求，我们必须确保在所有输入数据下都有足够的内存空间预留。</p>
 <blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628223320720.png"  alt="image-20240628223320720" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628223320720.png"  alt="image-20240628223320720"></p>
 </blockquote>
 </li>
 <li>
@@ -357,35 +360,35 @@
 </li>
 </ul>
 <figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="type">int</span> <span class="title">func</span><span class="params">()</span> </span>&#123;</span><br><span class="line">    <span class="comment">// 执行某些操作</span></span><br><span class="line">    <span class="keyword">return</span> <span class="number">0</span>;</span><br><span class="line">&#125;</span><br><span class="line"><span class="comment">/* 循环的空间复杂度为 O(1) */</span></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">loop</span><span class="params">(<span class="type">int</span> n)</span> </span>&#123;</span><br><span class="line">    <span class="keyword">for</span> (<span class="type">int</span> i = <span class="number">0</span>; i &lt; n; i++) &#123;</span><br><span class="line">        <span class="built_in">func</span>();</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br><span class="line"><span class="comment">/* 递归的空间复杂度为 O(n) */</span></span><br><span class="line"><span class="function"><span class="type">void</span> <span class="title">recur</span><span class="params">(<span class="type">int</span> n)</span> </span>&#123;</span><br><span class="line">    <span class="keyword">if</span> (n == <span class="number">1</span>) <span class="keyword">return</span>;</span><br><span class="line">    <span class="keyword">return</span> <span class="built_in">recur</span>(n - <span class="number">1</span>);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628223358158.png"  alt="image-20240628223358158" ></p>
-<h2 id="分析实例"><a class="markdownIt-Anchor" href="#分析实例"></a> 分析实例</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628155711168.png"  alt="image-20240628155711168" ></p>
-<hr />
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628155723967.png"  alt="image-20240628155723967" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628223358158.png"  alt="image-20240628223358158"></p>
+<h2 id="分析实例">分析实例</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628155711168.png"  alt="image-20240628155711168"></p>
+<hr>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628155723967.png"  alt="image-20240628155723967"></p>
 <blockquote>
 <p>分析空间不是说看 n不在哪里就可以了，要看哪些东西的执行次数和 n 有关</p>
 </blockquote>
-<hr />
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628160134331.png"  alt="image-20240628160134331" ></p>
+<hr>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628160134331.png"  alt="image-20240628160134331"></p>
 <blockquote>
 <p>递归实例的分析，深度和空间的关系</p>
 </blockquote>
-<h2 id="二叉树"><a class="markdownIt-Anchor" href="#二叉树"></a> 二叉树</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628160713682.png"  alt="image-20240628160713682" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628160738058.png"  alt="image-20240628160738058" ></p>
-<h2 id="对数阶"><a class="markdownIt-Anchor" href="#对数阶"></a> 对数阶</h2>
+<h2 id="二叉树">二叉树</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628160713682.png"  alt="image-20240628160713682"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628160738058.png"  alt="image-20240628160738058"></p>
+<h2 id="对数阶">对数阶</h2>
 <ul>
 <li>分治</li>
 </ul>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628222101041.png"  alt="image-20240628222101041" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628222101041.png"  alt="image-20240628222101041"></p>
 <blockquote>
 <p>递归层面 调用多少层递归层也是一个很重要衡量空间复杂度的情况</p>
 </blockquote>
-<h1 id="权衡时间与空间"><a class="markdownIt-Anchor" href="#权衡时间与空间"></a> 权衡时间与空间</h1>
+<h1>权衡时间与空间</h1>
 <p>理想情况下，我们希望算法的时间复杂度和空间复杂度都能达到最优。然而在实际情况中，同时优化时间复杂度和空间复杂度通常非常困难。</p>
 <p><strong>降低时间复杂度通常需要以提升空间复杂度为代价，反之亦然</strong>。我们将牺牲内存空间来提升算法运行速度的思路称为“以空间换时间”；反之，则称为“以时间换空间”。</p>
 <p>选择哪种思路取决于我们更看重哪个方面。在大多数情况下，时间比空间更宝贵，因此“以空间换时间”通常是更常用的策略。当然，在数据量很大的情况下，控制空间复杂度也非常重要。</p>
-<h1 id="基本数据类型"><a class="markdownIt-Anchor" href="#基本数据类型"></a> 基本数据类型</h1>
+<h1>基本数据类型</h1>
 <ul>
 <li>
 <p>基本数据类型提供了数据的“内容类型”，而数据结构提供了数据的“组织方式。</p>
@@ -399,8 +402,8 @@
 <p>int占用的空间是4字节=4*8bit，可以表示…</p>
 </li>
 </ul>
-<h1 id="数据结构分类"><a class="markdownIt-Anchor" href="#数据结构分类"></a> 数据结构分类</h1>
-<h2 id="逻辑"><a class="markdownIt-Anchor" href="#逻辑"></a> 逻辑</h2>
+<h1>数据结构分类</h1>
+<h2 id="逻辑">逻辑</h2>
 <ul>
 <li>线性</li>
 <li>非线性
@@ -410,22 +413,22 @@
 </ul>
 </li>
 </ul>
-<h2 id="空间"><a class="markdownIt-Anchor" href="#空间"></a> 空间</h2>
+<h2 id="空间">空间</h2>
 <p><strong>基于数组可实现</strong>：栈、队列、哈希表、树、堆、图、矩阵、张量（维度</p>
 <p>的数组）等。</p>
 <p><strong>基于链表可实现</strong>：栈、队列、哈希表、树、堆、图等。</p>
-<h2 id="静动"><a class="markdownIt-Anchor" href="#静动"></a> 静动</h2>
+<h2 id="静动">静动</h2>
 <p>链表在初始化后，仍可以在程序运行过程中对其长度进行调整，因此也称“动态数据结构”。数组在初始化后长度不可变，因此也称“<strong>静态数据结构</strong>”。值得注意的是，数组可通过重新分配内存实现长度变化，从而具备一定的“<strong>动态性</strong>”。</p>
-<h1 id="数组"><a class="markdownIt-Anchor" href="#数组"></a> 数组</h1>
-<h2 id="理解"><a class="markdownIt-Anchor" href="#理解"></a> 理解</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628225618547.png"  alt="image-20240628225618547" ></p>
+<h1>数组</h1>
+<h2 id="理解">理解</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628225618547.png"  alt="image-20240628225618547"></p>
 <ul>
 <li>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628230016630.png"  alt="image-20240628230016630" ></p>
-<hr />
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628230016630.png"  alt="image-20240628230016630"></p>
+<hr>
 </li>
 </ul>
-<h1 id="一般操作"><a class="markdownIt-Anchor" href="#一般操作"></a> 一般操作</h1>
+<h1>一般操作</h1>
 <ul>
 <li>
 <p>适合解决问题的特点</p>
@@ -436,12 +439,12 @@
 <p><s>5.其他数据结构基础</s></p>
 </li>
 </ul>
-<hr />
+<hr>
 <ul>
 <li>优点：随机访问、缓存局部、空间效率高</li>
 <li>局限性：插入、删除不行，长度变化是个问题，空间容易造成浪费</li>
 </ul>
-<hr />
+<hr>
 <ul>
 <li>
 <p>插入、删除、查找、遍历 、扩容</p>
@@ -454,15 +457,15 @@
 </li>
 </ul>
 <blockquote>
-<p>时间复杂度：<img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628230554435.png"  alt="image-20240628230554435" ></p>
+<p>时间复杂度：<img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240628230554435.png"  alt="image-20240628230554435"></p>
 </blockquote>
-<h1 id="链表"><a class="markdownIt-Anchor" href="#链表"></a> 链表</h1>
+<h1>链表</h1>
 <ul>
 <li>
 <p>行为：初始化、插入、删除、访问、查找</p>
 </li>
 <li>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240629010659569.png"  alt="image-20240629010659569" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/image-20240629010659569.png"  alt="image-20240629010659569"></p>
 </li>
 <li>
 <p>基本类型</p>
@@ -474,7 +477,7 @@
 <p>链表典型应用</p>
 </li>
 </ul>
-<h3 id="单向链表"><a class="markdownIt-Anchor" href="#单向链表"></a> 单向链表</h3>
+<h3 id="单向链表">单向链表</h3>
 <p>单向链表是一种常见的链表结构，每个节点包含一个指向下一个节点的指针。</p>
 <ol>
 <li>资源管理：单向链表可以用来管理资源，例如<strong>内存分配</strong>中的空闲块链表，通过将空闲的内存块连接成一个链表，可以方便地进行分配和释放。</li>
@@ -484,7 +487,7 @@
 <li>多级反馈队列调度算法：多级反馈队列调度算法中，任务被分成多个优先级队列，并<strong>按照一定规则进行调度</strong>。每个队列可以使用单向链表来管理任务，实现按优先级进行任务调度。</li>
 <li>符号表和字典实现：在符号表和字典的实现中，可以使用单向链表来<strong>存储键值对</strong>。每个节点包含一个键和一个值，并通过指针连接成一个链表，实现高效的查找、插入和删除操作。</li>
 </ol>
-<h3 id="环形链表"><a class="markdownIt-Anchor" href="#环形链表"></a> 环形链表</h3>
+<h3 id="环形链表">环形链表</h3>
 <p>首尾相接的链表结构，</p>
 <ol>
 <li><strong>约瑟夫问题</strong>（Josephus Problem）：在约瑟夫问题中，有n个人围成一个环形，每次从指定位置开始计数，并按照固定规则将当前位置的<strong>人移出环形，直到最后只剩下一个人</strong>。环形链表可以用来模拟和解决这个问题。</li>
@@ -493,7 +496,7 @@
 <li>环形缓冲区（Circular Buffer）：环形缓冲区是一种常见的数据结构，用于在<strong>固定大小的缓冲区中循环存储数据</strong>。环形链表可以用来实现环形缓冲区，实现高效的数据读写操作。</li>
 <li>快慢指针算法（Floyd’s Cycle Detection Algorithm）：快慢指针算法是一种使用两个<strong>指针在环形链表中寻找环的算法</strong>。该算法可以应用于检测环形链表中是否存在环以及找到环的起始节点等问题。</li>
 </ol>
-<h3 id="双向链表"><a class="markdownIt-Anchor" href="#双向链表"></a> 双向链表</h3>
+<h3 id="双向链表">双向链表</h3>
 <p>双向链表是一种链表结构，每个节点都包含指向前一个节点和后一个节点的指针。</p>
 <ol>
 <li>LRU缓存（Least Recently Used Cache）：LRU缓存是一种常见的缓存替换策略，<strong>其中最近最少使用的数据被淘汰</strong>。双向链表可以用来实现LRU缓存，每次访问数据时，将其移到链表的头部，这样尾部的节点就是最近最少使用的数据，可以方便地淘汰。</li>
@@ -503,7 +506,7 @@
 <li>文本编辑器的撤销和重做操作：在文本编辑器中，双向链表可以用来实现撤销和重做操作。每次编辑操作都可以将<strong>编辑内容添加到链表的尾部，可以通过向前或向后遍历链表来实现撤销和重做操作</strong>。</li>
 <li>音乐播放器的播放列表：在音乐播放器中，双向链表可以用来实现播放列表，每个节点表示一个音乐文件，<strong>可以方便地在当前歌曲的前后插入或删除歌曲</strong>。</li>
 </ol>
-<h1 id="列表"><a class="markdownIt-Anchor" href="#列表"></a> 列表</h1>
+<h1>列表</h1>
 
                 </div>
                 
@@ -656,7 +659,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text"> 前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%BF%AD%E4%BB%A3%E9%80%92%E5%BD%92"><span class="nav-number">2.</span> <span class="nav-text"> 迭代递归</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6"><span class="nav-number">3.</span> <span class="nav-text"> 时间复杂度</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AE%B0%E5%BF%86%E4%B8%80%E8%88%AC%E7%9A%84%E6%AF%94%E8%BE%83"><span class="nav-number">3.1.</span> <span class="nav-text"> 记忆一般的比较</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90%E8%A6%81%E7%82%B9"><span class="nav-number">3.2.</span> <span class="nav-text"> 时间复杂度分析要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95"><span class="nav-number">3.3.</span> <span class="nav-text"> 一般分析方法</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%8D%E5%90%8C%E7%B1%BB%E5%9E%8B%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90%E5%AE%9E%E4%BE%8B"><span class="nav-number">3.4.</span> <span class="nav-text"> 不同类型时间复杂度分析实例</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E6%95%B0%E9%98%B6%E4%B8%80%E5%88%86%E4%B8%BA%E5%A4%9A"><span class="nav-number">3.5.</span> <span class="nav-text"> 对数阶&#x2F;一分为多</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B9%B3%E5%9D%87%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6"><span class="nav-number">3.6.</span> <span class="nav-text"> 平均时间复杂度</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6"><span class="nav-number">4.</span> <span class="nav-text"> 空间复杂度</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B%E4%B8%AD%E5%87%A0%E4%B8%AA%E6%B6%89%E5%8F%8A%E7%A9%BA%E9%97%B4%E7%9A%84%E6%A6%82%E5%BF%B5"><span class="nav-number">4.1.</span> <span class="nav-text"> 过程中几个涉及空间的概念</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E5%88%86%E6%9E%90%E8%A7%92%E5%BA%A6"><span class="nav-number">4.2.</span> <span class="nav-text"> 一般分析角度</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%88%86%E6%9E%90%E5%AE%9E%E4%BE%8B"><span class="nav-number">4.3.</span> <span class="nav-text"> 分析实例</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C%E5%8F%89%E6%A0%91"><span class="nav-number">4.4.</span> <span class="nav-text"> 二叉树</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E6%95%B0%E9%98%B6"><span class="nav-number">4.5.</span> <span class="nav-text"> 对数阶</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9D%83%E8%A1%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E7%A9%BA%E9%97%B4"><span class="nav-number">5.</span> <span class="nav-text"> 权衡时间与空间</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%9F%BA%E6%9C%AC%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B"><span class="nav-number">6.</span> <span class="nav-text"> 基本数据类型</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%88%86%E7%B1%BB"><span class="nav-number">7.</span> <span class="nav-text"> 数据结构分类</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%80%BB%E8%BE%91"><span class="nav-number">7.1.</span> <span class="nav-text"> 逻辑</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%A9%BA%E9%97%B4"><span class="nav-number">7.2.</span> <span class="nav-text"> 空间</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%9D%99%E5%8A%A8"><span class="nav-number">7.3.</span> <span class="nav-text"> 静动</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%95%B0%E7%BB%84"><span class="nav-number">8.</span> <span class="nav-text"> 数组</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%90%86%E8%A7%A3"><span class="nav-number">8.1.</span> <span class="nav-text"> 理解</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E6%93%8D%E4%BD%9C"><span class="nav-number">9.</span> <span class="nav-text"> 一般操作</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%93%BE%E8%A1%A8"><span class="nav-number">10.</span> <span class="nav-text"> 链表</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8D%95%E5%90%91%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.1.</span> <span class="nav-text"> 单向链表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%8E%AF%E5%BD%A2%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.2.</span> <span class="nav-text"> 环形链表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.3.</span> <span class="nav-text"> 双向链表</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%88%97%E8%A1%A8"><span class="nav-number">11.</span> <span class="nav-text"> 列表</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">迭代递归</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">时间复杂度</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AE%B0%E5%BF%86%E4%B8%80%E8%88%AC%E7%9A%84%E6%AF%94%E8%BE%83"><span class="nav-number">3.1.</span> <span class="nav-text">记忆一般的比较</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90%E8%A6%81%E7%82%B9"><span class="nav-number">3.2.</span> <span class="nav-text">时间复杂度分析要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95"><span class="nav-number">3.3.</span> <span class="nav-text">一般分析方法</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%8D%E5%90%8C%E7%B1%BB%E5%9E%8B%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90%E5%AE%9E%E4%BE%8B"><span class="nav-number">3.4.</span> <span class="nav-text">不同类型时间复杂度分析实例</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E6%95%B0%E9%98%B6-%E4%B8%80%E5%88%86%E4%B8%BA%E5%A4%9A"><span class="nav-number">3.5.</span> <span class="nav-text">对数阶&#x2F;一分为多</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B9%B3%E5%9D%87%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6"><span class="nav-number">3.6.</span> <span class="nav-text">平均时间复杂度</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">空间复杂度</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B%E4%B8%AD%E5%87%A0%E4%B8%AA%E6%B6%89%E5%8F%8A%E7%A9%BA%E9%97%B4%E7%9A%84%E6%A6%82%E5%BF%B5"><span class="nav-number">4.1.</span> <span class="nav-text">过程中几个涉及空间的概念</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E5%88%86%E6%9E%90%E8%A7%92%E5%BA%A6"><span class="nav-number">4.2.</span> <span class="nav-text">一般分析角度</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%88%86%E6%9E%90%E5%AE%9E%E4%BE%8B"><span class="nav-number">4.3.</span> <span class="nav-text">分析实例</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C%E5%8F%89%E6%A0%91"><span class="nav-number">4.4.</span> <span class="nav-text">二叉树</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E6%95%B0%E9%98%B6"><span class="nav-number">4.5.</span> <span class="nav-text">对数阶</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">权衡时间与空间</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">6.</span> <span class="nav-text">基本数据类型</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">7.</span> <span class="nav-text">数据结构分类</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%80%BB%E8%BE%91"><span class="nav-number">7.1.</span> <span class="nav-text">逻辑</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%A9%BA%E9%97%B4"><span class="nav-number">7.2.</span> <span class="nav-text">空间</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%9D%99%E5%8A%A8"><span class="nav-number">7.3.</span> <span class="nav-text">静动</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">8.</span> <span class="nav-text">数组</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%90%86%E8%A7%A3"><span class="nav-number">8.1.</span> <span class="nav-text">理解</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">9.</span> <span class="nav-text">一般操作</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">10.</span> <span class="nav-text">链表</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8D%95%E5%90%91%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.1.</span> <span class="nav-text">单向链表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%8E%AF%E5%BD%A2%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.2.</span> <span class="nav-text">环形链表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.3.</span> <span class="nav-text">双向链表</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">11.</span> <span class="nav-text">列表</span></a></li></ol>
     </div>
 </div>
 
@@ -809,7 +812,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text"> 前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%BF%AD%E4%BB%A3%E9%80%92%E5%BD%92"><span class="nav-number">2.</span> <span class="nav-text"> 迭代递归</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6"><span class="nav-number">3.</span> <span class="nav-text"> 时间复杂度</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AE%B0%E5%BF%86%E4%B8%80%E8%88%AC%E7%9A%84%E6%AF%94%E8%BE%83"><span class="nav-number">3.1.</span> <span class="nav-text"> 记忆一般的比较</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90%E8%A6%81%E7%82%B9"><span class="nav-number">3.2.</span> <span class="nav-text"> 时间复杂度分析要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95"><span class="nav-number">3.3.</span> <span class="nav-text"> 一般分析方法</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%8D%E5%90%8C%E7%B1%BB%E5%9E%8B%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90%E5%AE%9E%E4%BE%8B"><span class="nav-number">3.4.</span> <span class="nav-text"> 不同类型时间复杂度分析实例</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E6%95%B0%E9%98%B6%E4%B8%80%E5%88%86%E4%B8%BA%E5%A4%9A"><span class="nav-number">3.5.</span> <span class="nav-text"> 对数阶&#x2F;一分为多</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B9%B3%E5%9D%87%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6"><span class="nav-number">3.6.</span> <span class="nav-text"> 平均时间复杂度</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%A9%BA%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6"><span class="nav-number">4.</span> <span class="nav-text"> 空间复杂度</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B%E4%B8%AD%E5%87%A0%E4%B8%AA%E6%B6%89%E5%8F%8A%E7%A9%BA%E9%97%B4%E7%9A%84%E6%A6%82%E5%BF%B5"><span class="nav-number">4.1.</span> <span class="nav-text"> 过程中几个涉及空间的概念</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E5%88%86%E6%9E%90%E8%A7%92%E5%BA%A6"><span class="nav-number">4.2.</span> <span class="nav-text"> 一般分析角度</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%88%86%E6%9E%90%E5%AE%9E%E4%BE%8B"><span class="nav-number">4.3.</span> <span class="nav-text"> 分析实例</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C%E5%8F%89%E6%A0%91"><span class="nav-number">4.4.</span> <span class="nav-text"> 二叉树</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E6%95%B0%E9%98%B6"><span class="nav-number">4.5.</span> <span class="nav-text"> 对数阶</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9D%83%E8%A1%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E7%A9%BA%E9%97%B4"><span class="nav-number">5.</span> <span class="nav-text"> 权衡时间与空间</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%9F%BA%E6%9C%AC%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B"><span class="nav-number">6.</span> <span class="nav-text"> 基本数据类型</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%88%86%E7%B1%BB"><span class="nav-number">7.</span> <span class="nav-text"> 数据结构分类</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%80%BB%E8%BE%91"><span class="nav-number">7.1.</span> <span class="nav-text"> 逻辑</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%A9%BA%E9%97%B4"><span class="nav-number">7.2.</span> <span class="nav-text"> 空间</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%9D%99%E5%8A%A8"><span class="nav-number">7.3.</span> <span class="nav-text"> 静动</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%95%B0%E7%BB%84"><span class="nav-number">8.</span> <span class="nav-text"> 数组</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%90%86%E8%A7%A3"><span class="nav-number">8.1.</span> <span class="nav-text"> 理解</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E6%93%8D%E4%BD%9C"><span class="nav-number">9.</span> <span class="nav-text"> 一般操作</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%93%BE%E8%A1%A8"><span class="nav-number">10.</span> <span class="nav-text"> 链表</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8D%95%E5%90%91%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.1.</span> <span class="nav-text"> 单向链表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%8E%AF%E5%BD%A2%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.2.</span> <span class="nav-text"> 环形链表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.3.</span> <span class="nav-text"> 双向链表</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%88%97%E8%A1%A8"><span class="nav-number">11.</span> <span class="nav-text"> 列表</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">迭代递归</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">时间复杂度</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AE%B0%E5%BF%86%E4%B8%80%E8%88%AC%E7%9A%84%E6%AF%94%E8%BE%83"><span class="nav-number">3.1.</span> <span class="nav-text">记忆一般的比较</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90%E8%A6%81%E7%82%B9"><span class="nav-number">3.2.</span> <span class="nav-text">时间复杂度分析要点</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95"><span class="nav-number">3.3.</span> <span class="nav-text">一般分析方法</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%8D%E5%90%8C%E7%B1%BB%E5%9E%8B%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90%E5%AE%9E%E4%BE%8B"><span class="nav-number">3.4.</span> <span class="nav-text">不同类型时间复杂度分析实例</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E6%95%B0%E9%98%B6-%E4%B8%80%E5%88%86%E4%B8%BA%E5%A4%9A"><span class="nav-number">3.5.</span> <span class="nav-text">对数阶&#x2F;一分为多</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B9%B3%E5%9D%87%E6%97%B6%E9%97%B4%E5%A4%8D%E6%9D%82%E5%BA%A6"><span class="nav-number">3.6.</span> <span class="nav-text">平均时间复杂度</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">空间复杂度</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B%E4%B8%AD%E5%87%A0%E4%B8%AA%E6%B6%89%E5%8F%8A%E7%A9%BA%E9%97%B4%E7%9A%84%E6%A6%82%E5%BF%B5"><span class="nav-number">4.1.</span> <span class="nav-text">过程中几个涉及空间的概念</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E8%88%AC%E5%88%86%E6%9E%90%E8%A7%92%E5%BA%A6"><span class="nav-number">4.2.</span> <span class="nav-text">一般分析角度</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%88%86%E6%9E%90%E5%AE%9E%E4%BE%8B"><span class="nav-number">4.3.</span> <span class="nav-text">分析实例</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C%E5%8F%89%E6%A0%91"><span class="nav-number">4.4.</span> <span class="nav-text">二叉树</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E6%95%B0%E9%98%B6"><span class="nav-number">4.5.</span> <span class="nav-text">对数阶</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">权衡时间与空间</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">6.</span> <span class="nav-text">基本数据类型</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">7.</span> <span class="nav-text">数据结构分类</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%80%BB%E8%BE%91"><span class="nav-number">7.1.</span> <span class="nav-text">逻辑</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%A9%BA%E9%97%B4"><span class="nav-number">7.2.</span> <span class="nav-text">空间</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%9D%99%E5%8A%A8"><span class="nav-number">7.3.</span> <span class="nav-text">静动</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">8.</span> <span class="nav-text">数组</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%90%86%E8%A7%A3"><span class="nav-number">8.1.</span> <span class="nav-text">理解</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">9.</span> <span class="nav-text">一般操作</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">10.</span> <span class="nav-text">链表</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8D%95%E5%90%91%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.1.</span> <span class="nav-text">单向链表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%8E%AF%E5%BD%A2%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.2.</span> <span class="nav-text">环形链表</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8"><span class="nav-number">10.0.3.</span> <span class="nav-text">双向链表</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">11.</span> <span class="nav-text">列表</span></a></li></ol>
     </div>
 </div>
 

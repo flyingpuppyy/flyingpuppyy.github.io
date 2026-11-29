@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -230,11 +233,11 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="参考"><a class="markdownIt-Anchor" href="#参考"></a> 参考</h1>
+                    <h1>参考</h1>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/learning_tortosie/article/details/80947301" >https://blog.csdn.net/learning_tortosie/article/details/80947301<i class="fas fa-external-link-alt"></i></a></p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/laifengyuan1/article/details/112785036" >https://blog.csdn.net/laifengyuan1/article/details/112785036<i class="fas fa-external-link-alt"></i></a></p>
-<h1 id="过程"><a class="markdownIt-Anchor" href="#过程"></a> 过程</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501211443839.png"  alt="" ></p>
+<h1>过程</h1>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501211443839.png"  alt=""></p>
 <blockquote>
 <p>到make出现报错了</p>
 </blockquote>
@@ -253,16 +256,16 @@
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">conda install pyqt</span><br></pre></td></tr></table></figure>
 <p><strong>环境变量问题</strong></p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">export LC_ALL=C</span><br></pre></td></tr></table></figure>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501211653964.png"  alt="image-20250121165332890" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501211653964.png"  alt="image-20250121165332890"></p>
 <blockquote>
-<h3 id="永久设置"><a class="markdownIt-Anchor" href="#永久设置"></a> 永久设置：</h3>
+<h3 id="永久设置：">永久设置：</h3>
 <p>如果您希望在每次启动终端时都自动设置 <code>LC_ALL</code>，可以将它添加到用户的 shell 配置文件中（如 <code>.bashrc</code> 或 <code>.zshrc</code>）。</p>
-<h4 id="对于-bash-用户"><a class="markdownIt-Anchor" href="#对于-bash-用户"></a> 对于 Bash 用户：</h4>
+<h4 id="对于-Bash-用户：">对于 Bash 用户：</h4>
 <ol>
 <li>
 <p>打开终端，编辑 <code>.bashrc</code> 文件：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">bash</span><br></pre></td></tr></table></figure>
-<p>CopyEdit<br />
+<p>CopyEdit<br>
 nano ~/.bashrc</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"></span><br><span class="line">2. 在文件末尾添加以下行：</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 <p>export LC_ALL=C</p>
@@ -275,9 +278,9 @@ nano ~/.bashrc</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">python3 -c &quot;import PyQt5&quot;</span><br><span class="line">python3 -c &quot;import lxml&quot;</span><br><span class="line">python3 -c &quot;import sip&quot;</span><br></pre></td></tr></table></figure>
 <p><strong>运行</strong></p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">sudo apt-get install pyqt5-dev-tools</span><br><span class="line">sudo pip3 install lxml</span><br><span class="line">git clone https://github.com/tzutalin/labelImg.git</span><br><span class="line">cd labelImg</span><br><span class="line">make all</span><br><span class="line"></span><br><span class="line"></span><br><span class="line">python3 labelImg.py  #打开labelImg</span><br><span class="line">python3 labelImg.py [IMAGE_PATH] [PRE-DEFINED CLASS FILE]</span><br></pre></td></tr></table></figure>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501211657437.png"  alt="image-20250121165732410" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501211657352.png"  alt="image-20250121165756253" ></p>
-<h1 id="快捷键"><a class="markdownIt-Anchor" href="#快捷键"></a> 快捷键</h1>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501211657437.png"  alt="image-20250121165732410"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501211657352.png"  alt="image-20250121165756253"></p>
+<h1>快捷键</h1>
 <ul>
 <li>生成新的标注框（w 开始创建矩形框；）</li>
 <li>生成验证框u</li>
@@ -434,7 +437,7 @@ nano ~/.bashrc</p>
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">1.</span> <span class="nav-text"> 参考</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text"> 过程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%B0%B8%E4%B9%85%E8%AE%BE%E7%BD%AE"><span class="nav-number">2.0.1.</span> <span class="nav-text"> 永久设置：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%AF%B9%E4%BA%8E-bash-%E7%94%A8%E6%88%B7"><span class="nav-number">2.0.1.1.</span> <span class="nav-text"> 对于 Bash 用户：</span></a></li></ol></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%BF%AB%E6%8D%B7%E9%94%AE"><span class="nav-number">3.</span> <span class="nav-text"> 快捷键</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">参考</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">过程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%B0%B8%E4%B9%85%E8%AE%BE%E7%BD%AE%EF%BC%9A"><span class="nav-number">2.0.1.</span> <span class="nav-text">永久设置：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%AF%B9%E4%BA%8E-Bash-%E7%94%A8%E6%88%B7%EF%BC%9A"><span class="nav-number">2.0.1.1.</span> <span class="nav-text">对于 Bash 用户：</span></a></li></ol></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">快捷键</span></a></li></ol>
     </div>
 </div>
 
@@ -587,7 +590,7 @@ nano ~/.bashrc</p>
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">1.</span> <span class="nav-text"> 参考</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text"> 过程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%B0%B8%E4%B9%85%E8%AE%BE%E7%BD%AE"><span class="nav-number">2.0.1.</span> <span class="nav-text"> 永久设置：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%AF%B9%E4%BA%8E-bash-%E7%94%A8%E6%88%B7"><span class="nav-number">2.0.1.1.</span> <span class="nav-text"> 对于 Bash 用户：</span></a></li></ol></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%BF%AB%E6%8D%B7%E9%94%AE"><span class="nav-number">3.</span> <span class="nav-text"> 快捷键</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">参考</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">过程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%B0%B8%E4%B9%85%E8%AE%BE%E7%BD%AE%EF%BC%9A"><span class="nav-number">2.0.1.</span> <span class="nav-text">永久设置：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%AF%B9%E4%BA%8E-Bash-%E7%94%A8%E6%88%B7%EF%BC%9A"><span class="nav-number">2.0.1.1.</span> <span class="nav-text">对于 Bash 用户：</span></a></li></ol></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">快捷键</span></a></li></ol>
     </div>
 </div>
 

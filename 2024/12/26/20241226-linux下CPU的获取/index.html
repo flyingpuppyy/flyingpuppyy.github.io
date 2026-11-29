@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -239,29 +242,29 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="来源"><a class="markdownIt-Anchor" href="#来源"></a> 来源</h1>
-<h1 id="内容提取"><a class="markdownIt-Anchor" href="#内容提取"></a> 内容提取</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412261420695.png"  alt="image-20241226142047631" ></p>
-<h2 id="1-从文件节点获取"><a class="markdownIt-Anchor" href="#1-从文件节点获取"></a> 1. 从文件节点获取</h2>
+                    <h1>来源</h1>
+<h1>内容提取</h1>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412261420695.png"  alt="image-20241226142047631"></p>
+<h2 id="1-从文件节点获取">1. 从文件节点获取</h2>
 <p>OS在启动时，会将底层硬件信息载入到相应的文件节点中，这样，位于<code>EL0</code>层的用户就可以通过读取这些文件节点来获取这些信息，比较常用的有两个：</p>
 <ol>
 <li>
-<p><strong>/sys/devices/system/cpu:</strong><br />
+<p><strong>/sys/devices/system/cpu:</strong><br>
 该文件夹下保存了较全的CPU信息文件，并按单个CPU进行区分，读取其中某一个的<code>regs</code>文件目录就可以获得相应的CPU详情信息，如我们尝试获取CPU0的相关信息：</p>
-<p><img   src="C:/Users/Lucinda/AppData/Roaming/Typora/typora-user-images/image-20241226142107729.png"  alt="image-20241226142107729" ></p>
+<p><img   src="C:/Users/Lucinda/AppData/Roaming/Typora/typora-user-images/image-20241226142107729.png"  alt="image-20241226142107729"></p>
 <p>可以看到，我们读取的仍然是<code>MIDR_EL1</code>寄存器相对应的信息，并且是未解析的数据，需要对应上文介绍的方法进行解析。并且目前没有在这个文件夹下找到<code>CPU Flags</code>的相关的信息，如果后续找到其所在位置，会刷新。</p>
 </li>
 <li>
 <p><strong>/proc/cpuinfo:</strong></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412261421112.png"  alt="image-20241226142142079" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412261421112.png"  alt="image-20241226142142079"></p>
 <p>通过读取cpuinfo可以看到，通过这种方法获取的CPU详情，是进行过解析的，对原始数据进行了拆分，并且是包含了<code>CPU Flag</code>信息的，但仍与X86下的结果有较大不同，各个key所对应的信息仍然需要根据表单进行解析才能转变为人为可读的信息。</p>
 </li>
 <li>
-<h2 id="使用lscpu命令读取"><a class="markdownIt-Anchor" href="#使用lscpu命令读取"></a> 使用LSCPU命令读取</h2>
+<h2 id="使用LSCPU命令读取">使用LSCPU命令读取</h2>
 <p>Linux内核的开发者显然也发现了上文介绍的两种方法获取信息不够全面且需要二次解析的问题，因此在Linux外围工具组<code>util-linux/lscpu</code>(<a class="link"   target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Util-linux" >wiki<i class="fas fa-external-link-alt"></i></a>)中进行了改进，从<a class="link"   target="_blank" rel="noopener" href="https://lwn.net/Articles/749882/" >2.32<i class="fas fa-external-link-alt"></i></a>版本开始增加了对ARM平台CPU信息的解析，从而提供人为可读的内容(由于2019年11月才合入相关Patch，HiSilicon芯片的解析需要手动编译最新主干代码才能实现)。</p>
 </li>
 <li>
-<h2 id="使用内联汇编和辅助向量直接解析"><a class="markdownIt-Anchor" href="#使用内联汇编和辅助向量直接解析"></a> 使用内联汇编和辅助向量直接解析</h2>
+<h2 id="使用内联汇编和辅助向量直接解析">使用内联汇编和辅助向量直接解析</h2>
 <p>上文介绍的两种方法相对来说比较简单，但需要进行读取文件、运行外部命令等操作；当想在自己的程序中引用上述信息时，速度会相对较慢且会引入新的依赖(lscpu)。因此最快速的方法是通过内联汇编直接读取并解析相应的寄存器；</p>
 <p>上文中已经提到，用户在<code>EL0</code>无法直接读取到位于<code>EL1</code>的寄存器内的内容，那么该如何去做呢？</p>
 <p>ARM已经为我们准备好了一切，用户可以通过<code>MRS</code>指令将程序状态寄存器的内容传送到通用寄存器中，再进行进一步的解析，因此我们可以这样做：</p>
@@ -422,7 +425,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9D%A5%E6%BA%90"><span class="nav-number">1.</span> <span class="nav-text"> 来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%86%85%E5%AE%B9%E6%8F%90%E5%8F%96"><span class="nav-number">2.</span> <span class="nav-text"> 内容提取</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-%E4%BB%8E%E6%96%87%E4%BB%B6%E8%8A%82%E7%82%B9%E8%8E%B7%E5%8F%96"><span class="nav-number">2.1.</span> <span class="nav-text"> 1. 从文件节点获取</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8lscpu%E5%91%BD%E4%BB%A4%E8%AF%BB%E5%8F%96"><span class="nav-number">2.2.</span> <span class="nav-text"> 使用LSCPU命令读取</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8%E5%86%85%E8%81%94%E6%B1%87%E7%BC%96%E5%92%8C%E8%BE%85%E5%8A%A9%E5%90%91%E9%87%8F%E7%9B%B4%E6%8E%A5%E8%A7%A3%E6%9E%90"><span class="nav-number">2.3.</span> <span class="nav-text"> 使用内联汇编和辅助向量直接解析</span></a></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">内容提取</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-%E4%BB%8E%E6%96%87%E4%BB%B6%E8%8A%82%E7%82%B9%E8%8E%B7%E5%8F%96"><span class="nav-number">2.1.</span> <span class="nav-text">1. 从文件节点获取</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8LSCPU%E5%91%BD%E4%BB%A4%E8%AF%BB%E5%8F%96"><span class="nav-number">2.2.</span> <span class="nav-text">使用LSCPU命令读取</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8%E5%86%85%E8%81%94%E6%B1%87%E7%BC%96%E5%92%8C%E8%BE%85%E5%8A%A9%E5%90%91%E9%87%8F%E7%9B%B4%E6%8E%A5%E8%A7%A3%E6%9E%90"><span class="nav-number">2.3.</span> <span class="nav-text">使用内联汇编和辅助向量直接解析</span></a></li></ol></li></ol>
     </div>
 </div>
 
@@ -575,7 +578,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9D%A5%E6%BA%90"><span class="nav-number">1.</span> <span class="nav-text"> 来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%86%85%E5%AE%B9%E6%8F%90%E5%8F%96"><span class="nav-number">2.</span> <span class="nav-text"> 内容提取</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-%E4%BB%8E%E6%96%87%E4%BB%B6%E8%8A%82%E7%82%B9%E8%8E%B7%E5%8F%96"><span class="nav-number">2.1.</span> <span class="nav-text"> 1. 从文件节点获取</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8lscpu%E5%91%BD%E4%BB%A4%E8%AF%BB%E5%8F%96"><span class="nav-number">2.2.</span> <span class="nav-text"> 使用LSCPU命令读取</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8%E5%86%85%E8%81%94%E6%B1%87%E7%BC%96%E5%92%8C%E8%BE%85%E5%8A%A9%E5%90%91%E9%87%8F%E7%9B%B4%E6%8E%A5%E8%A7%A3%E6%9E%90"><span class="nav-number">2.3.</span> <span class="nav-text"> 使用内联汇编和辅助向量直接解析</span></a></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">内容提取</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-%E4%BB%8E%E6%96%87%E4%BB%B6%E8%8A%82%E7%82%B9%E8%8E%B7%E5%8F%96"><span class="nav-number">2.1.</span> <span class="nav-text">1. 从文件节点获取</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8LSCPU%E5%91%BD%E4%BB%A4%E8%AF%BB%E5%8F%96"><span class="nav-number">2.2.</span> <span class="nav-text">使用LSCPU命令读取</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8%E5%86%85%E8%81%94%E6%B1%87%E7%BC%96%E5%92%8C%E8%BE%85%E5%8A%A9%E5%90%91%E9%87%8F%E7%9B%B4%E6%8E%A5%E8%A7%A3%E6%9E%90"><span class="nav-number">2.3.</span> <span class="nav-text">使用内联汇编和辅助向量直接解析</span></a></li></ol></li></ol>
     </div>
 </div>
 

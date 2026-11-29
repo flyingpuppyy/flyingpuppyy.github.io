@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -230,40 +233,40 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="目的"><a class="markdownIt-Anchor" href="#目的"></a> 目的</h1>
+                    <h1>目的</h1>
 <p>要解析别人的源码看看，我们自己的咋设计</p>
-<h1 id="学习链接"><a class="markdownIt-Anchor" href="#学习链接"></a> 学习链接</h1>
+<h1>学习链接</h1>
 <p><a class="link"   target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1hx4y1G7C6?p=3&amp;vd_source=dbe14335c46e4fc9f76a6643a614c5af" >https://www.bilibili.com/video/BV1hx4y1G7C6?p=3&amp;vd_source=dbe14335c46e4fc9f76a6643a614c5af<i class="fas fa-external-link-alt"></i></a></p>
-<h1 id="时间"><a class="markdownIt-Anchor" href="#时间"></a> 时间</h1>
+<h1>时间</h1>
 <ul>
 <li>20240722-20240726 这个周至少得把项目基本的框架过一遍吧</li>
 </ul>
-<h1 id="netframe项目文件结构"><a class="markdownIt-Anchor" href="#netframe项目文件结构"></a> netframe项目文件结构</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241243649.png"  alt="image-20240724124300528" ></p>
+<h1>netframe项目文件结构</h1>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241243649.png"  alt="image-20240724124300528"></p>
 <blockquote>
 <p>上面的 using 类似于包的设置</p>
 </blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241243026.png"  alt="image-20240724124326978" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241243026.png"  alt="image-20240724124326978"></p>
 <blockquote>
 <p>1.注意左侧使用using的包和右侧文件夹的对应关系</p>
 <p>2.一个文件夹里可以有很多个cs文件/类文件</p>
 <p>3.同一个文件夹里的文件之间的类可以相互调用，不同文件夹（比如Common文件夹里的类和Model文件夹里的类，如果不同的话就需要using引入包之后才能调用类）</p>
 </blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241329549.png"  alt="image-20240724132922479" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241320137.png"  alt="image-20240724132005093" ></p>
-<hr />
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407251057349.png"  alt="image-20240725105726282" ></p>
-<h1 id="namespace"><a class="markdownIt-Anchor" href="#namespace"></a> namespace</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241332483.png"  alt="image-20240724133225427" ></p>
-<h1 id="注释"><a class="markdownIt-Anchor" href="#注释"></a> 注释</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241333288.png"  alt="image-20240724133306245" ></p>
-<h1 id="类型转化"><a class="markdownIt-Anchor" href="#类型转化"></a> 类型转化</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407250935613.png"  alt="image-20240725093501379" ></p>
-<h1 id="指针"><a class="markdownIt-Anchor" href="#指针"></a> 指针</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407250941664.png"  alt="image-20240725094153627" ></p>
-<h1 id="out-ref"><a class="markdownIt-Anchor" href="#out-ref"></a> out ref</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407251031723.png"  alt="image-20240725103138685" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407251032649.png"  alt="image-20240725103224619" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241329549.png"  alt="image-20240724132922479"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241320137.png"  alt="image-20240724132005093"></p>
+<hr>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407251057349.png"  alt="image-20240725105726282"></p>
+<h1>namespace</h1>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241332483.png"  alt="image-20240724133225427"></p>
+<h1>注释</h1>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407241333288.png"  alt="image-20240724133306245"></p>
+<h1>类型转化</h1>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407250935613.png"  alt="image-20240725093501379"></p>
+<h1>指针</h1>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407250941664.png"  alt="image-20240725094153627"></p>
+<h1>out ref</h1>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407251031723.png"  alt="image-20240725103138685"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202407251032649.png"  alt="image-20240725103224619"></p>
 
                 </div>
                 
@@ -416,7 +419,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%9B%AE%E7%9A%84"><span class="nav-number">1.</span> <span class="nav-text"> 目的</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%AD%A6%E4%B9%A0%E9%93%BE%E6%8E%A5"><span class="nav-number">2.</span> <span class="nav-text"> 学习链接</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%97%B6%E9%97%B4"><span class="nav-number">3.</span> <span class="nav-text"> 时间</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#netframe%E9%A1%B9%E7%9B%AE%E6%96%87%E4%BB%B6%E7%BB%93%E6%9E%84"><span class="nav-number">4.</span> <span class="nav-text"> netframe项目文件结构</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#namespace"><span class="nav-number">5.</span> <span class="nav-text"> namespace</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B3%A8%E9%87%8A"><span class="nav-number">6.</span> <span class="nav-text"> 注释</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%B1%BB%E5%9E%8B%E8%BD%AC%E5%8C%96"><span class="nav-number">7.</span> <span class="nav-text"> 类型转化</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%8C%87%E9%92%88"><span class="nav-number">8.</span> <span class="nav-text"> 指针</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#out-ref"><span class="nav-number">9.</span> <span class="nav-text"> out ref</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">目的</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">学习链接</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">时间</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">netframe项目文件结构</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">namespace</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">6.</span> <span class="nav-text">注释</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">7.</span> <span class="nav-text">类型转化</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">8.</span> <span class="nav-text">指针</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">9.</span> <span class="nav-text">out ref</span></a></li></ol>
     </div>
 </div>
 
@@ -569,7 +572,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%9B%AE%E7%9A%84"><span class="nav-number">1.</span> <span class="nav-text"> 目的</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%AD%A6%E4%B9%A0%E9%93%BE%E6%8E%A5"><span class="nav-number">2.</span> <span class="nav-text"> 学习链接</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%97%B6%E9%97%B4"><span class="nav-number">3.</span> <span class="nav-text"> 时间</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#netframe%E9%A1%B9%E7%9B%AE%E6%96%87%E4%BB%B6%E7%BB%93%E6%9E%84"><span class="nav-number">4.</span> <span class="nav-text"> netframe项目文件结构</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#namespace"><span class="nav-number">5.</span> <span class="nav-text"> namespace</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B3%A8%E9%87%8A"><span class="nav-number">6.</span> <span class="nav-text"> 注释</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%B1%BB%E5%9E%8B%E8%BD%AC%E5%8C%96"><span class="nav-number">7.</span> <span class="nav-text"> 类型转化</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%8C%87%E9%92%88"><span class="nav-number">8.</span> <span class="nav-text"> 指针</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#out-ref"><span class="nav-number">9.</span> <span class="nav-text"> out ref</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">目的</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">学习链接</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">时间</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">netframe项目文件结构</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">namespace</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">6.</span> <span class="nav-text">注释</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">7.</span> <span class="nav-text">类型转化</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">8.</span> <span class="nav-text">指针</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">9.</span> <span class="nav-text">out ref</span></a></li></ol>
     </div>
 </div>
 

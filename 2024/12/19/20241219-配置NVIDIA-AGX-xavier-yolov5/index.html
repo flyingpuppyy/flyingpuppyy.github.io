@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -230,28 +233,28 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="前言"><a class="markdownIt-Anchor" href="#前言"></a> 前言</h1>
+                    <h1>前言</h1>
 <ul>
 <li>一定要会刷机，要是装错了重装一下+安中文输入法就恢复环境了</li>
 </ul>
-<h1 id="刷机后初始环境"><a class="markdownIt-Anchor" href="#刷机后初始环境"></a> 刷机后初始环境</h1>
+<h1>刷机后初始环境</h1>
 <ul>
 <li>python3.6 （原装自带）</li>
 </ul>
-<h1 id="参考尝试一"><a class="markdownIt-Anchor" href="#参考尝试一"></a> 参考尝试一</h1>
+<h1>参考尝试一</h1>
 <p><a class="link"   target="_blank" rel="noopener" href="https://www.cnblogs.com/bringlu/p/14964333.html" >https://www.cnblogs.com/bringlu/p/14964333.html<i class="fas fa-external-link-alt"></i></a></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412191423285.png"  alt="image-20241219142310877" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412191423285.png"  alt="image-20241219142310877"></p>
 <blockquote>
 <p>配到这里我感觉自己还是升级一下比较好</p>
 </blockquote>
-<h1 id="参考尝试二"><a class="markdownIt-Anchor" href="#参考尝试二"></a> 参考尝试二</h1>
+<h1>参考尝试二</h1>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/YY_DS_ysj/article/details/134412965" >https://blog.csdn.net/YY_DS_ysj/article/details/134412965<i class="fas fa-external-link-alt"></i></a></p>
-<h1 id="参考尝试三"><a class="markdownIt-Anchor" href="#参考尝试三"></a> 参考尝试三</h1>
+<h1>参考尝试三</h1>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/YY_DS_ysj/article/details/134412965?spm=1001.2014.3001.5501" >https://blog.csdn.net/YY_DS_ysj/article/details/134412965?spm=1001.2014.3001.5501<i class="fas fa-external-link-alt"></i></a></p>
-<h1 id="配置环境了解"><a class="markdownIt-Anchor" href="#配置环境了解"></a> 配置环境了解</h1>
-<h1 id="miniforge-conda-anaconda"><a class="markdownIt-Anchor" href="#miniforge-conda-anaconda"></a> <strong>Miniforge</strong>、<strong>Conda</strong> 、<strong>Anaconda</strong></h1>
+<h1>配置环境了解</h1>
+<h1><strong>Miniforge</strong>、<strong>Conda</strong> 、<strong>Anaconda</strong></h1>
 <p><strong>Miniforge</strong>、<strong>Conda</strong> 和 <strong>Anaconda</strong> 是与 Python 环境管理和包管理相关的工具和发行版。虽然它们在功能上有一些重叠，但它们之间存在一些关键的区别和联系。下面我将详细介绍它们的区别和联系。</p>
-<h3 id="1-conda"><a class="markdownIt-Anchor" href="#1-conda"></a> 1. <strong>Conda</strong></h3>
+<h3 id="1-Conda">1. <strong>Conda</strong></h3>
 <p><strong>Conda</strong> 是一个 <strong>开源的包管理工具</strong> 和 <strong>环境管理器</strong>，用于安装、管理和部署软件包，尤其是在数据科学、机器学习、科学计算等领域。它支持 Python 和其他编程语言（如 R、Java、Ruby 等）的包管理。</p>
 <ul>
 <li>
@@ -271,7 +274,7 @@
 </ul>
 </li>
 </ul>
-<h3 id="2-anaconda"><a class="markdownIt-Anchor" href="#2-anaconda"></a> 2. <strong>Anaconda</strong></h3>
+<h3 id="2-Anaconda">2. <strong>Anaconda</strong></h3>
 <p><strong>Anaconda</strong> 是一个包含 <strong>Conda</strong> 包管理器的大型数据科学平台，它是一个 <strong>Python 和 R 数据科学平台</strong>，专为科学计算、机器学习、数据分析等任务而设计。</p>
 <ul>
 <li><strong>包含内容</strong>：
@@ -295,7 +298,7 @@
 </ul>
 </li>
 </ul>
-<h3 id="3-miniforge"><a class="markdownIt-Anchor" href="#3-miniforge"></a> 3. <strong>Miniforge</strong></h3>
+<h3 id="3-Miniforge">3. <strong>Miniforge</strong></h3>
 <p><strong>Miniforge</strong> 是一个轻量级的 Conda 发行版，它提供了 <strong>Conda</strong> 包管理器和基本的包管理功能，但不像 <strong>Anaconda</strong> 那样包含大量预安装的包。Miniforge 是由 <strong>conda-forge</strong> 社区维护的，主要面向那些希望以最小化的方式安装 Conda 环境的用户。</p>
 <ul>
 <li><strong>包含内容</strong>：
@@ -318,7 +321,7 @@
 </ul>
 </li>
 </ul>
-<h3 id="区别与联系"><a class="markdownIt-Anchor" href="#区别与联系"></a> <strong>区别与联系</strong></h3>
+<h3 id="区别与联系"><strong>区别与联系</strong></h3>
 <table>
 <thead>
 <tr>
@@ -373,26 +376,26 @@
 </tr>
 </tbody>
 </table>
-<h3 id="总结"><a class="markdownIt-Anchor" href="#总结"></a> <strong>总结</strong></h3>
+<h3 id="总结"><strong>总结</strong></h3>
 <ul>
 <li><strong>Conda</strong>：一个包管理工具和环境管理工具，可以与不同的发行版一起使用。</li>
 <li><strong>Anaconda</strong>：一个完整的数据科学平台，包含 Conda 和很多常用的数据科学工具和库，适合初学者和需要完整工具的用户。</li>
 <li><strong>Miniforge</strong>：一个轻量级的 Conda 发行版，适合那些需要更小体积、更灵活的环境，并且希望使用社区驱动的包（<strong>conda-forge</strong>）的用户。</li>
 </ul>
 <p>如果你需要一个即开即用、包含大量预装工具的完整平台，<strong>Anaconda</strong> 是一个好选择。如果你想要一个轻量化、灵活的环境，可以选择 <strong>Miniforge</strong>，并手动选择安装所需的包。<strong>Conda</strong> 则是这些工具的核心，它提供了包和环境管理的功能，可以与 Anaconda 或 Miniforge 一起使用。</p>
-<h1 id="anaconda"><a class="markdownIt-Anchor" href="#anaconda"></a> <strong>Anaconda</strong></h1>
+<h1><strong>Anaconda</strong></h1>
 <blockquote>
 <p><strong>Anaconda</strong> 是一个开源的 Python 和 R 数据科学平台，它提供了一个简单的环境管理工具，用于创建虚拟环境并管理包。</p>
 <p><code>Archiconda</code> 似乎是一个打字错误，正确的名称是 <strong>Anaconda</strong>。</p>
 <p>以下是关于 Anaconda 和虚拟环境的详细解释，以及在 YOLOv5 中如何使用它们。</p>
-<h3 id="anaconda-简介"><a class="markdownIt-Anchor" href="#anaconda-简介"></a> Anaconda 简介</h3>
+<h3 id="Anaconda-简介">Anaconda 简介</h3>
 <p>Anaconda 是一个 Python 包和环境管理器，它使得在不同项目中使用不同版本的 Python 和包变得非常容易。使用 Anaconda，你可以：</p>
 <ul>
 <li>创建多个虚拟环境，每个环境中可以有不同的 Python 版本和依赖库。</li>
 <li>通过 <code>conda</code> 包管理器来安装、升级和删除库和工具。</li>
 <li>使用 Anaconda 提供的包和工具，尤其是在数据科学、机器学习和人工智能领域。</li>
 </ul>
-<h3 id="虚拟环境的作用"><a class="markdownIt-Anchor" href="#虚拟环境的作用"></a> 虚拟环境的作用</h3>
+<h3 id="虚拟环境的作用">虚拟环境的作用</h3>
 <p>虚拟环境是一个隔离的 Python 环境，其中包括一个特定版本的 Python 和你需要的所有库。每个项目都可以拥有独立的虚拟环境，这样它们就不会彼此干扰，也不会影响全局 Python 环境。</p>
 <p>创建虚拟环境的好处：</p>
 <ul>
@@ -400,9 +403,9 @@
 <li><strong>管理 Python 版本</strong>：你可以为每个项目指定不同的 Python 版本。</li>
 <li><strong>便于部署</strong>：虚拟环境使得在不同机器或团队成员之间迁移项目变得简单。</li>
 </ul>
-<h3 id="在-yolov5-中使用-anaconda-虚拟环境"><a class="markdownIt-Anchor" href="#在-yolov5-中使用-anaconda-虚拟环境"></a> 在 YOLOv5 中使用 Anaconda 虚拟环境</h3>
+<h3 id="在-YOLOv5-中使用-Anaconda-虚拟环境">在 YOLOv5 中使用 Anaconda 虚拟环境</h3>
 <p>YOLOv5 依赖于多个 Python 库和工具，使用虚拟环境可以确保它在干净的环境中运行，不受其他项目或全局安装的影响。你可以按照以下步骤在 Anaconda 中创建虚拟环境并安装 YOLOv5。</p>
-<h3 id="步骤使用-anaconda-虚拟环境搭建-yolov5"><a class="markdownIt-Anchor" href="#步骤使用-anaconda-虚拟环境搭建-yolov5"></a> 步骤：使用 Anaconda 虚拟环境搭建 YOLOv5</h3>
+<h3 id="步骤：使用-Anaconda-虚拟环境搭建-YOLOv5">步骤：使用 Anaconda 虚拟环境搭建 YOLOv5</h3>
 <ol>
 <li>
 <p><strong>安装 Anaconda</strong> 如果你还没有安装 Anaconda，可以从 Anaconda 官方网站 下载并安装 Anaconda。安装完成后，确保 <code>conda</code> 命令在你的终端中可用。</p>
@@ -429,24 +432,24 @@
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">python detect.py --source data/images --weights yolov5s.pt</span><br></pre></td></tr></table></figure>
 <p>这将使用预训练的 YOLOv5s 权重文件对 <code>data/images</code> 文件夹中的图像进行推理。</p>
 </blockquote>
-<h3 id="为什么在-yolov5-中使用虚拟环境"><a class="markdownIt-Anchor" href="#为什么在-yolov5-中使用虚拟环境"></a> 为什么在 YOLOv5 中使用虚拟环境？</h3>
+<h3 id="为什么在-YOLOv5-中使用虚拟环境？">为什么在 YOLOv5 中使用虚拟环境？</h3>
 <ol>
 <li><strong>依赖管理</strong>：YOLOv5 依赖的库（如 PyTorch、OpenCV、Matplotlib 等）可能与其他项目使用的库版本不同。虚拟环境能确保 YOLOv5 的依赖不会干扰其他项目。</li>
 <li><strong>简化设置</strong>：使用虚拟环境可以避免全局 Python 安装的冲突，确保每个项目使用的库版本是独立且合适的。</li>
 <li><strong>跨平台一致性</strong>：YOLOv5 的代码和依赖在不同平台（Windows、Linux、macOS）上可能有所不同，虚拟环境帮助确保你在不同机器上可以复现相同的环境。</li>
 </ol>
-<h3 id="总结-2"><a class="markdownIt-Anchor" href="#总结-2"></a> 总结</h3>
+<h3 id="总结-2">总结</h3>
 <p><code>Anaconda</code> 虚拟环境是一种隔离的 Python 环境，它能帮助你管理不同项目之间的依赖。使用虚拟环境可以避免库版本冲突，并确保你的 YOLOv5 安装和运行过程干净、稳定。在 YOLOv5 的开发过程中，虚拟环境是一个非常有用的工具，能帮助你快速搭建并测试模型，同时避免与其他项目的干扰。</p>
-<h1 id="miniforge"><a class="markdownIt-Anchor" href="#miniforge"></a> miniforge</h1>
+<h1>miniforge</h1>
 <p><strong>Miniforge</strong> 是一个轻量级的开源 Python 环境管理工具，类似于 <strong>Anaconda</strong>，但它更加简洁、快速，并且完全基于 <strong>Conda-forge</strong> 包管理仓库。</p>
 <p>Miniforge 提供了一个与 Anaconda 类似的环境管理工具，但它默认只使用 Conda-forge 作为包源，这意味着它不包括 Anaconda 的默认包源，也不包含 Anaconda 自带的额外包和工具，因此其体积较小。</p>
-<h3 id="miniforge-简介"><a class="markdownIt-Anchor" href="#miniforge-简介"></a> Miniforge 简介</h3>
+<h3 id="Miniforge-简介">Miniforge 简介</h3>
 <ul>
 <li><strong>Conda-forge</strong>：Miniforge 默认使用的是 <strong>Conda-forge</strong>，这是一个社区驱动的开源 Conda 包仓库，提供了大量的开源 Python 包。使用 Conda-forge 的好处在于它能够保证更快速的更新和更高的包兼容性。</li>
 <li><strong>轻量化</strong>：Miniforge 的安装包比 Anaconda 更加轻量，并且没有冗余的包，因此特别适合那些只需要 Conda 环境管理、无需附加工具的人。</li>
 <li><strong>平台兼容性</strong>：Miniforge 可以在 <strong>Windows</strong>、<strong>Linux</strong> 和 <strong>macOS</strong> 上使用，它提供了与 Anaconda 相似的功能，但没有预装 Anaconda 的那些默认包。</li>
 </ul>
-<h3 id="miniforge-与-anaconda-的区别"><a class="markdownIt-Anchor" href="#miniforge-与-anaconda-的区别"></a> Miniforge 与 Anaconda 的区别</h3>
+<h3 id="Miniforge-与-Anaconda-的区别">Miniforge 与 Anaconda 的区别</h3>
 <ol>
 <li><strong>安装包大小</strong>：
 <ul>
@@ -467,7 +470,7 @@
 </ul>
 </li>
 </ol>
-<h3 id="在-yolov5-环境搭建中-miniforge-的作用"><a class="markdownIt-Anchor" href="#在-yolov5-环境搭建中-miniforge-的作用"></a> 在 YOLOv5 环境搭建中 Miniforge 的作用</h3>
+<h3 id="在-YOLOv5-环境搭建中-Miniforge-的作用">在 YOLOv5 环境搭建中 Miniforge 的作用</h3>
 <p>在 YOLOv5 的环境搭建过程中，Miniforge 起到的作用与 Anaconda 相似。使用 Miniforge 可以帮助你创建 Python 虚拟环境并管理依赖包，确保 YOLOv5 环境的独立性和可移植性。特别是在某些机器上，Miniforge 由于其小巧和快速的特点，可能更加适合一些不需要过多工具和库的用户。</p>
 <p><strong>搭建 YOLOv5 环境时，Miniforge 的优势主要体现在以下几个方面：</strong></p>
 <ol>
@@ -475,12 +478,12 @@
 <li><strong>更轻量级</strong>： 对于一些只关心核心 Python 环境而不需要其他大包（如 Jupyter、Spyder 等）的用户，Miniforge 提供了一个非常精简的环境，减少了不必要的磁盘占用。</li>
 <li><strong>与 YOLOv5 完美兼容</strong>： YOLOv5 本身基于 PyTorch 和一些常用 Python 库（如 OpenCV、NumPy、Matplotlib 等），这些库都可以通过 <code>conda-forge</code> 安装。因此，Miniforge 完全可以满足 YOLOv5 的依赖要求，并且可以通过 Conda 简单的命令安装这些库。</li>
 </ol>
-<h2 id="miniforge安装过程"><a class="markdownIt-Anchor" href="#miniforge安装过程"></a> miniforge安装过程</h2>
+<h2 id="miniforge安装过程">miniforge安装过程</h2>
 <p>1.去官网下载相关包<a class="link"   target="_blank" rel="noopener" href="https://github.com/conda-forge/miniforge/releases?page=1" >https://github.com/conda-forge/miniforge/releases?page=1<i class="fas fa-external-link-alt"></i></a></p>
 <p>（我一开始是下载最新版本的 Release 24.11.0-0 Latest，但是安装到最后告诉我xxxx东西后面不在这里安装了，要自己独立安装，吓得我赶紧找到那个老版本进行下载os:真的很怕配环境有多余的麻烦，后面就下了Release 24.7.1- Latest）</p>
 <p>2.去到那个下载目录，我自己单独给这个文件建立了新目录</p>
 <blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201519499.png"  alt="image-20241220151940420" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201519499.png"  alt="image-20241220151940420"></p>
 <blockquote>
 <p>在终端运行</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sh Mambaforge-24.7.1-0-Linux-aarch64.sh</span><br></pre></td></tr></table></figure>
@@ -492,23 +495,23 @@
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br></pre></td><td class="code"><pre><span class="line">Transaction finished</span><br><span class="line"></span><br><span class="line">To activate this environment, use:</span><br><span class="line"></span><br><span class="line">    micromamba activate /home/linger/mambaforge</span><br><span class="line"></span><br><span class="line">Or to execute a single command in this environment, use:</span><br><span class="line"></span><br><span class="line">    micromamba run -p /home/linger/mambaforge mycommand</span><br><span class="line"></span><br><span class="line">installation finished.</span><br><span class="line">Do you wish to update your shell profile to automatically initialize conda?</span><br><span class="line">This will activate conda on startup and change the command prompt when activated.</span><br><span class="line">If you&#x27;d prefer that conda&#x27;s base environment not be activated on startup,</span><br><span class="line">   run the following command when conda is activated:</span><br><span class="line"></span><br><span class="line">conda config --set auto_activate_base false</span><br><span class="line"></span><br><span class="line">You can undo this by running `conda init --reverse $SHELL`? [yes|no]</span><br><span class="line">[no] &gt;&gt;&gt; </span><br><span class="line">You have chosen to not have conda modify your shell scripts at all.</span><br><span class="line">To activate conda&#x27;s base environment in your current shell session:</span><br><span class="line"></span><br><span class="line">eval &quot;$(/home/linger/mambaforge/bin/conda shell.YOUR_SHELL_NAME hook)&quot; </span><br><span class="line"></span><br><span class="line">To install conda&#x27;s shell functions for easier access, first activate, then:</span><br><span class="line"></span><br><span class="line">conda init</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 <p>5.直接按照这上面的指令没有用，安装下面操作进行环境初始化</p>
 <blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201458567.png"  alt="image-20241220145849370" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201458567.png"  alt="image-20241220145849370"></p>
 <p>你得直接去</p>
 <blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201459781.png"  alt="image-20241220145920737" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201459781.png"  alt="image-20241220145920737"></p>
 <p>命令行去到这个地方里面，运行activate使得base环境运行起来之后</p>
 <p>你才能使用conda init的命令</p>
 <p>后面重启shell就可以在shell端使用conda相关命令</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201500878.png"  alt="image-20241220150055837" ></p>
-<hr />
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201500878.png"  alt="image-20241220150055837"></p>
+<hr>
 <p>我换了一个7.1.2的安装包之后</p>
 <p>就不需要进行上面的步骤了</p>
 <p>很好</p>
 </blockquote>
 </blockquote>
-<h1 id="conda"><a class="markdownIt-Anchor" href="#conda"></a> conda</h1>
+<h1>conda</h1>
 <p><strong>Conda</strong> 是一个 <strong>开源的包管理器</strong> 和 <strong>环境管理器</strong>，专门用于管理和部署 <strong>软件包</strong>，特别是在数据科学、机器学习、科学计算等领域中的 Python 包和其它依赖。Conda 的目标是简化软件包的安装、版本控制、依赖关系管理以及虚拟环境的创建与管理。</p>
-<h3 id="conda-的主要功能"><a class="markdownIt-Anchor" href="#conda-的主要功能"></a> Conda 的主要功能</h3>
+<h3 id="Conda-的主要功能">Conda 的主要功能</h3>
 <ol>
 <li>
 <p><strong>包管理</strong>： Conda 使得用户可以轻松地安装、升级和删除软件包。它不仅支持 Python 包，还支持其他语言（如 R、Ruby、Lua、Scala、Java 等）的包管理。</p>
@@ -545,7 +548,7 @@
 <p>例如，如果你安装一个包，Conda 会自动检查并安装它所依赖的其他包，而无需用户干预。</p>
 </li>
 </ol>
-<h3 id="conda-的优势"><a class="markdownIt-Anchor" href="#conda-的优势"></a> Conda 的优势</h3>
+<h3 id="Conda-的优势">Conda 的优势</h3>
 <ol>
 <li><strong>简化包和环境管理</strong>： Conda 提供了一个统一的方式来管理项目的包和环境，避免了依赖冲突和版本不一致的问题。这对于数据科学、机器学习、深度学习等领域尤其重要，因为这些领域依赖多个不同的库和工具，Conda 提供了一个干净且可复现的环境。</li>
 <li><strong>解决依赖冲突</strong>： Conda 会自动解决包的依赖关系和版本冲突。与手动安装或使用传统的包管理工具（如 pip）相比，Conda 可以更加智能地选择兼容的包版本，从而避免很多常见的依赖问题。</li>
@@ -553,7 +556,7 @@
 <li><strong>支持多语言</strong>： Conda 不仅支持 Python，还支持其他编程语言的包管理，如 <strong>R</strong>、<strong>Ruby</strong>、<strong>Java</strong>、<strong>Lua</strong> 等，适合多语言项目的管理。</li>
 <li><strong>广泛的社区支持</strong>： Conda 拥有广泛的社区支持，尤其是 <strong>Conda-Forge</strong>（一个社区驱动的 Conda 包仓库）。Conda-Forge 提供了成千上万的高质量包，几乎涵盖了所有常用的开源软件包。</li>
 </ol>
-<h3 id="conda-与其他包管理工具的比较"><a class="markdownIt-Anchor" href="#conda-与其他包管理工具的比较"></a> Conda 与其他包管理工具的比较</h3>
+<h3 id="Conda-与其他包管理工具的比较">Conda 与其他包管理工具的比较</h3>
 <ol>
 <li><strong>与 pip 的比较</strong>：
 <ul>
@@ -574,13 +577,13 @@
 </ul>
 </li>
 </ol>
-<h3 id="conda-的使用案例"><a class="markdownIt-Anchor" href="#conda-的使用案例"></a> Conda 的使用案例</h3>
+<h3 id="Conda-的使用案例">Conda 的使用案例</h3>
 <ol>
 <li><strong>数据科学和机器学习</strong>： 数据科学家和机器学习工程师常使用 Conda 创建隔离的 Python 环境，并安装和管理相关库（如 <strong>NumPy</strong>、<strong>Pandas</strong>、<strong>Scikit-learn</strong>、<strong>TensorFlow</strong>、<strong>PyTorch</strong> 等）。Conda 使得安装和管理这些复杂的库变得更加容易。</li>
 <li><strong>跨平台开发</strong>： Conda 支持 Windows、Linux 和 macOS 系统，可以帮助开发人员在多个平台上创建一致的开发环境。</li>
 <li><strong>共享环境配置</strong>： 通过导出和共享环境配置文件（如 <code>environment.yml</code>），开发者可以确保团队成员和不同系统上的开发环境保持一致，避免了“在我的机器上可以工作”的问题。</li>
 </ol>
-<h3 id="安装-conda"><a class="markdownIt-Anchor" href="#安装-conda"></a> 安装 Conda</h3>
+<h3 id="安装-Conda">安装 Conda</h3>
 <ol>
 <li><strong>Miniconda</strong>：是 Conda 的最小化安装版本，只包含 Conda 和一些基本工具，非常适合需要轻量化安装的用户。</li>
 <li><strong>Anaconda</strong>：是包含 Conda、Python、以及大量常见数据科学库（如 NumPy、Pandas、Jupyter 等）的完整发行版。</li>
@@ -590,9 +593,9 @@
 <li><strong>Miniconda</strong>：Miniconda 官网</li>
 <li><strong>Anaconda</strong>：Anaconda 官网</li>
 </ul>
-<h3 id="总结-3"><a class="markdownIt-Anchor" href="#总结-3"></a> 总结</h3>
+<h3 id="总结-3">总结</h3>
 <p><strong>Conda</strong> 是一个非常强大的包管理工具，适用于 Python 和其他编程语言的包和环境管理。它能够高效地解决依赖关系，支持跨平台操作，且与 <code>pip</code> 和 <code>virtualenv</code> 等工具相比，提供了更多的功能和灵活性。在数据科学、机器学习等领域，Conda 是管理复杂环境和依赖的首选工具。</p>
-<h1 id="minforge中conda相关命令"><a class="markdownIt-Anchor" href="#minforge中conda相关命令"></a> minforge中conda相关命令</h1>
+<h1>minforge中conda相关命令</h1>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">conda env list</span><br><span class="line"></span><br><span class="line"># conda environments:</span><br><span class="line">#</span><br><span class="line">base                  *  /home/username/miniforge3</span><br><span class="line">myenv                    /home/username/miniforge3/envs/myenv</span><br><span class="line">anotherenv               /home/username/miniforge3/envs/anotherenv</span><br><span class="line">这两条命令都会列出所有已创建的 Conda 环境，并标记当前激活的环境。</span><br><span class="line"></span><br><span class="line">conda deactivate</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/PolarisRisingWar/article/details/138535932" >https://blog.csdn.net/PolarisRisingWar/article/details/138535932<i class="fas fa-external-link-alt"></i></a></p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"># 查看当前可以下载的openssl版本</span><br><span class="line">conda search openssl</span><br></pre></td></tr></table></figure>
@@ -601,19 +604,19 @@
    <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"># 停用环境：</span><br><span class="line">conda deactivate</span><br></pre></td></tr></table></figure>
    <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"># 导出环境配置到文件</span><br><span class="line">conda list --export &gt; environment.yml</span><br></pre></td></tr></table></figure>
    <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"># 然后，其他人可以使用该配置文件来重新创建相同的环境</span><br><span class="line">conda env create -f environment.yml</span><br></pre></td></tr></table></figure>
-<h1 id="numpy"><a class="markdownIt-Anchor" href="#numpy"></a> numpy</h1>
+<h1>numpy</h1>
 <p><strong>这个线性代数库是下载pytorch的前提</strong></p>
-<h2 id="尝试过程"><a class="markdownIt-Anchor" href="#尝试过程"></a> 尝试过程</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201617050.png"  alt="image-20241220161746953" ></p>
+<h2 id="尝试过程">尝试过程</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201617050.png"  alt="image-20241220161746953"></p>
 <blockquote>
 <p>好像直接从pip中下是不行的</p>
 <p>要从whl文件里去找预编译好的numpy才行</p>
 </blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201637200.png"  alt="image-20241220163722134" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201637200.png"  alt="image-20241220163722134"></p>
 <blockquote>
 <p>尝试失败，开始找原因</p>
 </blockquote>
-<h2 id="查找"><a class="markdownIt-Anchor" href="#查找"></a> 查找</h2>
+<h2 id="查找">查找</h2>
 <p>尝试一：<a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/sinat_26811377/article/details/99947448" >https://blog.csdn.net/sinat_26811377/article/details/99947448<i class="fas fa-external-link-alt"></i></a></p>
 <blockquote>
 <p>看完这个文章，我觉得我还是找个numpy的预编译版本 那个torch好像只是torch的预编译文件</p>
@@ -624,44 +627,44 @@
 <blockquote>
 <p>其实是有的</p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://pypi.org/project/numpy/#files" >https://pypi.org/project/numpy/#files<i class="fas fa-external-link-alt"></i></a></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201649361.png"  alt="image-20241220164958303" ></p>
-<hr />
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201652751.png"  alt="image-20241220165245677" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201649361.png"  alt="image-20241220164958303"></p>
+<hr>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201652751.png"  alt="image-20241220165245677"></p>
 <p>下载的时候注意，线看好release history并且选择想要的版本</p>
 <p>最后再点击download去选择对应平台的文件下载</p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://pypi.org/project/numpy/1.19.0/#files" >https://pypi.org/project/numpy/1.19.0/#files<i class="fas fa-external-link-alt"></i></a></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201653754.png"  alt="image-20241220165341688" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201653754.png"  alt="image-20241220165341688"></p>
 <p>最后选择下这个</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201657981.png"  alt="image-20241220165730901" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201657981.png"  alt="image-20241220165730901"></p>
 <p>直接预编译下载就是不行啊</p>
 <p>崩溃</p>
 </blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201647858.png"  alt="image-20241220164744775" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201647858.png"  alt="image-20241220164744775"></p>
 <blockquote>
 <p>这是另一种方案，换了个版本的话就能够直接pip下载成功</p>
 <p>之前我是想下numpy1.19.0而已，但是这个版本直接pip不成功</p>
 </blockquote>
-<h2 id="试试numpy1200"><a class="markdownIt-Anchor" href="#试试numpy1200"></a> 试试numpy1.20.0</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201700947.png"  alt="image-20241220170005888" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201701338.png"  alt="image-20241220170122265" ></p>
+<h2 id="试试numpy1-20-0">试试numpy1.20.0</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201700947.png"  alt="image-20241220170005888"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201701338.png"  alt="image-20241220170122265"></p>
 <blockquote>
 <p>好像是没安装模块</p>
 <p>再试一下</p>
 </blockquote>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201702993.png"  alt="image-20241220170243903" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201703648.png"  alt="image-20241220170316455" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201702993.png"  alt="image-20241220170243903"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412201703648.png"  alt="image-20241220170316455"></p>
 <blockquote>
 <p>还是不行，太奇怪了</p>
 <p>下班，明天再搞</p>
 </blockquote>
-<h2 id="看看chatgpt"><a class="markdownIt-Anchor" href="#看看chatgpt"></a> 看看chatgpt</h2>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231012687.png"  alt="image-20241223101239436" ></p>
+<h2 id="看看chatgpt">看看chatgpt</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231012687.png"  alt="image-20241223101239436"></p>
 <p>还需要下openssl</p>
-<h1 id="openssl"><a class="markdownIt-Anchor" href="#openssl"></a> openssl</h1>
+<h1>openssl</h1>
 <ul>
 <li><strong>下numpy前需要这个库</strong></li>
 </ul>
-<h2 id="过程"><a class="markdownIt-Anchor" href="#过程"></a> 过程</h2>
+<h2 id="过程">过程</h2>
 <ul>
 <li>
 <p>直接从conda下载是不行的</p>
@@ -671,9 +674,9 @@
 </blockquote>
 </li>
 </ul>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231015601.png"  alt="image-20241223101533361" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231015601.png"  alt="image-20241223101533361"></p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://www.oomake.com/download/openssl" >https://www.oomake.com/download/openssl<i class="fas fa-external-link-alt"></i></a></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231013446.png"  alt="image-20241223101339350" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231013446.png"  alt="image-20241223101339350"></p>
 <blockquote>
 <p>拿到源码要自己编译</p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/wmx843230304wmx/article/details/102825150" >https://blog.csdn.net/wmx843230304wmx/article/details/102825150<i class="fas fa-external-link-alt"></i></a></p>
@@ -690,31 +693,31 @@
 <blockquote>
 <p>这个指令不完整 交叉编译工具链还需要重新设计</p>
 </blockquote>
-<hr />
+<hr>
 <p>算了</p>
 <p>还是试试用这个 能编译出  但是不懂能不能用</p>
 <blockquote>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/wmx843230304wmx/article/details/102825150" >https://blog.csdn.net/wmx843230304wmx/article/details/102825150<i class="fas fa-external-link-alt"></i></a></p>
 </blockquote>
 </blockquote>
-<hr />
+<hr>
 <blockquote>
 <p><a class="link"   target="_blank" rel="noopener" href="https://snapshots.linaro.org/gnu-toolchain/?_gl=1*1upi1eh*_ga*NTk4NDM3NDM2LjE3MzQ5MjU0NzY.*_ga_E12E6FXFVK*MTczNDkyNTQ3NS4xLjAuMTczNDkyNTQ3NS4wLjAuMA" >https://snapshots.linaro.org/gnu-toolchain/?_gl=1*1upi1eh*_ga*NTk4NDM3NDM2LjE3MzQ5MjU0NzY.*_ga_E12E6FXFVK*MTczNDkyNTQ3NS4xLjAuMTczNDkyNTQ3NS4wLjAuMA<i class="fas fa-external-link-alt"></i></a>…</p>
-<hr />
+<hr>
 </blockquote>
-<h2 id="在arrch64中的conda虚拟环境中安装"><a class="markdownIt-Anchor" href="#在arrch64中的conda虚拟环境中安装"></a> 在arrch64中的conda虚拟环境中安装</h2>
+<h2 id="在arrch64中的conda虚拟环境中安装">在arrch64中的conda虚拟环境中安装</h2>
 <ul>
 <li>这里省略了新建的步骤</li>
 </ul>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231537138.png"  alt="image-20241223153743908" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231540425.png"  alt="image-20241223154014336" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231537138.png"  alt="image-20241223153743908"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231540425.png"  alt="image-20241223154014336"></p>
 <blockquote>
 <p>完美安装openssl后安装numpy成功</p>
 <p>返回我们的pytorch</p>
 </blockquote>
-<h1 id="pytorch"><a class="markdownIt-Anchor" href="#pytorch"></a> pytorch</h1>
+<h1>pytorch</h1>
 <p>安装了这么多忘记检查适配问题了</p>
-<h2 id="pytorch版本查看"><a class="markdownIt-Anchor" href="#pytorch版本查看"></a> pytorch版本查看</h2>
+<h2 id="pytorch版本查看">pytorch版本查看</h2>
 <ul>
 <li>要综合看刷机版本 看刷机内置的python版本</li>
 <li>pytorch也对应着的pytorch版本</li>
@@ -724,11 +727,11 @@
 <blockquote>
 <p>本次环境的jetpack5.1</p>
 <p>最后选择下这个</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231604394.png"  alt="image-20241223160400331" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231604394.png"  alt="image-20241223160400331"></p>
 </blockquote>
 <p>**下面这些没有一一验证过，算了</p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://github.com/pytorch/vision#installation" >https://github.com/pytorch/vision#installation<i class="fas fa-external-link-alt"></i></a></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231608424.png"  alt="image-20241223160809367" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231608424.png"  alt="image-20241223160809367"></p>
 <blockquote>
 <p>要查看 Jetson 适配的 PyTorch 版本，您可以参考以下几种途径：</p>
 <ol>
@@ -780,28 +783,28 @@
 <p>总结</p>
 <p>要查看适配的 PyTorch 版本，推荐访问 NVIDIA 的官方文档和论坛，查看最新的 JetPack 和 CUDA 版本对应的 PyTorch 版本。同时，您可以通过 PyTorch 官网和 GitHub 仓库获取最新的安装信息。</p>
 </blockquote>
-<h2 id="安装pytorch"><a class="markdownIt-Anchor" href="#安装pytorch"></a> 安装pytorch</h2>
+<h2 id="安装pytorch">安装pytorch</h2>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/wanggao_1990/article/details/135077915" >https://blog.csdn.net/wanggao_1990/article/details/135077915<i class="fas fa-external-link-alt"></i></a></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231611264.png"  alt="image-20241223161139180" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231611264.png"  alt="image-20241223161139180"></p>
 <blockquote>
 <p>尝试安装之后感觉有问题</p>
 <p>torch适配的python版本和虚拟环境的python版本不一致</p>
 <p>但是本地的python版本是3.8</p>
 <p>需要修改一下</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231645222.png"  alt="image-20241223164527114" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412231645222.png"  alt="image-20241223164527114"></p>
 <p>完美</p>
 </blockquote>
 <p>完蛋了</p>
 <p>准备装vison的时候发现适配的sdk刷机的时候都没安装</p>
-<h1 id="第一步-cuda"><a class="markdownIt-Anchor" href="#第一步-cuda"></a> 第一步 cuda</h1>
+<h1>第一步 cuda</h1>
 <ul>
 <li>刷机的时候忘记安装了</li>
 <li>后面又刷机看上面来了一遍</li>
 </ul>
-<h1 id="安装tensorrt"><a class="markdownIt-Anchor" href="#安装tensorrt"></a> 安装tensorRT</h1>
-<h2 id="安装版本"><a class="markdownIt-Anchor" href="#安装版本"></a> 安装版本</h2>
+<h1>安装tensorRT</h1>
+<h2 id="安装版本">安装版本</h2>
 <p>根据你提供的 CUDA 版本信息：<strong>CUDA 11.4</strong>，适配的 <strong>TensorRT</strong> 版本通常需要与 CUDA 版本兼容。每个版本的 TensorRT 都会与特定版本的 CUDA 进行绑定，确保最大程度的兼容性和性能。</p>
-<h3 id="tensorrt-与-cuda-版本的兼容性"><a class="markdownIt-Anchor" href="#tensorrt-与-cuda-版本的兼容性"></a> TensorRT 与 CUDA 版本的兼容性</h3>
+<h3 id="TensorRT-与-CUDA-版本的兼容性">TensorRT 与 CUDA 版本的兼容性</h3>
 <p>从 <strong>TensorRT 7.x</strong> 和 <strong>TensorRT 8.x</strong> 版本开始，TensorRT 对应的 CUDA 版本通常如下：</p>
 <ul>
 <li><strong>TensorRT 7.x</strong> 支持：
@@ -821,52 +824,52 @@
 </li>
 </ul>
 <p>对于 <strong>CUDA 11.4</strong>，<strong>TensorRT 8.x</strong> 版本是适配的最佳选择。具体而言，<strong>TensorRT 8.2</strong> 或 <strong>TensorRT 8.0</strong> 版本通常与 CUDA 11.4 完全兼容。</p>
-<h3 id="推荐的-tensorrt-版本"><a class="markdownIt-Anchor" href="#推荐的-tensorrt-版本"></a> 推荐的 TensorRT 版本</h3>
+<h3 id="推荐的-TensorRT-版本">推荐的 TensorRT 版本</h3>
 <p>对于 CUDA 11.4（版本 <code>11.4.315</code>），你应该使用 <strong>TensorRT 8.0 或更高版本（如 8.2）</strong>。你可以从 NVIDIA 官网下载相应版本的 TensorRT。</p>
-<h3 id="下载链接"><a class="markdownIt-Anchor" href="#下载链接"></a> 下载链接</h3>
+<h3 id="下载链接">下载链接</h3>
 <ul>
 <li>你可以在 <a class="link"   target="_blank" rel="noopener" href="https://developer.nvidia.com/tensorrt/downloads" >NVIDIA TensorRT 下载页面<i class="fas fa-external-link-alt"></i></a> 中找到适配 CUDA 11.4 的 TensorRT 版本。</li>
 </ul>
-<h3 id="版本匹配小贴士"><a class="markdownIt-Anchor" href="#版本匹配小贴士"></a> 版本匹配小贴士：</h3>
+<h3 id="版本匹配小贴士：">版本匹配小贴士：</h3>
 <ul>
 <li>确保选择与 CUDA 版本和操作系统相匹配的 TensorRT 安装包。</li>
 <li>在安装时注意查看 <code>README</code> 或 <code>Installation Guide</code>，以确保版本之间没有已知的兼容性问题。</li>
 </ul>
 <p>总的来说，<strong>TensorRT 8.0 或 8.2</strong> 是与 <strong>CUDA 11.4</strong> 完全兼容的版本。</p>
-<h2 id="网站"><a class="markdownIt-Anchor" href="#网站"></a> 网站</h2>
+<h2 id="网站">网站</h2>
 <p><a class="link"   target="_blank" rel="noopener" href="https://developer.nvidia.com/nvidia-tensorrt-8x-download" >https://developer.nvidia.com/nvidia-tensorrt-8x-download<i class="fas fa-external-link-alt"></i></a></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071150798.png"  alt="image-20250107115043682" ></p>
-<h2 id="过程-2"><a class="markdownIt-Anchor" href="#过程-2"></a> 过程</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071150798.png"  alt="image-20250107115043682"></p>
+<h2 id="过程-2">过程</h2>
 <p>下载对应版本之后（我下载的是deb）</p>
 <blockquote>
 <p>sudo dpkg -i &lt;package_name&gt;.deb</p>
 <p>用这个安装就可以了</p>
 </blockquote>
-<h1 id="pycharm配置已经有的conda环境"><a class="markdownIt-Anchor" href="#pycharm配置已经有的conda环境"></a> pycharm配置已经有的conda环境</h1>
+<h1>pycharm配置已经有的conda环境</h1>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">#首先获取所需要的conda的位置</span><br><span class="line">conda info --envs</span><br><span class="line"></span><br><span class="line"># 比如</span><br><span class="line"># conda environments:</span><br><span class="line">base                  *  /home/user/miniconda3</span><br><span class="line">myenv                    /home/user/miniconda3/envs/myenv</span><br><span class="line">otherenv                 /home/user/miniconda3/envs/otherenv</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 <p>然后</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071747112.png"  alt="image-20250107174748011" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071748896.png"  alt="image-20250107174812808" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071748899.png"  alt="image-20250107174846833" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071747112.png"  alt="image-20250107174748011"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071748896.png"  alt="image-20250107174812808"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071748899.png"  alt="image-20250107174846833"></p>
 <blockquote>
 <p>然后选择上面的虚拟环境地址中的bin/python里面的对应关系</p>
 <p>apply即可</p>
 </blockquote>
 <p>conda create --name yolov7env python=3.8</p>
-<h1 id="opencv的cuda加速版本的编译和配置"><a class="markdownIt-Anchor" href="#opencv的cuda加速版本的编译和配置"></a> opencv的cuda加速版本的编译和配置</h1>
-<h2 id="参考"><a class="markdownIt-Anchor" href="#参考"></a> 参考</h2>
+<h1>opencv的cuda加速版本的编译和配置</h1>
+<h2 id="参考">参考</h2>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/qq_40243750/article/details/136028179" >https://blog.csdn.net/qq_40243750/article/details/136028179<i class="fas fa-external-link-alt"></i></a></p>
-<h2 id="尝试"><a class="markdownIt-Anchor" href="#尝试"></a> 尝试</h2>
+<h2 id="尝试">尝试</h2>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">#用tegrastats代替nvidia-smi在jetson agx xaiver中检测驱动是否安装</span><br><span class="line">tegrastats</span><br><span class="line"></span><br><span class="line">#检测cuda安装</span><br><span class="line">nvcc --version</span><br><span class="line"></span><br><span class="line">#检测cudnn安装</span><br><span class="line">cat /usr/include/cudnn_version.h | grep CUDNN_MAJOR -A 2</span><br><span class="line"></span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071815187.png"  alt="image-20250107181550131" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071822308.png"  alt="image-20250107182233255" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071815187.png"  alt="image-20250107181550131"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501071822308.png"  alt="image-20250107182233255"></p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line">cmake \ </span><br><span class="line">-D CMAKE_BUILD_TYPE=RELEASE \ </span><br><span class="line">-D BUILD_CUDA_STUBS=ON \         </span><br><span class="line">-D WITH_CUDA=ON \                   </span><br><span class="line">-D CUDA_ARCH_BIN=7.2 \ </span><br><span class="line">-D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-4.7.0/modules .. </span><br><span class="line"></span><br><span class="line"></span><br><span class="line">cmake -D CMAKE_BUILD_TYPE=RELEASE \</span><br><span class="line">-D BUILD_CUDA_STUBS=ON \</span><br><span class="line">-D WITH_CUDA=ON \</span><br><span class="line">-D CUDA_ARCH_BIN=7.2 \</span><br><span class="line">-D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-4.7.0/modules \</span><br><span class="line">..</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br></pre></td><td class="code"><pre><span class="line"># 这个下面的编译命令才是最终我使用的版本 上面那个好像是因为调试开启的原因不太ok</span><br><span class="line"># 也参考过失败的地方</span><br><span class="line">cmake  \</span><br><span class="line">-D CMAKE_BUILD_TYPE=RELEASE  \</span><br><span class="line">-D CMAKE_INSTALL_PREFIX=/usr/local/cv2  \</span><br><span class="line">-D CUDA_CUDA_LIBRARY=/usr/local/cuda-11.4/targets/aarch64-linux/lib/stubs/libcuda.so  \</span><br><span class="line">-D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-4.7.0/modules \</span><br><span class="line">-D OPENCV_GENERATE_PKGCONFIG=ON  \</span><br><span class="line">-D OPENCV_ENABLE_NONFREE=ON  \</span><br><span class="line">-D CUDA_ARCH_BIN= 7.2 \</span><br><span class="line">-D CUDA_FAST_MATH=1  \</span><br><span class="line">-D WITH_CUDA=ON  \</span><br><span class="line">-D WITH_TBB=ON  \</span><br><span class="line">-D WITH_V4L=ON  \</span><br><span class="line">-D WITH_OPENGL=ON  \</span><br><span class="line">-D WITH_CUBLAS=1  \</span><br><span class="line">-D WITH_NVCUVID=ON  \</span><br><span class="line">-D WITH_GSTREAMER=ON  \</span><br><span class="line">-D WITH_FFMPEG=ON  \</span><br><span class="line">-D WITH_GTK=ON  \</span><br><span class="line">-D WITH_QT=ON  \</span><br><span class="line">-D BUILD_NEW_PYTHON_SUPPORT=ON  \</span><br><span class="line">-D BUILD_opencv_python2=OFF  \</span><br><span class="line">-D BUILD_PYTHON_SUPPORT=ON  \</span><br><span class="line">-D BUILD_OPENCV_PYTHON3=ON  \</span><br><span class="line">-D BUILD_EXAMPLES=OFF  \</span><br><span class="line">-D BUILD_opencv_cudacodec=ON  \</span><br><span class="line">-D INSTALL_C_EXAMPLES=OFF  \</span><br><span class="line">-D INSTALL_PYTHON_EXAMPLES=OFF  \</span><br><span class="line">-D ENABLE_FAST_MATH=1  \</span><br><span class="line">-D BUILD_CUDA_STUBS=ON  \</span><br><span class="line">-D OPENCV_PYTHON3_VERSION=3.8 \</span><br><span class="line">-D PYTHON3_INCLUDE_PATH=/home/linger/mambaforge/envs/myenv/include/python3.8 \</span><br><span class="line">-D PYTHON3_LIBRARIES=/home/linger/mambaforge/envs/myenv/lib/python3.8 \</span><br><span class="line">-D PYTHON3_EXECUTABLE=/home/linger/mambaforge/envs/myenv/bin/python3 \</span><br><span class="line">..</span><br><span class="line"></span><br><span class="line"># 参考的原文链接：https://blog.csdn.net/weixin_43442574/article/details/119543860</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 <p>编译好之后配置环境变量</p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/qq_40243750/article/details/135481899" >https://blog.csdn.net/qq_40243750/article/details/135481899<i class="fas fa-external-link-alt"></i></a></p>
-<h2 id="相关命令"><a class="markdownIt-Anchor" href="#相关命令"></a> 相关命令</h2>
+<h2 id="相关命令">相关命令</h2>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">cp -r /usr/share/doc/libopencv-* ~/mambaforge/envs/myenv/lib/python3.8/site-packages/opencv_python.libs</span><br><span class="line"></span><br><span class="line"># 你可以通过以下命令列出虚拟环境中安装的所有库：</span><br><span class="line"></span><br><span class="line">pip list</span><br><span class="line"></span><br><span class="line">cp /usr/local/lib/libopencv*  ~/mambaforge/envs/myenv/lib/python3.8/site-packages/cv2/</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501131648267.png"  alt="image-20250113164829937" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501131648267.png"  alt="image-20250113164829937"></p>
 <blockquote>
 <p>现在需要重新安装</p>
 <p>让我来观察一下pip安装的东西会安装在什么地方</p>
@@ -876,7 +879,7 @@
 <p>这样不好</p>
 <p>想点办法</p>
 </blockquote>
-<h1 id="当前环境配置总结"><a class="markdownIt-Anchor" href="#当前环境配置总结"></a> 当前环境配置总结</h1>
+<h1>当前环境配置总结</h1>
 <blockquote>
 <p>20241220当前环境配置总结</p>
 </blockquote>
@@ -1049,7 +1052,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text"> 前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%88%B7%E6%9C%BA%E5%90%8E%E5%88%9D%E5%A7%8B%E7%8E%AF%E5%A2%83"><span class="nav-number">2.</span> <span class="nav-text"> 刷机后初始环境</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E5%B0%9D%E8%AF%95%E4%B8%80"><span class="nav-number">3.</span> <span class="nav-text"> 参考尝试一</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E5%B0%9D%E8%AF%95%E4%BA%8C"><span class="nav-number">4.</span> <span class="nav-text"> 参考尝试二</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E5%B0%9D%E8%AF%95%E4%B8%89"><span class="nav-number">5.</span> <span class="nav-text"> 参考尝试三</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%85%8D%E7%BD%AE%E7%8E%AF%E5%A2%83%E4%BA%86%E8%A7%A3"><span class="nav-number">6.</span> <span class="nav-text"> 配置环境了解</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#miniforge-conda-anaconda"><span class="nav-number">7.</span> <span class="nav-text"> Miniforge、Conda 、Anaconda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-conda"><span class="nav-number">7.0.1.</span> <span class="nav-text"> 1. Conda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-anaconda"><span class="nav-number">7.0.2.</span> <span class="nav-text"> 2. Anaconda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-miniforge"><span class="nav-number">7.0.3.</span> <span class="nav-text"> 3. Miniforge</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8C%BA%E5%88%AB%E4%B8%8E%E8%81%94%E7%B3%BB"><span class="nav-number">7.0.4.</span> <span class="nav-text"> 区别与联系</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">7.0.5.</span> <span class="nav-text"> 总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#anaconda"><span class="nav-number">8.</span> <span class="nav-text"> Anaconda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#anaconda-%E7%AE%80%E4%BB%8B"><span class="nav-number">8.0.1.</span> <span class="nav-text"> Anaconda 简介</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">8.0.2.</span> <span class="nav-text"> 虚拟环境的作用</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-yolov5-%E4%B8%AD%E4%BD%BF%E7%94%A8-anaconda-%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83"><span class="nav-number">8.0.3.</span> <span class="nav-text"> 在 YOLOv5 中使用 Anaconda 虚拟环境</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%AD%A5%E9%AA%A4%E4%BD%BF%E7%94%A8-anaconda-%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA-yolov5"><span class="nav-number">8.0.4.</span> <span class="nav-text"> 步骤：使用 Anaconda 虚拟环境搭建 YOLOv5</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9C%A8-yolov5-%E4%B8%AD%E4%BD%BF%E7%94%A8%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83"><span class="nav-number">8.0.5.</span> <span class="nav-text"> 为什么在 YOLOv5 中使用虚拟环境？</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93-2"><span class="nav-number">8.0.6.</span> <span class="nav-text"> 总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#miniforge"><span class="nav-number">9.</span> <span class="nav-text"> miniforge</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#miniforge-%E7%AE%80%E4%BB%8B"><span class="nav-number">9.0.1.</span> <span class="nav-text"> Miniforge 简介</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#miniforge-%E4%B8%8E-anaconda-%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="nav-number">9.0.2.</span> <span class="nav-text"> Miniforge 与 Anaconda 的区别</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-yolov5-%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E4%B8%AD-miniforge-%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">9.0.3.</span> <span class="nav-text"> 在 YOLOv5 环境搭建中 Miniforge 的作用</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#miniforge%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B"><span class="nav-number">9.1.</span> <span class="nav-text"> miniforge安装过程</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#conda"><span class="nav-number">10.</span> <span class="nav-text"> conda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#conda-%E7%9A%84%E4%B8%BB%E8%A6%81%E5%8A%9F%E8%83%BD"><span class="nav-number">10.0.1.</span> <span class="nav-text"> Conda 的主要功能</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#conda-%E7%9A%84%E4%BC%98%E5%8A%BF"><span class="nav-number">10.0.2.</span> <span class="nav-text"> Conda 的优势</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#conda-%E4%B8%8E%E5%85%B6%E4%BB%96%E5%8C%85%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7%E7%9A%84%E6%AF%94%E8%BE%83"><span class="nav-number">10.0.3.</span> <span class="nav-text"> Conda 与其他包管理工具的比较</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#conda-%E7%9A%84%E4%BD%BF%E7%94%A8%E6%A1%88%E4%BE%8B"><span class="nav-number">10.0.4.</span> <span class="nav-text"> Conda 的使用案例</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%85-conda"><span class="nav-number">10.0.5.</span> <span class="nav-text"> 安装 Conda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93-3"><span class="nav-number">10.0.6.</span> <span class="nav-text"> 总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#minforge%E4%B8%ADconda%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">11.</span> <span class="nav-text"> minforge中conda相关命令</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#numpy"><span class="nav-number">12.</span> <span class="nav-text"> numpy</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B0%9D%E8%AF%95%E8%BF%87%E7%A8%8B"><span class="nav-number">12.1.</span> <span class="nav-text"> 尝试过程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9F%A5%E6%89%BE"><span class="nav-number">12.2.</span> <span class="nav-text"> 查找</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%95%E8%AF%95numpy1200"><span class="nav-number">12.3.</span> <span class="nav-text"> 试试numpy1.20.0</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9C%8B%E7%9C%8Bchatgpt"><span class="nav-number">12.4.</span> <span class="nav-text"> 看看chatgpt</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#openssl"><span class="nav-number">13.</span> <span class="nav-text"> openssl</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B"><span class="nav-number">13.1.</span> <span class="nav-text"> 过程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9C%A8arrch64%E4%B8%AD%E7%9A%84conda%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E4%B8%AD%E5%AE%89%E8%A3%85"><span class="nav-number">13.2.</span> <span class="nav-text"> 在arrch64中的conda虚拟环境中安装</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#pytorch"><span class="nav-number">14.</span> <span class="nav-text"> pytorch</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#pytorch%E7%89%88%E6%9C%AC%E6%9F%A5%E7%9C%8B"><span class="nav-number">14.1.</span> <span class="nav-text"> pytorch版本查看</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%85pytorch"><span class="nav-number">14.2.</span> <span class="nav-text"> 安装pytorch</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%B8%80%E6%AD%A5-cuda"><span class="nav-number">15.</span> <span class="nav-text"> 第一步 cuda</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%AE%89%E8%A3%85tensorrt"><span class="nav-number">16.</span> <span class="nav-text"> 安装tensorRT</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%85%E7%89%88%E6%9C%AC"><span class="nav-number">16.1.</span> <span class="nav-text"> 安装版本</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#tensorrt-%E4%B8%8E-cuda-%E7%89%88%E6%9C%AC%E7%9A%84%E5%85%BC%E5%AE%B9%E6%80%A7"><span class="nav-number">16.1.1.</span> <span class="nav-text"> TensorRT 与 CUDA 版本的兼容性</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%8E%A8%E8%8D%90%E7%9A%84-tensorrt-%E7%89%88%E6%9C%AC"><span class="nav-number">16.1.2.</span> <span class="nav-text"> 推荐的 TensorRT 版本</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%8B%E8%BD%BD%E9%93%BE%E6%8E%A5"><span class="nav-number">16.1.3.</span> <span class="nav-text"> 下载链接</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%89%88%E6%9C%AC%E5%8C%B9%E9%85%8D%E5%B0%8F%E8%B4%B4%E5%A3%AB"><span class="nav-number">16.1.4.</span> <span class="nav-text"> 版本匹配小贴士：</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%BD%91%E7%AB%99"><span class="nav-number">16.2.</span> <span class="nav-text"> 网站</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B-2"><span class="nav-number">16.3.</span> <span class="nav-text"> 过程</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#pycharm%E9%85%8D%E7%BD%AE%E5%B7%B2%E7%BB%8F%E6%9C%89%E7%9A%84conda%E7%8E%AF%E5%A2%83"><span class="nav-number">17.</span> <span class="nav-text"> pycharm配置已经有的conda环境</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#opencv%E7%9A%84cuda%E5%8A%A0%E9%80%9F%E7%89%88%E6%9C%AC%E7%9A%84%E7%BC%96%E8%AF%91%E5%92%8C%E9%85%8D%E7%BD%AE"><span class="nav-number">18.</span> <span class="nav-text"> opencv的cuda加速版本的编译和配置</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">18.1.</span> <span class="nav-text"> 参考</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B0%9D%E8%AF%95"><span class="nav-number">18.2.</span> <span class="nav-text"> 尝试</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">18.3.</span> <span class="nav-text"> 相关命令</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%BD%93%E5%89%8D%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E6%80%BB%E7%BB%93"><span class="nav-number">19.</span> <span class="nav-text"> 当前环境配置总结</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">刷机后初始环境</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">参考尝试一</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">参考尝试二</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">参考尝试三</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">6.</span> <span class="nav-text">配置环境了解</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">7.</span> <span class="nav-text">Miniforge、Conda 、Anaconda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-Conda"><span class="nav-number">7.0.1.</span> <span class="nav-text">1. Conda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-Anaconda"><span class="nav-number">7.0.2.</span> <span class="nav-text">2. Anaconda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-Miniforge"><span class="nav-number">7.0.3.</span> <span class="nav-text">3. Miniforge</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8C%BA%E5%88%AB%E4%B8%8E%E8%81%94%E7%B3%BB"><span class="nav-number">7.0.4.</span> <span class="nav-text">区别与联系</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">7.0.5.</span> <span class="nav-text">总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">8.</span> <span class="nav-text">Anaconda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Anaconda-%E7%AE%80%E4%BB%8B"><span class="nav-number">8.0.1.</span> <span class="nav-text">Anaconda 简介</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">8.0.2.</span> <span class="nav-text">虚拟环境的作用</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-YOLOv5-%E4%B8%AD%E4%BD%BF%E7%94%A8-Anaconda-%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83"><span class="nav-number">8.0.3.</span> <span class="nav-text">在 YOLOv5 中使用 Anaconda 虚拟环境</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%AD%A5%E9%AA%A4%EF%BC%9A%E4%BD%BF%E7%94%A8-Anaconda-%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA-YOLOv5"><span class="nav-number">8.0.4.</span> <span class="nav-text">步骤：使用 Anaconda 虚拟环境搭建 YOLOv5</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9C%A8-YOLOv5-%E4%B8%AD%E4%BD%BF%E7%94%A8%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%EF%BC%9F"><span class="nav-number">8.0.5.</span> <span class="nav-text">为什么在 YOLOv5 中使用虚拟环境？</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93-2"><span class="nav-number">8.0.6.</span> <span class="nav-text">总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">9.</span> <span class="nav-text">miniforge</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Miniforge-%E7%AE%80%E4%BB%8B"><span class="nav-number">9.0.1.</span> <span class="nav-text">Miniforge 简介</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Miniforge-%E4%B8%8E-Anaconda-%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="nav-number">9.0.2.</span> <span class="nav-text">Miniforge 与 Anaconda 的区别</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-YOLOv5-%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E4%B8%AD-Miniforge-%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">9.0.3.</span> <span class="nav-text">在 YOLOv5 环境搭建中 Miniforge 的作用</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#miniforge%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B"><span class="nav-number">9.1.</span> <span class="nav-text">miniforge安装过程</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">10.</span> <span class="nav-text">conda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Conda-%E7%9A%84%E4%B8%BB%E8%A6%81%E5%8A%9F%E8%83%BD"><span class="nav-number">10.0.1.</span> <span class="nav-text">Conda 的主要功能</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Conda-%E7%9A%84%E4%BC%98%E5%8A%BF"><span class="nav-number">10.0.2.</span> <span class="nav-text">Conda 的优势</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Conda-%E4%B8%8E%E5%85%B6%E4%BB%96%E5%8C%85%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7%E7%9A%84%E6%AF%94%E8%BE%83"><span class="nav-number">10.0.3.</span> <span class="nav-text">Conda 与其他包管理工具的比较</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Conda-%E7%9A%84%E4%BD%BF%E7%94%A8%E6%A1%88%E4%BE%8B"><span class="nav-number">10.0.4.</span> <span class="nav-text">Conda 的使用案例</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%85-Conda"><span class="nav-number">10.0.5.</span> <span class="nav-text">安装 Conda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93-3"><span class="nav-number">10.0.6.</span> <span class="nav-text">总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">11.</span> <span class="nav-text">minforge中conda相关命令</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">12.</span> <span class="nav-text">numpy</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B0%9D%E8%AF%95%E8%BF%87%E7%A8%8B"><span class="nav-number">12.1.</span> <span class="nav-text">尝试过程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9F%A5%E6%89%BE"><span class="nav-number">12.2.</span> <span class="nav-text">查找</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%95%E8%AF%95numpy1-20-0"><span class="nav-number">12.3.</span> <span class="nav-text">试试numpy1.20.0</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9C%8B%E7%9C%8Bchatgpt"><span class="nav-number">12.4.</span> <span class="nav-text">看看chatgpt</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">13.</span> <span class="nav-text">openssl</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B"><span class="nav-number">13.1.</span> <span class="nav-text">过程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9C%A8arrch64%E4%B8%AD%E7%9A%84conda%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E4%B8%AD%E5%AE%89%E8%A3%85"><span class="nav-number">13.2.</span> <span class="nav-text">在arrch64中的conda虚拟环境中安装</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">14.</span> <span class="nav-text">pytorch</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#pytorch%E7%89%88%E6%9C%AC%E6%9F%A5%E7%9C%8B"><span class="nav-number">14.1.</span> <span class="nav-text">pytorch版本查看</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%85pytorch"><span class="nav-number">14.2.</span> <span class="nav-text">安装pytorch</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">15.</span> <span class="nav-text">第一步 cuda</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">16.</span> <span class="nav-text">安装tensorRT</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%85%E7%89%88%E6%9C%AC"><span class="nav-number">16.1.</span> <span class="nav-text">安装版本</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#TensorRT-%E4%B8%8E-CUDA-%E7%89%88%E6%9C%AC%E7%9A%84%E5%85%BC%E5%AE%B9%E6%80%A7"><span class="nav-number">16.1.1.</span> <span class="nav-text">TensorRT 与 CUDA 版本的兼容性</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%8E%A8%E8%8D%90%E7%9A%84-TensorRT-%E7%89%88%E6%9C%AC"><span class="nav-number">16.1.2.</span> <span class="nav-text">推荐的 TensorRT 版本</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%8B%E8%BD%BD%E9%93%BE%E6%8E%A5"><span class="nav-number">16.1.3.</span> <span class="nav-text">下载链接</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%89%88%E6%9C%AC%E5%8C%B9%E9%85%8D%E5%B0%8F%E8%B4%B4%E5%A3%AB%EF%BC%9A"><span class="nav-number">16.1.4.</span> <span class="nav-text">版本匹配小贴士：</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%BD%91%E7%AB%99"><span class="nav-number">16.2.</span> <span class="nav-text">网站</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B-2"><span class="nav-number">16.3.</span> <span class="nav-text">过程</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">17.</span> <span class="nav-text">pycharm配置已经有的conda环境</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">18.</span> <span class="nav-text">opencv的cuda加速版本的编译和配置</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">18.1.</span> <span class="nav-text">参考</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B0%9D%E8%AF%95"><span class="nav-number">18.2.</span> <span class="nav-text">尝试</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">18.3.</span> <span class="nav-text">相关命令</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">19.</span> <span class="nav-text">当前环境配置总结</span></a></li></ol>
     </div>
 </div>
 
@@ -1202,7 +1205,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%89%8D%E8%A8%80"><span class="nav-number">1.</span> <span class="nav-text"> 前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%88%B7%E6%9C%BA%E5%90%8E%E5%88%9D%E5%A7%8B%E7%8E%AF%E5%A2%83"><span class="nav-number">2.</span> <span class="nav-text"> 刷机后初始环境</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E5%B0%9D%E8%AF%95%E4%B8%80"><span class="nav-number">3.</span> <span class="nav-text"> 参考尝试一</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E5%B0%9D%E8%AF%95%E4%BA%8C"><span class="nav-number">4.</span> <span class="nav-text"> 参考尝试二</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E5%B0%9D%E8%AF%95%E4%B8%89"><span class="nav-number">5.</span> <span class="nav-text"> 参考尝试三</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%85%8D%E7%BD%AE%E7%8E%AF%E5%A2%83%E4%BA%86%E8%A7%A3"><span class="nav-number">6.</span> <span class="nav-text"> 配置环境了解</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#miniforge-conda-anaconda"><span class="nav-number">7.</span> <span class="nav-text"> Miniforge、Conda 、Anaconda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-conda"><span class="nav-number">7.0.1.</span> <span class="nav-text"> 1. Conda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-anaconda"><span class="nav-number">7.0.2.</span> <span class="nav-text"> 2. Anaconda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-miniforge"><span class="nav-number">7.0.3.</span> <span class="nav-text"> 3. Miniforge</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8C%BA%E5%88%AB%E4%B8%8E%E8%81%94%E7%B3%BB"><span class="nav-number">7.0.4.</span> <span class="nav-text"> 区别与联系</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">7.0.5.</span> <span class="nav-text"> 总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#anaconda"><span class="nav-number">8.</span> <span class="nav-text"> Anaconda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#anaconda-%E7%AE%80%E4%BB%8B"><span class="nav-number">8.0.1.</span> <span class="nav-text"> Anaconda 简介</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">8.0.2.</span> <span class="nav-text"> 虚拟环境的作用</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-yolov5-%E4%B8%AD%E4%BD%BF%E7%94%A8-anaconda-%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83"><span class="nav-number">8.0.3.</span> <span class="nav-text"> 在 YOLOv5 中使用 Anaconda 虚拟环境</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%AD%A5%E9%AA%A4%E4%BD%BF%E7%94%A8-anaconda-%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA-yolov5"><span class="nav-number">8.0.4.</span> <span class="nav-text"> 步骤：使用 Anaconda 虚拟环境搭建 YOLOv5</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9C%A8-yolov5-%E4%B8%AD%E4%BD%BF%E7%94%A8%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83"><span class="nav-number">8.0.5.</span> <span class="nav-text"> 为什么在 YOLOv5 中使用虚拟环境？</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93-2"><span class="nav-number">8.0.6.</span> <span class="nav-text"> 总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#miniforge"><span class="nav-number">9.</span> <span class="nav-text"> miniforge</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#miniforge-%E7%AE%80%E4%BB%8B"><span class="nav-number">9.0.1.</span> <span class="nav-text"> Miniforge 简介</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#miniforge-%E4%B8%8E-anaconda-%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="nav-number">9.0.2.</span> <span class="nav-text"> Miniforge 与 Anaconda 的区别</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-yolov5-%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E4%B8%AD-miniforge-%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">9.0.3.</span> <span class="nav-text"> 在 YOLOv5 环境搭建中 Miniforge 的作用</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#miniforge%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B"><span class="nav-number">9.1.</span> <span class="nav-text"> miniforge安装过程</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#conda"><span class="nav-number">10.</span> <span class="nav-text"> conda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#conda-%E7%9A%84%E4%B8%BB%E8%A6%81%E5%8A%9F%E8%83%BD"><span class="nav-number">10.0.1.</span> <span class="nav-text"> Conda 的主要功能</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#conda-%E7%9A%84%E4%BC%98%E5%8A%BF"><span class="nav-number">10.0.2.</span> <span class="nav-text"> Conda 的优势</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#conda-%E4%B8%8E%E5%85%B6%E4%BB%96%E5%8C%85%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7%E7%9A%84%E6%AF%94%E8%BE%83"><span class="nav-number">10.0.3.</span> <span class="nav-text"> Conda 与其他包管理工具的比较</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#conda-%E7%9A%84%E4%BD%BF%E7%94%A8%E6%A1%88%E4%BE%8B"><span class="nav-number">10.0.4.</span> <span class="nav-text"> Conda 的使用案例</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%85-conda"><span class="nav-number">10.0.5.</span> <span class="nav-text"> 安装 Conda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93-3"><span class="nav-number">10.0.6.</span> <span class="nav-text"> 总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#minforge%E4%B8%ADconda%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">11.</span> <span class="nav-text"> minforge中conda相关命令</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#numpy"><span class="nav-number">12.</span> <span class="nav-text"> numpy</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B0%9D%E8%AF%95%E8%BF%87%E7%A8%8B"><span class="nav-number">12.1.</span> <span class="nav-text"> 尝试过程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9F%A5%E6%89%BE"><span class="nav-number">12.2.</span> <span class="nav-text"> 查找</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%95%E8%AF%95numpy1200"><span class="nav-number">12.3.</span> <span class="nav-text"> 试试numpy1.20.0</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9C%8B%E7%9C%8Bchatgpt"><span class="nav-number">12.4.</span> <span class="nav-text"> 看看chatgpt</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#openssl"><span class="nav-number">13.</span> <span class="nav-text"> openssl</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B"><span class="nav-number">13.1.</span> <span class="nav-text"> 过程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9C%A8arrch64%E4%B8%AD%E7%9A%84conda%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E4%B8%AD%E5%AE%89%E8%A3%85"><span class="nav-number">13.2.</span> <span class="nav-text"> 在arrch64中的conda虚拟环境中安装</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#pytorch"><span class="nav-number">14.</span> <span class="nav-text"> pytorch</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#pytorch%E7%89%88%E6%9C%AC%E6%9F%A5%E7%9C%8B"><span class="nav-number">14.1.</span> <span class="nav-text"> pytorch版本查看</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%85pytorch"><span class="nav-number">14.2.</span> <span class="nav-text"> 安装pytorch</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%B8%80%E6%AD%A5-cuda"><span class="nav-number">15.</span> <span class="nav-text"> 第一步 cuda</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%AE%89%E8%A3%85tensorrt"><span class="nav-number">16.</span> <span class="nav-text"> 安装tensorRT</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%85%E7%89%88%E6%9C%AC"><span class="nav-number">16.1.</span> <span class="nav-text"> 安装版本</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#tensorrt-%E4%B8%8E-cuda-%E7%89%88%E6%9C%AC%E7%9A%84%E5%85%BC%E5%AE%B9%E6%80%A7"><span class="nav-number">16.1.1.</span> <span class="nav-text"> TensorRT 与 CUDA 版本的兼容性</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%8E%A8%E8%8D%90%E7%9A%84-tensorrt-%E7%89%88%E6%9C%AC"><span class="nav-number">16.1.2.</span> <span class="nav-text"> 推荐的 TensorRT 版本</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%8B%E8%BD%BD%E9%93%BE%E6%8E%A5"><span class="nav-number">16.1.3.</span> <span class="nav-text"> 下载链接</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%89%88%E6%9C%AC%E5%8C%B9%E9%85%8D%E5%B0%8F%E8%B4%B4%E5%A3%AB"><span class="nav-number">16.1.4.</span> <span class="nav-text"> 版本匹配小贴士：</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%BD%91%E7%AB%99"><span class="nav-number">16.2.</span> <span class="nav-text"> 网站</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B-2"><span class="nav-number">16.3.</span> <span class="nav-text"> 过程</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#pycharm%E9%85%8D%E7%BD%AE%E5%B7%B2%E7%BB%8F%E6%9C%89%E7%9A%84conda%E7%8E%AF%E5%A2%83"><span class="nav-number">17.</span> <span class="nav-text"> pycharm配置已经有的conda环境</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#opencv%E7%9A%84cuda%E5%8A%A0%E9%80%9F%E7%89%88%E6%9C%AC%E7%9A%84%E7%BC%96%E8%AF%91%E5%92%8C%E9%85%8D%E7%BD%AE"><span class="nav-number">18.</span> <span class="nav-text"> opencv的cuda加速版本的编译和配置</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">18.1.</span> <span class="nav-text"> 参考</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B0%9D%E8%AF%95"><span class="nav-number">18.2.</span> <span class="nav-text"> 尝试</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">18.3.</span> <span class="nav-text"> 相关命令</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%BD%93%E5%89%8D%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E6%80%BB%E7%BB%93"><span class="nav-number">19.</span> <span class="nav-text"> 当前环境配置总结</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">前言</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">刷机后初始环境</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">参考尝试一</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">参考尝试二</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">参考尝试三</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">6.</span> <span class="nav-text">配置环境了解</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">7.</span> <span class="nav-text">Miniforge、Conda 、Anaconda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-Conda"><span class="nav-number">7.0.1.</span> <span class="nav-text">1. Conda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-Anaconda"><span class="nav-number">7.0.2.</span> <span class="nav-text">2. Anaconda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-Miniforge"><span class="nav-number">7.0.3.</span> <span class="nav-text">3. Miniforge</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8C%BA%E5%88%AB%E4%B8%8E%E8%81%94%E7%B3%BB"><span class="nav-number">7.0.4.</span> <span class="nav-text">区别与联系</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">7.0.5.</span> <span class="nav-text">总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">8.</span> <span class="nav-text">Anaconda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Anaconda-%E7%AE%80%E4%BB%8B"><span class="nav-number">8.0.1.</span> <span class="nav-text">Anaconda 简介</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">8.0.2.</span> <span class="nav-text">虚拟环境的作用</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-YOLOv5-%E4%B8%AD%E4%BD%BF%E7%94%A8-Anaconda-%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83"><span class="nav-number">8.0.3.</span> <span class="nav-text">在 YOLOv5 中使用 Anaconda 虚拟环境</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%AD%A5%E9%AA%A4%EF%BC%9A%E4%BD%BF%E7%94%A8-Anaconda-%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA-YOLOv5"><span class="nav-number">8.0.4.</span> <span class="nav-text">步骤：使用 Anaconda 虚拟环境搭建 YOLOv5</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9C%A8-YOLOv5-%E4%B8%AD%E4%BD%BF%E7%94%A8%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%EF%BC%9F"><span class="nav-number">8.0.5.</span> <span class="nav-text">为什么在 YOLOv5 中使用虚拟环境？</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93-2"><span class="nav-number">8.0.6.</span> <span class="nav-text">总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">9.</span> <span class="nav-text">miniforge</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Miniforge-%E7%AE%80%E4%BB%8B"><span class="nav-number">9.0.1.</span> <span class="nav-text">Miniforge 简介</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Miniforge-%E4%B8%8E-Anaconda-%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="nav-number">9.0.2.</span> <span class="nav-text">Miniforge 与 Anaconda 的区别</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9C%A8-YOLOv5-%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E4%B8%AD-Miniforge-%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">9.0.3.</span> <span class="nav-text">在 YOLOv5 环境搭建中 Miniforge 的作用</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#miniforge%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B"><span class="nav-number">9.1.</span> <span class="nav-text">miniforge安装过程</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">10.</span> <span class="nav-text">conda</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Conda-%E7%9A%84%E4%B8%BB%E8%A6%81%E5%8A%9F%E8%83%BD"><span class="nav-number">10.0.1.</span> <span class="nav-text">Conda 的主要功能</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Conda-%E7%9A%84%E4%BC%98%E5%8A%BF"><span class="nav-number">10.0.2.</span> <span class="nav-text">Conda 的优势</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Conda-%E4%B8%8E%E5%85%B6%E4%BB%96%E5%8C%85%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7%E7%9A%84%E6%AF%94%E8%BE%83"><span class="nav-number">10.0.3.</span> <span class="nav-text">Conda 与其他包管理工具的比较</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Conda-%E7%9A%84%E4%BD%BF%E7%94%A8%E6%A1%88%E4%BE%8B"><span class="nav-number">10.0.4.</span> <span class="nav-text">Conda 的使用案例</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%89%E8%A3%85-Conda"><span class="nav-number">10.0.5.</span> <span class="nav-text">安装 Conda</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93-3"><span class="nav-number">10.0.6.</span> <span class="nav-text">总结</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">11.</span> <span class="nav-text">minforge中conda相关命令</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">12.</span> <span class="nav-text">numpy</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B0%9D%E8%AF%95%E8%BF%87%E7%A8%8B"><span class="nav-number">12.1.</span> <span class="nav-text">尝试过程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9F%A5%E6%89%BE"><span class="nav-number">12.2.</span> <span class="nav-text">查找</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%95%E8%AF%95numpy1-20-0"><span class="nav-number">12.3.</span> <span class="nav-text">试试numpy1.20.0</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9C%8B%E7%9C%8Bchatgpt"><span class="nav-number">12.4.</span> <span class="nav-text">看看chatgpt</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">13.</span> <span class="nav-text">openssl</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B"><span class="nav-number">13.1.</span> <span class="nav-text">过程</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9C%A8arrch64%E4%B8%AD%E7%9A%84conda%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E4%B8%AD%E5%AE%89%E8%A3%85"><span class="nav-number">13.2.</span> <span class="nav-text">在arrch64中的conda虚拟环境中安装</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">14.</span> <span class="nav-text">pytorch</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#pytorch%E7%89%88%E6%9C%AC%E6%9F%A5%E7%9C%8B"><span class="nav-number">14.1.</span> <span class="nav-text">pytorch版本查看</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%85pytorch"><span class="nav-number">14.2.</span> <span class="nav-text">安装pytorch</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">15.</span> <span class="nav-text">第一步 cuda</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">16.</span> <span class="nav-text">安装tensorRT</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%89%E8%A3%85%E7%89%88%E6%9C%AC"><span class="nav-number">16.1.</span> <span class="nav-text">安装版本</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#TensorRT-%E4%B8%8E-CUDA-%E7%89%88%E6%9C%AC%E7%9A%84%E5%85%BC%E5%AE%B9%E6%80%A7"><span class="nav-number">16.1.1.</span> <span class="nav-text">TensorRT 与 CUDA 版本的兼容性</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%8E%A8%E8%8D%90%E7%9A%84-TensorRT-%E7%89%88%E6%9C%AC"><span class="nav-number">16.1.2.</span> <span class="nav-text">推荐的 TensorRT 版本</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%8B%E8%BD%BD%E9%93%BE%E6%8E%A5"><span class="nav-number">16.1.3.</span> <span class="nav-text">下载链接</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%89%88%E6%9C%AC%E5%8C%B9%E9%85%8D%E5%B0%8F%E8%B4%B4%E5%A3%AB%EF%BC%9A"><span class="nav-number">16.1.4.</span> <span class="nav-text">版本匹配小贴士：</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%BD%91%E7%AB%99"><span class="nav-number">16.2.</span> <span class="nav-text">网站</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%BF%87%E7%A8%8B-2"><span class="nav-number">16.3.</span> <span class="nav-text">过程</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">17.</span> <span class="nav-text">pycharm配置已经有的conda环境</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">18.</span> <span class="nav-text">opencv的cuda加速版本的编译和配置</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">18.1.</span> <span class="nav-text">参考</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B0%9D%E8%AF%95"><span class="nav-number">18.2.</span> <span class="nav-text">尝试</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">18.3.</span> <span class="nav-text">相关命令</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">19.</span> <span class="nav-text">当前环境配置总结</span></a></li></ol>
     </div>
 </div>
 

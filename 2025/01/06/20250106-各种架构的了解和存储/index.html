@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -239,14 +242,14 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="x86-64-amd64-arm-aarch64-都是些什么"><a class="markdownIt-Anchor" href="#x86-64-amd64-arm-aarch64-都是些什么"></a> x86-64、amd64、arm、aarch64 都是些什么？</h1>
-<h3 id="参考"><a class="markdownIt-Anchor" href="#参考"></a> 参考</h3>
+                    <h1>x86-64、amd64、arm、aarch64 都是些什么？</h1>
+<h3 id="参考">参考</h3>
 <ul>
 <li><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/wf19930209/article/details/79536506" >X86和X86_64和AMD64的由来<i class="fas fa-external-link-alt"></i></a></li>
 <li><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/qq_25562325/article/details/125374160?spm=1001.2101.3001.6661.1&amp;utm_medium=distribute.pc_relevant_t0.none-task-blog-2~default~CTRLIST~default-1-125374160-blog-79536506.pc_relevant_default&amp;depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2~default~CTRLIST~default-1-125374160-blog-79536506.pc_relevant_default&amp;utm_relevant_index=1" >关于x86、x86_64、x64、amd64和arm64、aarch64<i class="fas fa-external-link-alt"></i></a></li>
 <li><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_44878336/article/details/124955553" >下载软件时的amd64、x86、x86-64是什么，该怎么选？<i class="fas fa-external-link-alt"></i></a></li>
 </ul>
-<h3 id="简述"><a class="markdownIt-Anchor" href="#简述"></a> 简述</h3>
+<h3 id="简述">简述</h3>
 <table>
 <thead>
 <tr>
@@ -302,14 +305,14 @@
 </tr>
 </tbody>
 </table>
-<h3 id="详述"><a class="markdownIt-Anchor" href="#详述"></a> 详述</h3>
-<h4 id="一-x86与非x86"><a class="markdownIt-Anchor" href="#一-x86与非x86"></a> 一 x86与非x86</h4>
+<h3 id="详述">详述</h3>
+<h4 id="一-x86与非x86">一 x86与非x86</h4>
 <p>按照CPU体系<a class="link"   target="_blank" rel="noopener" href="https://so.csdn.net/so/search?q=%E6%9E%B6%E6%9E%84&amp;spm=1001.2101.3001.7020" >架构<i class="fas fa-external-link-alt"></i></a>，服务器主要分为两类：</p>
 <ul>
 <li>非x86服务器：使用RISC（精简指令集）或EPIC（并行指令代码）处理器，并且主要采用UNIX和其他专用操作系统的服务器，指令系统相对简单，它只要求硬件执行有限且常用的部分指令，CPU主要有Compaq的Alpha、HP的PA-RISC、IBM的Power  PC、MIPS的MIPS和SUN的Sparc，Intel研发的EPIC安腾处理器等。这种服务器价格昂贵，体系封闭，但是稳定性好，性能强，主要用在金融、电信等大型企业的核心系统。</li>
 <li>x86服务器：又称CISC（复杂指令集）架构服务器，即通常所讲的PC服务器，它是基于PC机的体系结构，使用Intel或其他兼容x86指令集的处理芯片的服务器。目前主要为Interl的E3、E5系列，价格相对便宜，兼容性好，稳定性较差，安全性不算太高。</li>
 </ul>
-<h4 id="二-x86与x86_64"><a class="markdownIt-Anchor" href="#二-x86与x86_64"></a> 二 x86与x86_64</h4>
+<h4 id="二-x86与x86-64">二 x86与x86_64</h4>
 <p>x86是指Intek的开发的一种32位指令集，从386时代开始，一直沿用至今，是一种cisc指令集，所有Intel早期的cpu，以及amd早期的cpu都支持这种指令集，在Intel官方文档中称之为（IA-32）。</p>
 <p>x86_64是x86 CPU开始迈向64位时面临两种选择：</p>
 <ul>
@@ -332,10 +335,10 @@
 </ul>
 <p>x86_64把这8个通用寄存器扩展成了64位的，并且比x86增加了若干个寄存器（好像是增加了8个，具体数量有待考证），同样的MMX的寄存器的位数和数量也进行了扩展。此外cpu扩展到64位后，也能支持更多的内存以及其他的种种好处。</p>
 <p>对于普通程序来说，CPU位数的扩展，寄存器数量的增加不会带来明显的性能提升，比如IE浏览器、Office办公软件这些。<strong>特定的程序</strong>才能够充分利用64位的CPU、以及更多寄存器带来的优势。比如MMX除了提升多媒体程序的性能，对矩阵、多项式、向量计算也能带来提升，更多的MMX寄存器、更大的寄存器都有利于SIMD指令的执行，能够提升CPU对数据的吞吐量（RISC指令集的CPU通常数百例，可以有效的缓存中间计算结果，不需要把中间结果写入内存，从而减少内存的访问次数。显著提升性能）</p>
-<h4 id="三-x86"><a class="markdownIt-Anchor" href="#三-x86"></a> 三 x86</h4>
+<h4 id="三-x86">三 x86</h4>
 <p>x86架构（The x86 architecture）是微处理器执行的计算机语言指令集，指一个Intel通用计算机系列的标准编号缩写，也标识一套通用的计算机指令集合。</p>
 <p>1978年6月8日，Intel发布新款16位微处理器“8086”，x86架构诞生。</p>
-<h4 id="四-amd64-x86-64"><a class="markdownIt-Anchor" href="#四-amd64-x86-64"></a> 四 AMD64、x86-64</h4>
+<h4 id="四-AMD64、x86-64">四 AMD64、x86-64</h4>
 <p>x86-64有时会简称为x64，是64位微处理器机构及其相应指令集的一种，也是Intel x86架构的延伸产品。</p>
 <p>x86-64是1999年由AMD设计，该64位集主要用于扩充IA-32，成为x86-64，后来改为AMD64。AMD64架构在IA-32基上新增64位寄存器，兼容早期的16位和32位软件，可使现有的以x86为对象的编译器转换为AMD64版本。</p>
 <p>由于AMD64和Intel64基本上一致，很多软硬件产品都使用一种不倾向任何一方的词汇表达对两种架构的兼容。出于这个目的AMD对这种CPU架构的原始成为由x86_64变体为x86_64。其他公司也使用x64代表x86-64的缩写。</p>
@@ -347,7 +350,7 @@
 <li>amd64=x86_64=x64</li>
 </ul>
 <p>64bit的CPU都做了向下兼容32bit的特殊设计，所以在64bit CPU上运行32bit的软件（kernel、app、driver）是没有问题的。反之则不行。</p>
-<h4 id="五-64位相比32位比较"><a class="markdownIt-Anchor" href="#五-64位相比32位比较"></a> 五 64位相比32位比较</h4>
+<h4 id="五-64位相比32位比较">五 64位相比32位比较</h4>
 <ul>
 <li>64bit拥有64bit的register和bus，在数据传输效率上比32位高很多，64bit的地址总线的寻址空间突破了4G限制，所以大于大内存、密集数据运算的应用场景，64bit的优势是非常明显的。</li>
 <li>对于小内存系统，64bit的CPU在某些情况下可能比32bit的CPU效率更低。因为64bit的CPU地址是64位的，指针是64位的，编译生成的二进制文件更大，运行时占用的内存更多；另一方面，因为64bit地址的问题，cache中能存放的指令更少，所以更容易导致cache的miss。</li>
@@ -356,7 +359,7 @@
 <p>为了充分利用64bit的优势，又避免64bit导致的cache miss的问题，Intel提出了x32 AB的概念。x32不是一个ARCH，是一个ABI。</p>
 <p>x32可以充分使用64bit的寄存器，64bit的总线以及64bit新增的指令，从而获得更快的数据处理速度。同时x32又使用32位的地址指针，32bit的C数据类型，因此cache miss不会增加。</p>
 <p>x32是一个BAI，其设计到的部分包括：kernel的支持、toolchain的支持、system lib的支持。</p>
-<h4 id="六-arm-amd-x86-aarch64概念"><a class="markdownIt-Anchor" href="#六-arm-amd-x86-aarch64概念"></a> 六 ARM、AMD、x86、AArch64概念</h4>
+<h4 id="六-ARM、AMD、x86、AArch64概念">六 ARM、AMD、x86、AArch64概念</h4>
 <ul>
 <li>amd：超微半导体，是除了Intel以外最大的x86架构微处理器的供应商，也是除了英伟达以外仅有的独立图形处理供应商。</li>
 <li>x86：泛指一系列由Intel公司开发的处理器架构。
@@ -541,7 +544,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#x86-64-amd64-arm-aarch64-%E9%83%BD%E6%98%AF%E4%BA%9B%E4%BB%80%E4%B9%88"><span class="nav-number">1.</span> <span class="nav-text"> x86-64、amd64、arm、aarch64 都是些什么？</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">1.0.1.</span> <span class="nav-text"> 参考</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AE%80%E8%BF%B0"><span class="nav-number">1.0.2.</span> <span class="nav-text"> 简述</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AF%A6%E8%BF%B0"><span class="nav-number">1.0.3.</span> <span class="nav-text"> 详述</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%80-x86%E4%B8%8E%E9%9D%9Ex86"><span class="nav-number">1.0.3.1.</span> <span class="nav-text"> 一 x86与非x86</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BA%8C-x86%E4%B8%8Ex86_64"><span class="nav-number">1.0.3.2.</span> <span class="nav-text"> 二 x86与x86_64</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%89-x86"><span class="nav-number">1.0.3.3.</span> <span class="nav-text"> 三 x86</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%9B%9B-amd64-x86-64"><span class="nav-number">1.0.3.4.</span> <span class="nav-text"> 四 AMD64、x86-64</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BA%94-64%E4%BD%8D%E7%9B%B8%E6%AF%9432%E4%BD%8D%E6%AF%94%E8%BE%83"><span class="nav-number">1.0.3.5.</span> <span class="nav-text"> 五 64位相比32位比较</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%85%AD-arm-amd-x86-aarch64%E6%A6%82%E5%BF%B5"><span class="nav-number">1.0.3.6.</span> <span class="nav-text"> 六 ARM、AMD、x86、AArch64概念</span></a></li></ol></li></ol></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">x86-64、amd64、arm、aarch64 都是些什么？</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">1.0.1.</span> <span class="nav-text">参考</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AE%80%E8%BF%B0"><span class="nav-number">1.0.2.</span> <span class="nav-text">简述</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AF%A6%E8%BF%B0"><span class="nav-number">1.0.3.</span> <span class="nav-text">详述</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%80-x86%E4%B8%8E%E9%9D%9Ex86"><span class="nav-number">1.0.3.1.</span> <span class="nav-text">一 x86与非x86</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BA%8C-x86%E4%B8%8Ex86-64"><span class="nav-number">1.0.3.2.</span> <span class="nav-text">二 x86与x86_64</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%89-x86"><span class="nav-number">1.0.3.3.</span> <span class="nav-text">三 x86</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%9B%9B-AMD64%E3%80%81x86-64"><span class="nav-number">1.0.3.4.</span> <span class="nav-text">四 AMD64、x86-64</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BA%94-64%E4%BD%8D%E7%9B%B8%E6%AF%9432%E4%BD%8D%E6%AF%94%E8%BE%83"><span class="nav-number">1.0.3.5.</span> <span class="nav-text">五 64位相比32位比较</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%85%AD-ARM%E3%80%81AMD%E3%80%81x86%E3%80%81AArch64%E6%A6%82%E5%BF%B5"><span class="nav-number">1.0.3.6.</span> <span class="nav-text">六 ARM、AMD、x86、AArch64概念</span></a></li></ol></li></ol></li></ol></li></ol>
     </div>
 </div>
 
@@ -694,7 +697,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#x86-64-amd64-arm-aarch64-%E9%83%BD%E6%98%AF%E4%BA%9B%E4%BB%80%E4%B9%88"><span class="nav-number">1.</span> <span class="nav-text"> x86-64、amd64、arm、aarch64 都是些什么？</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">1.0.1.</span> <span class="nav-text"> 参考</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AE%80%E8%BF%B0"><span class="nav-number">1.0.2.</span> <span class="nav-text"> 简述</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AF%A6%E8%BF%B0"><span class="nav-number">1.0.3.</span> <span class="nav-text"> 详述</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%80-x86%E4%B8%8E%E9%9D%9Ex86"><span class="nav-number">1.0.3.1.</span> <span class="nav-text"> 一 x86与非x86</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BA%8C-x86%E4%B8%8Ex86_64"><span class="nav-number">1.0.3.2.</span> <span class="nav-text"> 二 x86与x86_64</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%89-x86"><span class="nav-number">1.0.3.3.</span> <span class="nav-text"> 三 x86</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%9B%9B-amd64-x86-64"><span class="nav-number">1.0.3.4.</span> <span class="nav-text"> 四 AMD64、x86-64</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BA%94-64%E4%BD%8D%E7%9B%B8%E6%AF%9432%E4%BD%8D%E6%AF%94%E8%BE%83"><span class="nav-number">1.0.3.5.</span> <span class="nav-text"> 五 64位相比32位比较</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%85%AD-arm-amd-x86-aarch64%E6%A6%82%E5%BF%B5"><span class="nav-number">1.0.3.6.</span> <span class="nav-text"> 六 ARM、AMD、x86、AArch64概念</span></a></li></ol></li></ol></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">x86-64、amd64、arm、aarch64 都是些什么？</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%8F%82%E8%80%83"><span class="nav-number">1.0.1.</span> <span class="nav-text">参考</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AE%80%E8%BF%B0"><span class="nav-number">1.0.2.</span> <span class="nav-text">简述</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AF%A6%E8%BF%B0"><span class="nav-number">1.0.3.</span> <span class="nav-text">详述</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%80-x86%E4%B8%8E%E9%9D%9Ex86"><span class="nav-number">1.0.3.1.</span> <span class="nav-text">一 x86与非x86</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BA%8C-x86%E4%B8%8Ex86-64"><span class="nav-number">1.0.3.2.</span> <span class="nav-text">二 x86与x86_64</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%89-x86"><span class="nav-number">1.0.3.3.</span> <span class="nav-text">三 x86</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%9B%9B-AMD64%E3%80%81x86-64"><span class="nav-number">1.0.3.4.</span> <span class="nav-text">四 AMD64、x86-64</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BA%94-64%E4%BD%8D%E7%9B%B8%E6%AF%9432%E4%BD%8D%E6%AF%94%E8%BE%83"><span class="nav-number">1.0.3.5.</span> <span class="nav-text">五 64位相比32位比较</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%85%AD-ARM%E3%80%81AMD%E3%80%81x86%E3%80%81AArch64%E6%A6%82%E5%BF%B5"><span class="nav-number">1.0.3.6.</span> <span class="nav-text">六 ARM、AMD、x86、AArch64概念</span></a></li></ol></li></ol></li></ol></li></ol>
     </div>
 </div>
 

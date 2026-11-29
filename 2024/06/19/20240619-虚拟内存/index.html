@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -239,7 +242,7 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="没看知识前的主观回忆"><a class="markdownIt-Anchor" href="#没看知识前的主观回忆"></a> 没看知识前的主观回忆</h1>
+                    <h1>没看知识前的主观回忆</h1>
 <ul>
 <li>
 <p>有虚拟内存和物理内存</p>
@@ -255,7 +258,7 @@
 <p>虚拟内存和物理内存的计算关系和抽象关系是什么？</p>
 </li>
 </ul>
-<h1 id="为什么我们需要设置虚拟内存"><a class="markdownIt-Anchor" href="#为什么我们需要设置虚拟内存"></a> 为什么我们需要设置虚拟内存</h1>
+<h1>为什么我们需要设置虚拟内存</h1>
 <ul>
 <li>假设我们都是物理寻址的话，</li>
 </ul>
@@ -270,7 +273,7 @@
 <p>2.虚拟内存为每个进程提供了独立的地址空间，进程之间的地址空间互不干扰，避免了多个用户程序引用相同物理地址导致的互相干扰。</p>
 <p>3.虚拟内存通过使用磁盘使得系统可以支持比实际物理内存更多的内存需求。这种技术允许进程申请的内存超过物理内存的大小，从而有效解决了物理内存不足的问题。</p>
 </blockquote>
-<h1 id="简单描述一下虚拟内存的工作过程"><a class="markdownIt-Anchor" href="#简单描述一下虚拟内存的工作过程"></a> 简单描述一下虚拟内存的工作过程</h1>
+<h1>简单描述一下虚拟内存的工作过程</h1>
 <ul>
 <li>
 <p><strong>程序运行</strong>：CPU执行程序代码，生成虚拟地址0x1234。</p>
@@ -436,7 +439,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B2%A1%E7%9C%8B%E7%9F%A5%E8%AF%86%E5%89%8D%E7%9A%84%E4%B8%BB%E8%A7%82%E5%9B%9E%E5%BF%86"><span class="nav-number">1.</span> <span class="nav-text"> 没看知识前的主观回忆</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%BB%AC%E9%9C%80%E8%A6%81%E8%AE%BE%E7%BD%AE%E8%99%9A%E6%8B%9F%E5%86%85%E5%AD%98"><span class="nav-number">2.</span> <span class="nav-text"> 为什么我们需要设置虚拟内存</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AE%80%E5%8D%95%E6%8F%8F%E8%BF%B0%E4%B8%80%E4%B8%8B%E8%99%9A%E6%8B%9F%E5%86%85%E5%AD%98%E7%9A%84%E5%B7%A5%E4%BD%9C%E8%BF%87%E7%A8%8B"><span class="nav-number">3.</span> <span class="nav-text"> 简单描述一下虚拟内存的工作过程</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">没看知识前的主观回忆</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">为什么我们需要设置虚拟内存</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">简单描述一下虚拟内存的工作过程</span></a></li></ol>
     </div>
 </div>
 
@@ -589,7 +592,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B2%A1%E7%9C%8B%E7%9F%A5%E8%AF%86%E5%89%8D%E7%9A%84%E4%B8%BB%E8%A7%82%E5%9B%9E%E5%BF%86"><span class="nav-number">1.</span> <span class="nav-text"> 没看知识前的主观回忆</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%BB%AC%E9%9C%80%E8%A6%81%E8%AE%BE%E7%BD%AE%E8%99%9A%E6%8B%9F%E5%86%85%E5%AD%98"><span class="nav-number">2.</span> <span class="nav-text"> 为什么我们需要设置虚拟内存</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AE%80%E5%8D%95%E6%8F%8F%E8%BF%B0%E4%B8%80%E4%B8%8B%E8%99%9A%E6%8B%9F%E5%86%85%E5%AD%98%E7%9A%84%E5%B7%A5%E4%BD%9C%E8%BF%87%E7%A8%8B"><span class="nav-number">3.</span> <span class="nav-text"> 简单描述一下虚拟内存的工作过程</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">没看知识前的主观回忆</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">为什么我们需要设置虚拟内存</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">简单描述一下虚拟内存的工作过程</span></a></li></ol>
     </div>
 </div>
 

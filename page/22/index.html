@@ -38,6 +38,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -168,56 +171,6 @@
                 <div class="home-post-item-bottom border-box">
                     
                     <h3 class="home-post-title border-box">
-                        <a href="/2024/07/03/20240703-ubuntu-git-%E5%AE%89%E8%A3%85/">
-                            20240703 ubuntu git 安装
-                        </a>
-                    </h3>
-
-                    <div class="home-post-content keep-markdown-body">
-                        
-                            Here's something encrypted, password is required to continue reading.
-                        
-                    </div>
-
-                    
-
-<div class="post-meta-info-container border-box home">
-    <div class="post-meta-info border-box">
-        
-            <span class="meta-info-item border-box">
-                <i class="icon fa-solid fa-history"></i>&nbsp;<span class="home-post-history"
-                                                                                data-updated="Wed Jul 03 2024 00:56:31 GMT+0800"
-                >2024-07-03 00:56:31</span>
-            </span>
-        
-
-        
-
-        
-
-        
-
-        
-        
-        
-        
-    </div>
-
-    
-        <a class="home-read-more" href="/2024/07/03/20240703-ubuntu-git-%E5%AE%89%E8%A3%85/">阅读全文&nbsp;<i class="icon fas fa-angle-right"></i></a>
-    
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-post-item">
-
-                
-
-                <div class="home-post-item-bottom border-box">
-                    
-                    <h3 class="home-post-title border-box">
                         <a href="/2024/07/03/20240703-linux-%E6%97%A0%E6%B3%95%E8%8E%B7%E5%8F%96%E5%89%8D%E7%AB%AF%E9%94%81/">
                             20240703 linux 无法获取前端锁
                         </a>
@@ -225,9 +178,9 @@
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             原因解释
+                            原因解释
 
- 解决
+解决
 
 
                         
@@ -329,13 +282,13 @@
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             
+                            
 
 
- 本书构建的基本出发点
+本书构建的基本出发点
 
 
- 几个注意点
+几个注意点
 
 中国人的关系不应该“特例化”
 关系“特例化”基础上的生长出来的组织社会的原则
@@ -391,9 +344,9 @@
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             基本了解
- XSHELL
- XFTP
+                            基本了解
+XSHELL
+XFTP
 
                         
                     </div>
@@ -495,11 +448,11 @@
                     <div class="home-post-content keep-markdown-body">
                         
                             WordPress 和 Hexo 是两种常见的博客平台和内容管理系统，但它们有一些显著的区别：
- WordPress
+WordPress
 
 类型 ：动态博客平台和内容管理系统（CMS）。
 编程语言：基于 PHP 和 MySQL。
-托管 ：可以自托管（WordPress....
+托管 ：可以自托管（WordPress.o...
                         
                     </div>
 
@@ -549,13 +502,13 @@
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             2022/03/01 Proxy代理模式
+                            2022/03/01 Proxy代理模式
 
 结构型模式（啥叫结构型，看不懂）
 
- 简介
+简介
 代理模式为其他对象提供一种代理以控制对这个对象的访问。 在需要用比较通用和复杂的对象指针代替简单的的指针的时候，使用代理模式。有四种常用的情况：
-1、远程代理，...
+1、远程代理，也就...
                         
                     </div>
 
@@ -605,8 +558,8 @@
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             二维数组
-123456789101112131415161718192021222324252627282930313233343536373839#include &lt;iostream&gt;using namespace std; int ...
+                            二维数组
+123456789101112131415161718192021222324252627282930313233343536373839#include &lt;iostream&gt;using namespace std; int m...
                         
                     </div>
 
@@ -656,8 +609,8 @@
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             相关问题
- 如何编写测试用例
+                            相关问题
+如何编写测试用例
 
                         
                     </div>
@@ -688,6 +641,71 @@
 
     
         <a class="home-read-more" href="/2024/06/29/20240629-%E6%B5%8B%E8%AF%95/">阅读全文&nbsp;<i class="icon fas fa-angle-right"></i></a>
+    
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-post-item">
+
+                
+
+                <div class="home-post-item-bottom border-box">
+                    
+                    <h3 class="home-post-title border-box">
+                        <a href="/2024/06/28/20246028-Hello-algo-read/">
+                            20246028 Hello-algo read
+                        </a>
+                    </h3>
+
+                    <div class="home-post-content keep-markdown-body">
+                        
+                            前言
+第一遍看到啥写啥
+迭代递归
+
+
+递
+
+
+归
+
+
+分治
+
+
+栈、递归转迭代
+12345678910111213141516171819/* 使用迭代模拟递归 */int forLoopRecur(int n) &#123;    // 使用一个显...
+                        
+                    </div>
+
+                    
+
+<div class="post-meta-info-container border-box home">
+    <div class="post-meta-info border-box">
+        
+            <span class="meta-info-item border-box">
+                <i class="icon fa-solid fa-history"></i>&nbsp;<span class="home-post-history"
+                                                                                data-updated="Sat Jun 29 2024 01:21:39 GMT+0800"
+                >2024-06-29 01:21:39</span>
+            </span>
+        
+
+        
+
+        
+
+        
+
+        
+        
+        
+        
+    </div>
+
+    
+        <a class="home-read-more" href="/2024/06/28/20246028-Hello-algo-read/">阅读全文&nbsp;<i class="icon fas fa-angle-right"></i></a>
     
 </div>
 

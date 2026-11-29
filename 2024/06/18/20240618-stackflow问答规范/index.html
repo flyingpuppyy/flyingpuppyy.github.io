@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -230,7 +233,7 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="如何创建最小-可重现的示例"><a class="markdownIt-Anchor" href="#如何创建最小-可重现的示例"></a> 如何创建<strong>最小、可重现的示例</strong></h1>
+                    <h1>如何创建<strong>最小、可重现的示例</strong></h1>
 <p>在提出调试问题时，如果您 <a target="_blank" rel="noopener" href="https://meta.stackoverflow.com/q/285551">提供  <em>文本形式</em> </a> <strong>在问题中以</strong>  代码，以便潜在回答者可以轻松理解和用于重现问题</p>
 <p>这被称为创建“最小、可重复的示例”（MRE）、“最小、完整和可验证的示例”（MCVE）、“最小的、可行示例”（MWE）或 <a class="link"   target="_blank" rel="noopener" href="https://reprex.tidyverse.org/articles/learn-reprex.html" >“reprex” <i class="fas fa-external-link-alt"></i></a>。无论它如何传达给你，它都归结为确保你在问题中包含遵循以下准则的代码：</p>
 <p>您的代码示例应该是…</p>
@@ -241,15 +244,15 @@
 </ul>
 <p>本帮助文章的其余部分提供了有关编写最小、可重现示例的这些方面的指导。</p>
 <p>有关如何调试程序以便创建最小示例的更多信息， <a class="link"   target="_blank" rel="noopener" href="https://stackoverflow.com/users/88656/eric-lippert" >Eric Lippert <i class="fas fa-external-link-alt"></i></a> 写了一篇关于该主题的精彩博客文章： <em><a class="link"   target="_blank" rel="noopener" href="https://ericlippert.com/2014/03/05/how-to-debug-small-programs/" >如何调试小程序 <i class="fas fa-external-link-alt"></i></a></em>。</p>
-<h2 id="极小"><a class="markdownIt-Anchor" href="#极小"></a> 极小</h2>
+<h2 id="极小">极小</h2>
 <p>要处理的代码越多，人们发现您的问题的可能性就越小。通过以下两种方式之一简化示例：</p>
 <ol>
 <li><strong>从头开始。</strong>  创建一个新程序，仅添加查看问题所需的内容。对函数和变量使用简单的描述性名称 - 不要复制现有代码中使用的名称。</li>
 <li><strong>分而治之。</strong>  如果您不确定问题的根源是什么，请开始一次删除一点代码，直到问题消失 - 然后重新添加最后一部分。</li>
 </ol>
-<h4 id="但仍然可读"><a class="markdownIt-Anchor" href="#但仍然可读"></a> …但仍然可读</h4>
+<h4 id="…但仍然可读">…但仍然可读</h4>
 <p>在创建最小示例时，不要为了简洁而牺牲清晰度。使用一致的命名和缩进，并在需要时包含代码注释。使用代码编辑器的快捷方式设置代码格式。此外，使用 <strong>空格而不是制表符</strong> ，因为制表符在 Stack Overflow 上通常格式不正确，尤其是在缩进时。</p>
-<h2 id="完成"><a class="markdownIt-Anchor" href="#完成"></a> 完成</h2>
+<h2 id="完成">完成</h2>
 <p>确保重现问题所需的所有信息 <em>都以文本</em>  <strong>形式包含在问题本身中：</strong></p>
 <ul>
 <li><a target="_blank" rel="noopener" href="https://meta.stackoverflow.com/q/285551"><strong>不要</strong> 使用代码图像 </a>。从代码编辑器中复制实际文本，将其粘贴到问题中，然后 <a class="link"   target="_blank" rel="noopener" href="https://stackoverflow.com/editing-help#code" >将其格式化为代码 <i class="fas fa-external-link-alt"></i></a>。</li>
@@ -260,7 +263,7 @@
 <blockquote>
 <p>什么是栈堆代码块真的很神经？</p>
 </blockquote>
-<h2 id="重现"><a class="markdownIt-Anchor" href="#重现"></a> 重现</h2>
+<h2 id="重现">重现</h2>
 <p>为了帮助您解决问题，其他人需要验证它是否 <em>存在：</em></p>
 <ul>
 <li><strong>描述问题。</strong>  “它不起作用”的描述性不足以帮助人们理解您的问题。相反，告诉其他读者预期的行为应该是什么。 告诉其他读者错误消息的确切措辞是什么，以及是哪一行代码生成的。 使用简短但描述性的问题摘要作为问题的标题。</li>
@@ -420,7 +423,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E6%9C%80%E5%B0%8F-%E5%8F%AF%E9%87%8D%E7%8E%B0%E7%9A%84%E7%A4%BA%E4%BE%8B"><span class="nav-number">1.</span> <span class="nav-text"> 如何创建最小、可重现的示例</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9E%81%E5%B0%8F"><span class="nav-number">1.1.</span> <span class="nav-text"> 极小</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BD%86%E4%BB%8D%E7%84%B6%E5%8F%AF%E8%AF%BB"><span class="nav-number">1.1.0.1.</span> <span class="nav-text"> …但仍然可读</span></a></li></ol></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%8C%E6%88%90"><span class="nav-number">1.2.</span> <span class="nav-text"> 完成</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%87%8D%E7%8E%B0"><span class="nav-number">1.3.</span> <span class="nav-text"> 重现</span></a></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">如何创建最小、可重现的示例</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9E%81%E5%B0%8F"><span class="nav-number">1.1.</span> <span class="nav-text">极小</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E2%80%A6%E4%BD%86%E4%BB%8D%E7%84%B6%E5%8F%AF%E8%AF%BB"><span class="nav-number">1.1.0.1.</span> <span class="nav-text">…但仍然可读</span></a></li></ol></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%8C%E6%88%90"><span class="nav-number">1.2.</span> <span class="nav-text">完成</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%87%8D%E7%8E%B0"><span class="nav-number">1.3.</span> <span class="nav-text">重现</span></a></li></ol></li></ol>
     </div>
 </div>
 
@@ -573,7 +576,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E6%9C%80%E5%B0%8F-%E5%8F%AF%E9%87%8D%E7%8E%B0%E7%9A%84%E7%A4%BA%E4%BE%8B"><span class="nav-number">1.</span> <span class="nav-text"> 如何创建最小、可重现的示例</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9E%81%E5%B0%8F"><span class="nav-number">1.1.</span> <span class="nav-text"> 极小</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BD%86%E4%BB%8D%E7%84%B6%E5%8F%AF%E8%AF%BB"><span class="nav-number">1.1.0.1.</span> <span class="nav-text"> …但仍然可读</span></a></li></ol></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%8C%E6%88%90"><span class="nav-number">1.2.</span> <span class="nav-text"> 完成</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%87%8D%E7%8E%B0"><span class="nav-number">1.3.</span> <span class="nav-text"> 重现</span></a></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">如何创建最小、可重现的示例</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%9E%81%E5%B0%8F"><span class="nav-number">1.1.</span> <span class="nav-text">极小</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E2%80%A6%E4%BD%86%E4%BB%8D%E7%84%B6%E5%8F%AF%E8%AF%BB"><span class="nav-number">1.1.0.1.</span> <span class="nav-text">…但仍然可读</span></a></li></ol></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AE%8C%E6%88%90"><span class="nav-number">1.2.</span> <span class="nav-text">完成</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%87%8D%E7%8E%B0"><span class="nav-number">1.3.</span> <span class="nav-text">重现</span></a></li></ol></li></ol>
     </div>
 </div>
 

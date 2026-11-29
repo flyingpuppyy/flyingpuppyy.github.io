@@ -38,6 +38,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -168,71 +171,6 @@
                 <div class="home-post-item-bottom border-box">
                     
                     <h3 class="home-post-title border-box">
-                        <a href="/2024/06/28/20246028-Hello-algo-read/">
-                            20246028 Hello-algo read
-                        </a>
-                    </h3>
-
-                    <div class="home-post-content keep-markdown-body">
-                        
-                             前言
-第一遍看到啥写啥
- 迭代递归
-
-
-递
-
-
-归
-
-
-分治
-
-
-栈、递归转迭代
-12345678910111213141516171819/* 使用迭代模拟递归 */int forLoopRecur(int n) &#123;    // 使用一...
-                        
-                    </div>
-
-                    
-
-<div class="post-meta-info-container border-box home">
-    <div class="post-meta-info border-box">
-        
-            <span class="meta-info-item border-box">
-                <i class="icon fa-solid fa-history"></i>&nbsp;<span class="home-post-history"
-                                                                                data-updated="Sat Jun 29 2024 01:21:39 GMT+0800"
-                >2024-06-29 01:21:39</span>
-            </span>
-        
-
-        
-
-        
-
-        
-
-        
-        
-        
-        
-    </div>
-
-    
-        <a class="home-read-more" href="/2024/06/28/20246028-Hello-algo-read/">阅读全文&nbsp;<i class="icon fas fa-angle-right"></i></a>
-    
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-post-item">
-
-                
-
-                <div class="home-post-item-bottom border-box">
-                    
-                    <h3 class="home-post-title border-box">
                         <a href="/2024/06/27/20240627-%E5%A4%84%E7%90%86%E8%B6%85%E5%A4%A7%E6%96%87%E4%BB%B6%E6%96%B9%E6%A1%88/">
                             20240627 处理超大文件方案
                         </a>
@@ -240,10 +178,10 @@
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             如何读取和处理和输出一个拥有超多数据的文件
+                            如何读取和处理和输出一个拥有超多数据的文件
 C++提供了一些用于读写大文件的库和技术，例如：
 
-使用fstream库：C++标准库中的fstream库提供了对文件的读写操作。可以使用ifstream类进行文件的读取，使用ofstream类进行文件的...
+使用fstream库：C++标准库中的fstream库提供了对文件的读写操作。可以使用ifstream类进行文件的读取，使用ofstream类进行文件的写...
                         
                     </div>
 
@@ -343,8 +281,8 @@ C++提供了一些用于读写大文件的库和技术，例如：
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             题目：求数组中第二大的数
- 我的思路
+                            题目：求数组中第二大的数
+我的思路
 
 一个一个去比较
 遍历一遍
@@ -354,7 +292,7 @@ C++提供了一些用于读写大文件的库和技术，例如：
 就分别放进max，smax中，
 放进去开始一个一个往后看
 m[i]先和max比较，m[i]最大进行处理
-如果m[i]不是最大，则smax进行比较和...
+如果m[i]不是最大，则smax进行比较和处理...
                         
                     </div>
 
@@ -454,13 +392,13 @@ m[i]先和max比较，m[i]最大进行处理
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             数据所在内存大小
+                            数据所在内存大小
 
 double 8
 sizeof(指针) 4 如：int* 4，char *4，double * 4。。。
 char ch[]={“zhang”};
 sizeof(ch)=6
-12341 void Func(char a[100]...
+12341 void Func(char a[100])...
                         
                     </div>
 
@@ -560,9 +498,9 @@ sizeof(ch)=6
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             基本开发流程
+                            基本开发流程
 
- 调试基本工具
+调试基本工具
 
 
                         
@@ -614,14 +552,14 @@ sizeof(ch)=6
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             20220819 lambda
+                            20220819 lambda
 
 理解路线：闭包行为-》三种闭包实现-》函数对象-》lambda
 
- 问题
+问题
 
 
-lambda的捕捉变量的范围到底是在哪里，全局变量而已？还是局部变量而已？还是某些遵循特定规则的作用域？遇到相同的变量名称lambda怎...
+lambda的捕捉变量的范围到底是在哪里，全局变量而已？还是局部变量而已？还是某些遵循特定规则的作用域？遇到相同的变量名称lambda怎样进...
                         
                     </div>
 
@@ -671,8 +609,8 @@ lambda的捕捉变量的范围到底是在哪里，全局变量而已？还是�
 
                     <div class="home-post-content keep-markdown-body">
                         
-                             源码剖析
-https://blog.csdn.net/weixin_43798887/article/details/116464334?spm=1001.2101.3001.6650.3&amp;utm_medium=distribute.pc_...
+                            源码剖析
+https://blog.csdn.net/weixin_43798887/article/details/116464334?spm=1001.2101.3001.6650.3&amp;utm_medium=distribute.pc_r...
                         
                     </div>
 
@@ -702,6 +640,56 @@ https://blog.csdn.net/weixin_43798887/article/details/116464334?spm=1001.2101.30
 
     
         <a class="home-read-more" href="/2024/06/25/20240625-shared-ptr/">阅读全文&nbsp;<i class="icon fas fa-angle-right"></i></a>
+    
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-post-item">
+
+                
+
+                <div class="home-post-item-bottom border-box">
+                    
+                    <h3 class="home-post-title border-box">
+                        <a href="/2024/06/24/20240624-%E7%94%B5%E4%BF%A1%E9%9D%A2%E8%AF%95/">
+                            20240624 电信面试
+                        </a>
+                    </h3>
+
+                    <div class="home-post-content keep-markdown-body">
+                        
+                            Here's something encrypted, password is required to continue reading.
+                        
+                    </div>
+
+                    
+
+<div class="post-meta-info-container border-box home">
+    <div class="post-meta-info border-box">
+        
+            <span class="meta-info-item border-box">
+                <i class="icon fa-solid fa-history"></i>&nbsp;<span class="home-post-history"
+                                                                                data-updated="Tue Jun 25 2024 16:46:58 GMT+0800"
+                >2024-06-25 16:46:58</span>
+            </span>
+        
+
+        
+
+        
+
+        
+
+        
+        
+        
+        
+    </div>
+
+    
+        <a class="home-read-more" href="/2024/06/24/20240624-%E7%94%B5%E4%BF%A1%E9%9D%A2%E8%AF%95/">阅读全文&nbsp;<i class="icon fas fa-angle-right"></i></a>
     
 </div>
 

@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -230,9 +233,9 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="qt-qdomdocument-xml-中文乱码解决方法"><a class="markdownIt-Anchor" href="#qt-qdomdocument-xml-中文乱码解决方法"></a> Qt QDomDocument xml  中文乱码解决方法</h1>
+                    <h1>Qt QDomDocument xml  中文乱码解决方法</h1>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_41882459/article/details/108857098" >https://blog.csdn.net/weixin_41882459/article/details/108857098<i class="fas fa-external-link-alt"></i></a></p>
-<h2 id="写入"><a class="markdownIt-Anchor" href="#写入"></a> 写入</h2>
+<h2 id="写入">写入</h2>
 <pre><code>// 保存 XML 文件
 QFile wfile(fileName);
 // 只写模式打开文件
@@ -246,7 +249,7 @@ if (wfile.open(QFile::ReadWrite | QFile::Text))
 <blockquote>
 <p>有效</p>
 </blockquote>
-<h2 id="读取"><a class="markdownIt-Anchor" href="#读取"></a> 读取</h2>
+<h2 id="读取">读取</h2>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><span class="line">    qt 读取xml文件中文问题</span><br><span class="line">    </span><br><span class="line">   1、保存文件格式为UTF-8</span><br><span class="line">    </span><br><span class="line">   2、文件流打开时设置</span><br><span class="line">    </span><br><span class="line">QFile file(currentFile); //相对路径、绝对路径、资源路径都可以</span><br><span class="line">   if(!file.open(QFile::ReadWrite)) //可以用QIODevice，Truncate表示清空原来的内容</span><br><span class="line">       return;</span><br><span class="line"></span><br><span class="line">   QTextStream stream(&amp;file);</span><br><span class="line">   QTextCodec *codec = QTextCodec::codecForName(&quot;UTF-8&quot;);</span><br><span class="line">   stream.setCodec(codec);</span><br><span class="line">   QString content = stream.readAll();</span><br><span class="line">   file.close();</span><br><span class="line">   QDomDocument doc;</span><br><span class="line">   if(!doc.setContent(content))</span><br><span class="line">   &#123;</span><br><span class="line">       file.close();</span><br><span class="line">       return;</span><br><span class="line">   &#125;</span><br><span class="line">   file.close();</span><br><span class="line">   //返回根节点</span><br><span class="line">   QDomElement root=doc.documentElement();</span><br></pre></td></tr></table></figure>
 <blockquote>
 <p>没试过</p>
@@ -403,7 +406,7 @@ if (wfile.open(QFile::ReadWrite | QFile::Text))
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#qt-qdomdocument-xml-%E4%B8%AD%E6%96%87%E4%B9%B1%E7%A0%81%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95"><span class="nav-number">1.</span> <span class="nav-text"> Qt QDomDocument xml  中文乱码解决方法</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%86%99%E5%85%A5"><span class="nav-number">1.1.</span> <span class="nav-text"> 写入</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%BB%E5%8F%96"><span class="nav-number">1.2.</span> <span class="nav-text"> 读取</span></a></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">Qt QDomDocument xml  中文乱码解决方法</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%86%99%E5%85%A5"><span class="nav-number">1.1.</span> <span class="nav-text">写入</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%BB%E5%8F%96"><span class="nav-number">1.2.</span> <span class="nav-text">读取</span></a></li></ol></li></ol>
     </div>
 </div>
 
@@ -556,7 +559,7 @@ if (wfile.open(QFile::ReadWrite | QFile::Text))
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#qt-qdomdocument-xml-%E4%B8%AD%E6%96%87%E4%B9%B1%E7%A0%81%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95"><span class="nav-number">1.</span> <span class="nav-text"> Qt QDomDocument xml  中文乱码解决方法</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%86%99%E5%85%A5"><span class="nav-number">1.1.</span> <span class="nav-text"> 写入</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%BB%E5%8F%96"><span class="nav-number">1.2.</span> <span class="nav-text"> 读取</span></a></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">Qt QDomDocument xml  中文乱码解决方法</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%86%99%E5%85%A5"><span class="nav-number">1.1.</span> <span class="nav-text">写入</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E8%AF%BB%E5%8F%96"><span class="nav-number">1.2.</span> <span class="nav-text">读取</span></a></li></ol></li></ol>
     </div>
 </div>
 

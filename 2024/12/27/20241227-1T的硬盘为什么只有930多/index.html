@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -239,13 +242,13 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="这种说法"><a class="markdownIt-Anchor" href="#这种说法"></a> 这种说法</h1>
+                    <h1>这种说法</h1>
 <p>如果十进制就1TB=1000G，如果<a class="link"   target="_blank" rel="noopener" href="https://zhida.zhihu.com/search?content_id=403670081&amp;content_type=Answer&amp;match_order=1&amp;q=%E4%BA%8C%E8%BF%9B%E5%88%B6&amp;zhida_source=entity" >二进制<i class="fas fa-external-link-alt"></i></a>就1TB=1024G，不过实质上移动硬盘显示不会有1000G，而是900多G少20%左右，这个是很正常的!</p>
 <p>看下以下详细解析就明白了！</p>
 <p>1、1TB理论值：</p>
 <p>1TB=1024G</p>
 <p>1GB=1024MB</p>
-<p>2、1TB厂家值：（<mark>真的蛮好笑的</mark>）</p>
+<p>2、1TB厂家值：（==真的蛮好笑的==）</p>
 <p>1TB=1000G</p>
 <p>1G=1000M</p>
 <p>3、1TB实际值：</p>
@@ -256,18 +259,18 @@
 <p>来源：知乎</p>
 <p>著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。</p>
 </blockquote>
-<h1 id="第二种说法"><a class="markdownIt-Anchor" href="#第二种说法"></a> 第二种说法</h1>
+<h1>第二种说法</h1>
 <p>硬盘厂商说的1tb是1000进制，是从机械硬盘传下来的计算方式,windows上面的1tb实际上该叫tib，GB同理该叫GIB,它们是1024进制，1GB/1GIB=1000X1000X1000byte除以1024x1024x1024byte=0.931, 所以1tb=1000x0.931GIB=931GIB, 这是厂商所说的计算方式不同。</p>
 <p>1t硬盘还有一种方案是按照1tb=1024x0.931=953GIB给的容量，但其实这些只是厂商拿来向用户解释的，比如有人不懂，然后买了硬盘后说容量不够，厂商就可以拿这些计算方式来解释。</p>
 <p>但实际上厂商的硬盘并没有偷工减料, 一般1tb都是1024gib，那为什么我们拿到的硬盘只有953或者931GIB呢，实际<strong>上少的那部分是被拿去做op空间了，op越大，硬盘性能越强，寿命越长，但对应的用户容量会变小</strong>，所以1t常见的931和953两种方案，只是厂商权衡容量和寿命的结果，即分别有71g和93g的op空间，厂商可以任意配置op空间，有些企业级硬盘为了安全性，甚至可以达到一半的op空间，即1t容量，只有一半可以用</p>
-<h1 id="ssd的op空间"><a class="markdownIt-Anchor" href="#ssd的op空间"></a> SSD的OP空间</h1>
+<h1>SSD的OP空间</h1>
 <p>来源：<a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_40343504/article/details/83145713" >https://blog.csdn.net/weixin_40343504/article/details/83145713<i class="fas fa-external-link-alt"></i></a></p>
-<hr />
+<hr>
 <p>当你买了一块SSD，有没有发现其实你得到的容量并不是SSD标称的容量。比如你买的是128GB的SSD，你的得到的可使用容量肯定小于128GB，一般在120GB，甚至更小。到底是谁“偷”走了本应该属于你的容量呢？经过不懈努力，警察蜀黍已经找到“真凶”，就是OP，全称<strong>Over-Provisioning</strong>，中文名字叫做“预留空间”。</p>
 <p><strong>1. 预留空间OP是什么？</strong></p>
 <p>当一块SSD的数据写满时，需要额外的空间在启动垃圾回收之前接受新写入的数据，这块额外的空间，我们就称为预留空间。当然，这块预留空间是对用户不可见的。</p>
 <p>预留空间主要分为两个部分：</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271450478.png"  alt="image-20241227145018415" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271450478.png"  alt="image-20241227145018415"></p>
 <p>1)由于标称容量与NAND闪存计算差异造成的本征预留空间OP1。==市场上SSD标称的容量是按照千进制（1000）==来计算的，</p>
 <p>但是NAND闪存的容量是按照1024计算的。我们简单列个式子计算一下：</p>
 <blockquote>
@@ -278,7 +281,7 @@
 <p>2）SSD由于性能要求而预留空间OP2，这部分也是标称OP。</p>
 <p>这个部分预留空间主要用于垃圾回收GC，存储SSD主控的固件（Firmware），备用数据块（Spare Blocks)等。</p>
 <p>标称预留空间OP=（SSD物理总容量-用户数据空间）/用户数据空间</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271451325.png"  alt="image-20241227145103271" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271451325.png"  alt="image-20241227145103271"></p>
 <p>从上面这个表格中我们看到标称预留空间（Marketed OP）为0%的时候，其实这时的内部仍然有7%的本征预留空间。</p>
 <p><strong>2. 预留空间OP有什么好处？</strong></p>
 <p>预留空间牺牲了用户数据空间，那TA要是再没有什么好处，用户就真的要崩溃咯。</p>
@@ -297,9 +300,9 @@
 <p><strong>3. 数据说话</strong></p>
 <p>用真实的测试数据来看看预留空间对SSD性能的影响。</p>
 <p>1）128KB持续写与预留空间OP的关系</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271451098.png"  alt="image-20241227145145048" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271451098.png"  alt="image-20241227145145048"></p>
 <p>2）4KB随机写与预留空间OP的关系</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271452791.png"  alt="image-20241227145201736" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271452791.png"  alt="image-20241227145201736"></p>
 
                 </div>
                 
@@ -452,7 +455,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%BF%99%E7%A7%8D%E8%AF%B4%E6%B3%95"><span class="nav-number">1.</span> <span class="nav-text"> 这种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%BA%8C%E7%A7%8D%E8%AF%B4%E6%B3%95"><span class="nav-number">2.</span> <span class="nav-text"> 第二种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#ssd%E7%9A%84op%E7%A9%BA%E9%97%B4"><span class="nav-number">3.</span> <span class="nav-text"> SSD的OP空间</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">这种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">第二种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">SSD的OP空间</span></a></li></ol>
     </div>
 </div>
 
@@ -605,7 +608,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%BF%99%E7%A7%8D%E8%AF%B4%E6%B3%95"><span class="nav-number">1.</span> <span class="nav-text"> 这种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%BA%8C%E7%A7%8D%E8%AF%B4%E6%B3%95"><span class="nav-number">2.</span> <span class="nav-text"> 第二种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#ssd%E7%9A%84op%E7%A9%BA%E9%97%B4"><span class="nav-number">3.</span> <span class="nav-text"> SSD的OP空间</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">这种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">第二种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">SSD的OP空间</span></a></li></ol>
     </div>
 </div>
 

@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -231,15 +234,15 @@
                     
 
                     <p>在电子海图或地图应用中，对符号进行缩放（放大或缩小）是非常常见的操作。符号缩放的基本思想是根据比例因子调整符号的尺寸和位置，同时保持其相对于参考点的位置关系不变。以下是对符号进行缩放和绘制的一般步骤：</p>
-<h3 id="1-定义缩放操作的基础"><a class="markdownIt-Anchor" href="#1-定义缩放操作的基础"></a> 1. 定义缩放操作的基础</h3>
+<h3 id="1-定义缩放操作的基础">1. 定义缩放操作的基础</h3>
 <ul>
 <li><strong>中心点（参考点）</strong>：通常是符号的中心或某个固定的锚点。所有的缩放操作都是相对于这个中心点进行的。</li>
 <li><strong>缩放因子</strong>：决定符号的放大或缩小倍数。例如，缩放因子为 <code>2.0</code> 表示放大两倍，缩放因子为 <code>0.5</code> 表示缩小一半。</li>
 </ul>
-<h3 id="2-计算缩放后的坐标"><a class="markdownIt-Anchor" href="#2-计算缩放后的坐标"></a> 2. 计算缩放后的坐标</h3>
+<h3 id="2-计算缩放后的坐标">2. 计算缩放后的坐标</h3>
 <p>给定一个符号的初始坐标 <code>(x, y)</code> 和缩放因子 <code>scaleFactor</code>，新的坐标 <code>(x', y')</code> 可以通过以下公式计算：</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202408312205063.png"  alt="image-20240831220505694" ></p>
-<h3 id="3-具体操作步骤"><a class="markdownIt-Anchor" href="#3-具体操作步骤"></a> 3. 具体操作步骤</h3>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202408312205063.png"  alt="image-20240831220505694"></p>
+<h3 id="3-具体操作步骤">3. 具体操作步骤</h3>
 <p>假设你有一个符号由多个坐标点组成，例如一个多边形符号，以下是对其进行缩放的步骤：</p>
 <ol>
 <li><strong>确定中心点</strong>：
@@ -411,7 +414,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%AE%9A%E4%B9%89%E7%BC%A9%E6%94%BE%E6%93%8D%E4%BD%9C%E7%9A%84%E5%9F%BA%E7%A1%80"><span class="nav-number">1.</span> <span class="nav-text"> 1. 定义缩放操作的基础</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E8%AE%A1%E7%AE%97%E7%BC%A9%E6%94%BE%E5%90%8E%E7%9A%84%E5%9D%90%E6%A0%87"><span class="nav-number">2.</span> <span class="nav-text"> 2. 计算缩放后的坐标</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E5%85%B7%E4%BD%93%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4"><span class="nav-number">3.</span> <span class="nav-text"> 3. 具体操作步骤</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%AE%9A%E4%B9%89%E7%BC%A9%E6%94%BE%E6%93%8D%E4%BD%9C%E7%9A%84%E5%9F%BA%E7%A1%80"><span class="nav-number">1.</span> <span class="nav-text">1. 定义缩放操作的基础</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E8%AE%A1%E7%AE%97%E7%BC%A9%E6%94%BE%E5%90%8E%E7%9A%84%E5%9D%90%E6%A0%87"><span class="nav-number">2.</span> <span class="nav-text">2. 计算缩放后的坐标</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E5%85%B7%E4%BD%93%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4"><span class="nav-number">3.</span> <span class="nav-text">3. 具体操作步骤</span></a></li></ol>
     </div>
 </div>
 
@@ -564,7 +567,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%AE%9A%E4%B9%89%E7%BC%A9%E6%94%BE%E6%93%8D%E4%BD%9C%E7%9A%84%E5%9F%BA%E7%A1%80"><span class="nav-number">1.</span> <span class="nav-text"> 1. 定义缩放操作的基础</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E8%AE%A1%E7%AE%97%E7%BC%A9%E6%94%BE%E5%90%8E%E7%9A%84%E5%9D%90%E6%A0%87"><span class="nav-number">2.</span> <span class="nav-text"> 2. 计算缩放后的坐标</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E5%85%B7%E4%BD%93%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4"><span class="nav-number">3.</span> <span class="nav-text"> 3. 具体操作步骤</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%AE%9A%E4%B9%89%E7%BC%A9%E6%94%BE%E6%93%8D%E4%BD%9C%E7%9A%84%E5%9F%BA%E7%A1%80"><span class="nav-number">1.</span> <span class="nav-text">1. 定义缩放操作的基础</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E8%AE%A1%E7%AE%97%E7%BC%A9%E6%94%BE%E5%90%8E%E7%9A%84%E5%9D%90%E6%A0%87"><span class="nav-number">2.</span> <span class="nav-text">2. 计算缩放后的坐标</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E5%85%B7%E4%BD%93%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4"><span class="nav-number">3.</span> <span class="nav-text">3. 具体操作步骤</span></a></li></ol>
     </div>
 </div>
 

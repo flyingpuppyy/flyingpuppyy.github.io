@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -239,7 +242,7 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="主观认识与回顾"><a class="markdownIt-Anchor" href="#主观认识与回顾"></a> 主观认识与回顾</h1>
+                    <h1>主观认识与回顾</h1>
 <ul>
 <li>为什么所有程序都需要注册项？</li>
 <li><strong>程序通过注册项能够实现什么功能？</strong></li>
@@ -249,7 +252,7 @@
 <li><strong>为什么越来越多程序不使用注册表了？</strong></li>
 </ul>
 <p>（未加粗有待解决）</p>
-<h1 id="注册项在window操作系统中起到什么作用"><a class="markdownIt-Anchor" href="#注册项在window操作系统中起到什么作用"></a> 注册项在window操作系统中起到什么作用？</h1>
+<h1>注册项在window操作系统中起到什么作用？</h1>
 <p>注册表是操作系统、各种硬件和用户安装的各种应用程序得以正常运行的<strong>核心数据库</strong>。</p>
 <p>当了应用程序或添加了新的硬件时，安装程序或设备驱动程序就要向注册表添加新的配置信息。</p>
 <p><strong>windows启动时，对过注册表查找所有硬件设备的驱动程序，然后将其全部加载到系统，加载后，硬件设备驱动程序将直接运行。如果用户需要启动某个应用程序，注册表将会给windows系统提供与该应用程序相关的环境信息，系统据此完成相应的配置检查，并运行该应用程序。</strong></p>
@@ -307,13 +310,13 @@
 </ol>
 <p>通过集中存储和管理配置信息，注册表在维持Windows操作系统的稳定性、功能性和安全性方面起到了至关重要的作用。然而，正因为注册表的重要性，对其进行错误修改可能会导致系统或应用程序的不稳定甚至崩溃，因此对注册表的修改应当谨慎进行。</p>
 </blockquote>
-<hr />
+<hr>
 <blockquote>
 <p>再次总结：</p>
 <p>1.给操作系统管理配置信息，用户信息</p>
 <p>2.为用户管理相关软件的环境配置信息，许可证密钥，安装路径等信息</p>
 </blockquote>
-<h1 id="为什么越来越多程序不使用注册表了"><a class="markdownIt-Anchor" href="#为什么越来越多程序不使用注册表了"></a> 为什么越来越多程序不使用注册表了？</h1>
+<h1>为什么越来越多程序不使用注册表了？</h1>
 <ol>
 <li><strong>易用性和便携性</strong>：
 <ul>
@@ -355,7 +358,7 @@
 <p>2.操作系统权限问题</p>
 <p>…</p>
 </blockquote>
-<h1 id="程序通过注册项能够实现了"><a class="markdownIt-Anchor" href="#程序通过注册项能够实现了"></a> 程序通过注册项能够实现了？</h1>
+<h1>程序通过注册项能够实现了？</h1>
 <p>程序通过注册表中的注册项（Registry Keys）可以实现多种功能，具体包括但不限于以下几个方面：</p>
 <ol>
 <li><strong>配置存储和读取</strong>：
@@ -416,7 +419,7 @@
 </li>
 </ol>
 <p>通过注册表，程序能够实现上述各种功能，提供灵活的配置和系统集成能力。然而，操作注册表时需要非常谨慎，因为错误的修改可能会导致系统或程序的不稳定甚至崩溃。</p>
-<h1 id="关于注册项的安全漏洞和解决方案有哪些"><a class="markdownIt-Anchor" href="#关于注册项的安全漏洞和解决方案有哪些"></a> 关于注册项的安全漏洞和解决方案有哪些？</h1>
+<h1>关于注册项的安全漏洞和解决方案有哪些？</h1>
 <p><a class="link"   target="_blank" rel="noopener" href="https://www.cnblogs.com/zha0gongz1/p/17192109.html" >https://www.cnblogs.com/zha0gongz1/p/17192109.html<i class="fas fa-external-link-alt"></i></a></p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://www.4hou.com/posts/L0jp" >https://www.4hou.com/posts/L0jp<i class="fas fa-external-link-alt"></i></a></p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://www.cnblogs.com/LittleHann/p/4790000.html" >https://www.cnblogs.com/LittleHann/p/4790000.html<i class="fas fa-external-link-alt"></i></a></p>
@@ -575,7 +578,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%BB%E8%A7%82%E8%AE%A4%E8%AF%86%E4%B8%8E%E5%9B%9E%E9%A1%BE"><span class="nav-number">1.</span> <span class="nav-text"> 主观认识与回顾</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B3%A8%E5%86%8C%E9%A1%B9%E5%9C%A8window%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E4%B8%AD%E8%B5%B7%E5%88%B0%E4%BB%80%E4%B9%88%E4%BD%9C%E7%94%A8"><span class="nav-number">2.</span> <span class="nav-text"> 注册项在window操作系统中起到什么作用？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E7%A8%8B%E5%BA%8F%E4%B8%8D%E4%BD%BF%E7%94%A8%E6%B3%A8%E5%86%8C%E8%A1%A8%E4%BA%86"><span class="nav-number">3.</span> <span class="nav-text"> 为什么越来越多程序不使用注册表了？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%A8%8B%E5%BA%8F%E9%80%9A%E8%BF%87%E6%B3%A8%E5%86%8C%E9%A1%B9%E8%83%BD%E5%A4%9F%E5%AE%9E%E7%8E%B0%E4%BA%86"><span class="nav-number">4.</span> <span class="nav-text"> 程序通过注册项能够实现了？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%85%B3%E4%BA%8E%E6%B3%A8%E5%86%8C%E9%A1%B9%E7%9A%84%E5%AE%89%E5%85%A8%E6%BC%8F%E6%B4%9E%E5%92%8C%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%9C%89%E5%93%AA%E4%BA%9B"><span class="nav-number">5.</span> <span class="nav-text"> 关于注册项的安全漏洞和解决方案有哪些？</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">主观认识与回顾</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">注册项在window操作系统中起到什么作用？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">为什么越来越多程序不使用注册表了？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">程序通过注册项能够实现了？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">关于注册项的安全漏洞和解决方案有哪些？</span></a></li></ol>
     </div>
 </div>
 
@@ -728,7 +731,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%BB%E8%A7%82%E8%AE%A4%E8%AF%86%E4%B8%8E%E5%9B%9E%E9%A1%BE"><span class="nav-number">1.</span> <span class="nav-text"> 主观认识与回顾</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%B3%A8%E5%86%8C%E9%A1%B9%E5%9C%A8window%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E4%B8%AD%E8%B5%B7%E5%88%B0%E4%BB%80%E4%B9%88%E4%BD%9C%E7%94%A8"><span class="nav-number">2.</span> <span class="nav-text"> 注册项在window操作系统中起到什么作用？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%E7%A8%8B%E5%BA%8F%E4%B8%8D%E4%BD%BF%E7%94%A8%E6%B3%A8%E5%86%8C%E8%A1%A8%E4%BA%86"><span class="nav-number">3.</span> <span class="nav-text"> 为什么越来越多程序不使用注册表了？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%A8%8B%E5%BA%8F%E9%80%9A%E8%BF%87%E6%B3%A8%E5%86%8C%E9%A1%B9%E8%83%BD%E5%A4%9F%E5%AE%9E%E7%8E%B0%E4%BA%86"><span class="nav-number">4.</span> <span class="nav-text"> 程序通过注册项能够实现了？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%85%B3%E4%BA%8E%E6%B3%A8%E5%86%8C%E9%A1%B9%E7%9A%84%E5%AE%89%E5%85%A8%E6%BC%8F%E6%B4%9E%E5%92%8C%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88%E6%9C%89%E5%93%AA%E4%BA%9B"><span class="nav-number">5.</span> <span class="nav-text"> 关于注册项的安全漏洞和解决方案有哪些？</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">主观认识与回顾</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">注册项在window操作系统中起到什么作用？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">为什么越来越多程序不使用注册表了？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">程序通过注册项能够实现了？</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">关于注册项的安全漏洞和解决方案有哪些？</span></a></li></ol>
     </div>
 </div>
 

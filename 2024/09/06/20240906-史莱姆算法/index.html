@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -230,17 +233,17 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1 id="了解来源"><a class="markdownIt-Anchor" href="#了解来源"></a> 了解来源</h1>
+                    <h1>了解来源</h1>
 <p>chatgot</p>
-<h1 id="内容"><a class="markdownIt-Anchor" href="#内容"></a> 内容</h1>
+<h1>内容</h1>
 <p>史莱姆算法（Slime Mold Algorithm, SMA）是一种基于自然界中黏菌（Slime Mold）觅食行为的群体智能算法。黏菌是一种单细胞生物，具有很强的适应环境和寻路能力。在黏菌觅食的过程中，它们通过释放化学物质、感知环境中的营养源，逐渐调整自己移动的路径，从而找到最优的食物来源。这种行为启发了SMA的设计。</p>
-<h3 id="主要特点"><a class="markdownIt-Anchor" href="#主要特点"></a> 主要特点</h3>
+<h3 id="主要特点">主要特点</h3>
 <ol>
 <li><strong>信息传递</strong>：黏菌通过化学信号传递信息，模拟出食物位置。</li>
 <li><strong>路径优化</strong>：通过不断调整移动路径，找到最优的食物获取路径。</li>
 <li><strong>全局搜索与局部优化</strong>：算法在全局范围内搜索最优解，并逐步进行局部优化，类似其他群体智能算法，如蚁群算法和粒子群算法。</li>
 </ol>
-<h3 id="适用场景"><a class="markdownIt-Anchor" href="#适用场景"></a> 适用场景</h3>
+<h3 id="适用场景">适用场景</h3>
 <p>SMA 常被应用于复杂问题的优化求解，比如：</p>
 <ul>
 <li>路径规划</li>
@@ -248,23 +251,23 @@
 <li>物流配送问题</li>
 </ul>
 <p>该算法的启发式过程基于自然界中的真实生物行为，具备一定的鲁棒性和自适应能力，适合处理不确定性较强的问题。</p>
-<h1 id="实现可能方案尚未认证"><a class="markdownIt-Anchor" href="#实现可能方案尚未认证"></a> 实现可能方案（尚未认证）</h1>
+<h1>实现可能方案（尚未认证）</h1>
 <p>实现史莱姆算法（Slime Mold Algorithm, SMA）或其他群体智能算法的框架有许多，以下是一些常用的库和框架，它们支持各种优化算法的实现，包括 SMA。</p>
 <ol>
 <li>
 <p>Python 生态中的优化库</p>
-<p>PySwarms: 这是一个基于粒子群优化（PSO）算法的库，但你可以根据它的框架实现类似史莱姆算法。它提供了方便的接口来处理多维度的优化问题。<br />
-官网: <a class="link"   target="_blank" rel="noopener" href="https://pyswarms.readthedocs.io" >https://pyswarms.readthedocs.io<i class="fas fa-external-link-alt"></i></a><br />
-DEAP (Distributed Evolutionary Algorithms in Python): DEAP 是一个灵活的进化算法框架，可以用来实现 SMA。你可以根据 DEAP 的模板自定义黏菌算法，处理遗传算法、进化策略等优化问题。<br />
-官网: <a class="link"   target="_blank" rel="noopener" href="https://deap.readthedocs.io" >https://deap.readthedocs.io<i class="fas fa-external-link-alt"></i></a><br />
-NiaPy (Nature-inspired Algorithms in Python): 这个库支持多种自然启发的算法，方便扩展新的算法。你可以在这个库的基础上添加黏菌算法。<br />
+<p>PySwarms: 这是一个基于粒子群优化（PSO）算法的库，但你可以根据它的框架实现类似史莱姆算法。它提供了方便的接口来处理多维度的优化问题。<br>
+官网: <a class="link"   target="_blank" rel="noopener" href="https://pyswarms.readthedocs.io" >https://pyswarms.readthedocs.io<i class="fas fa-external-link-alt"></i></a><br>
+DEAP (Distributed Evolutionary Algorithms in Python): DEAP 是一个灵活的进化算法框架，可以用来实现 SMA。你可以根据 DEAP 的模板自定义黏菌算法，处理遗传算法、进化策略等优化问题。<br>
+官网: <a class="link"   target="_blank" rel="noopener" href="https://deap.readthedocs.io" >https://deap.readthedocs.io<i class="fas fa-external-link-alt"></i></a><br>
+NiaPy (Nature-inspired Algorithms in Python): 这个库支持多种自然启发的算法，方便扩展新的算法。你可以在这个库的基础上添加黏菌算法。<br>
 官网: <a class="link"   target="_blank" rel="noopener" href="https://github.com/NiaOrg/NiaPy" >https://github.com/NiaOrg/NiaPy<i class="fas fa-external-link-alt"></i></a></p>
 </li>
 <li>
 <p>Java 生态中的优化框架</p>
-<p>Jenetics: 这是一个适用于 Java 的遗传算法库，同样可以通过定制化实现黏菌算法的行为，来处理不同的优化问题。<br />
-官网: <a class="link"   target="_blank" rel="noopener" href="https://jenetics.io" >https://jenetics.io<i class="fas fa-external-link-alt"></i></a><br />
-Watchmaker Framework: 它是一个功能强大的 Java 进化算法框架，支持多种启发式搜索算法，你可以基于它设计黏菌算法。<br />
+<p>Jenetics: 这是一个适用于 Java 的遗传算法库，同样可以通过定制化实现黏菌算法的行为，来处理不同的优化问题。<br>
+官网: <a class="link"   target="_blank" rel="noopener" href="https://jenetics.io" >https://jenetics.io<i class="fas fa-external-link-alt"></i></a><br>
+Watchmaker Framework: 它是一个功能强大的 Java 进化算法框架，支持多种启发式搜索算法，你可以基于它设计黏菌算法。<br>
 官网: <a class="link"   target="_blank" rel="noopener" href="http://watchmaker.uncommons.org" >http://watchmaker.uncommons.org<i class="fas fa-external-link-alt"></i></a></p>
 </li>
 <li>
@@ -285,13 +288,13 @@ Watchmaker Framework: 它是一个功能强大的 Java 进化算法框架，支�
 <ol start="5">
 <li>
 <p>群体智能专用框架</p>
-<p>Swarm Intelligence Framework (SIF): 这是一个专门为群体智能算法设计的框架，提供了蚁群、粒子群等算法的实现，可以在其基础上实现 SMA。<br />
+<p>Swarm Intelligence Framework (SIF): 这是一个专门为群体智能算法设计的框架，提供了蚁群、粒子群等算法的实现，可以在其基础上实现 SMA。<br>
 官网: <a class="link"   target="_blank" rel="noopener" href="https://github.com/SIF" >https://github.com/SIF<i class="fas fa-external-link-alt"></i></a></p>
 </li>
 </ol>
 <p>你可以根据自己所选的编程语言、平台需求，选择相应的框架并实现史莱姆算法。</p>
-<h1 id="核心概念"><a class="markdownIt-Anchor" href="#核心概念"></a> 核心概念</h1>
-<p>史莱姆算法（Slime Mold Algorithm, SMA）模仿了黏菌（Slime Mold）在寻找食物过程中通过感知环境、传递信息和调整路径的行为。黏菌在自然界中展示了非常强的自适应能力，能够根据化学物质的浓度，寻找最优的食物源。SMA 基于这种自然现象，主要用于解决复杂的优化问题。<br />
+<h1>核心概念</h1>
+<p>史莱姆算法（Slime Mold Algorithm, SMA）模仿了黏菌（Slime Mold）在寻找食物过程中通过感知环境、传递信息和调整路径的行为。黏菌在自然界中展示了非常强的自适应能力，能够根据化学物质的浓度，寻找最优的食物源。SMA 基于这种自然现象，主要用于解决复杂的优化问题。<br>
 核心概念</p>
 <pre><code>黏菌个体（Slime Mold Agents）：
     这是算法中的基本计算单位，代表一个个体，它模仿自然界中的黏菌。
@@ -499,7 +502,7 @@ Watchmaker Framework: 它是一个功能强大的 Java 进化算法框架，支�
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%BA%86%E8%A7%A3%E6%9D%A5%E6%BA%90"><span class="nav-number">1.</span> <span class="nav-text"> 了解来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%86%85%E5%AE%B9"><span class="nav-number">2.</span> <span class="nav-text"> 内容</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BB%E8%A6%81%E7%89%B9%E7%82%B9"><span class="nav-number">2.0.1.</span> <span class="nav-text"> 主要特点</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%80%82%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="nav-number">2.0.2.</span> <span class="nav-text"> 适用场景</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%AE%9E%E7%8E%B0%E5%8F%AF%E8%83%BD%E6%96%B9%E6%A1%88%E5%B0%9A%E6%9C%AA%E8%AE%A4%E8%AF%81"><span class="nav-number">3.</span> <span class="nav-text"> 实现可能方案（尚未认证）</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5"><span class="nav-number">4.</span> <span class="nav-text"> 核心概念</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">了解来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">内容</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BB%E8%A6%81%E7%89%B9%E7%82%B9"><span class="nav-number">2.0.1.</span> <span class="nav-text">主要特点</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%80%82%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="nav-number">2.0.2.</span> <span class="nav-text">适用场景</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">实现可能方案（尚未认证）</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">核心概念</span></a></li></ol>
     </div>
 </div>
 
@@ -652,7 +655,7 @@ Watchmaker Framework: 它是一个功能强大的 Java 进化算法框架，支�
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%BA%86%E8%A7%A3%E6%9D%A5%E6%BA%90"><span class="nav-number">1.</span> <span class="nav-text"> 了解来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%86%85%E5%AE%B9"><span class="nav-number">2.</span> <span class="nav-text"> 内容</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BB%E8%A6%81%E7%89%B9%E7%82%B9"><span class="nav-number">2.0.1.</span> <span class="nav-text"> 主要特点</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%80%82%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="nav-number">2.0.2.</span> <span class="nav-text"> 适用场景</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%AE%9E%E7%8E%B0%E5%8F%AF%E8%83%BD%E6%96%B9%E6%A1%88%E5%B0%9A%E6%9C%AA%E8%AE%A4%E8%AF%81"><span class="nav-number">3.</span> <span class="nav-text"> 实现可能方案（尚未认证）</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5"><span class="nav-number">4.</span> <span class="nav-text"> 核心概念</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">了解来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">内容</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BB%E8%A6%81%E7%89%B9%E7%82%B9"><span class="nav-number">2.0.1.</span> <span class="nav-text">主要特点</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%80%82%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="nav-number">2.0.2.</span> <span class="nav-text">适用场景</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">实现可能方案（尚未认证）</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">核心概念</span></a></li></ol>
     </div>
 </div>
 

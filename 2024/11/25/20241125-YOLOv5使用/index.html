@@ -40,6 +40,9 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
+
+    <!-- KaTeX -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 
@@ -230,42 +233,42 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061057226.png"  alt="image-20250106105755091" ></p>
-<h1 id="使用"><a class="markdownIt-Anchor" href="#使用"></a> 使用</h1>
+                    <p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061057226.png"  alt="image-20250106105755091"></p>
+<h1>使用</h1>
 <ul>
 <li>在配置好之后在pycharm终端输入</li>
 </ul>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"># 参数的话看detect.py里面说的进行调整</span><br><span class="line">python detect.py --weights yolov5x.pt --source screen</span><br></pre></td></tr></table></figure>
-<h1 id="参数理解"><a class="markdownIt-Anchor" href="#参数理解"></a> 参数理解</h1>
-<h2 id="conf-thres"><a class="markdownIt-Anchor" href="#conf-thres"></a> conf-thres</h2>
+<h1>参数理解</h1>
+<h2 id="conf-thres">conf-thres</h2>
 <p>置信度：决定达到什么标准的置信值后，物体才能被方框识别和标记</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061603929.png"  alt="image-20250106160343865" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061603929.png"  alt="image-20250106160343865"></p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"># 参数的话看detect.py里面说的进行调整</span><br><span class="line">python detect.py --weights yolov5x.pt --source screen --conf-thres 0.8</span><br></pre></td></tr></table></figure>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061605159.png"  alt="image-20250106160501064" ></p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061605963.png"  alt="image-20250106160509729" ></p>
-<h2 id="iou-thres"><a class="markdownIt-Anchor" href="#iou-thres"></a> iou-thres</h2>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061605159.png"  alt="image-20250106160501064"></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061605963.png"  alt="image-20250106160509729"></p>
+<h2 id="iou-thres">iou-thres</h2>
 <p>一个涉及框的折叠程度的一个参数</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061605343.png"  alt="image-20250106160555278" ></p>
+<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202501061605343.png"  alt="image-20250106160555278"></p>
 <blockquote>
 <p>在 YOLOv5 中，<code>iou-thres</code> 是用于控制 <strong>非极大抑制（NMS）</strong> 的阈值参数。非极大抑制是一种常见的后处理技术，主要用于从模型预测的多个候选框中选择最优的边界框，去除重叠过多的框。</p>
-<h3 id="非极大抑制nms过程"><a class="markdownIt-Anchor" href="#非极大抑制nms过程"></a> 非极大抑制（NMS）过程：</h3>
+<h3 id="非极大抑制（NMS）过程：">非极大抑制（NMS）过程：</h3>
 <ol>
 <li><strong>IOU（Intersection Over Union）计算</strong>：计算预测框与目标框（或预测框之间）的交并比（IOU），即两个框的交集与并集之比。</li>
 <li><strong>阈值设定</strong>：设置一个 <code>iou-thres</code>（IOU 阈值），通常在 0 到 1 之间。这个值决定了当两个预测框的 IOU 大于该阈值时，抑制其中得分较低的框。</li>
 <li><strong>选择框</strong>：对于每个目标类别，NMS 会按照预测框的置信度（得分）从高到低排序，选择得分最高的框作为最终预测结果。如果其他框与已选择框的 IOU 大于 <code>iou-thres</code>，则这些框会被移除。</li>
 </ol>
-<h3 id="iou-thres-参数的作用"><a class="markdownIt-Anchor" href="#iou-thres-参数的作用"></a> <code>iou-thres</code> 参数的作用：</h3>
+<h3 id="iou-thres-参数的作用："><code>iou-thres</code> 参数的作用：</h3>
 <ul>
 <li><strong>较低的 <code>iou-thres</code></strong>：允许更多的框保留，即使它们之间有较高的重叠。通常，这会导致更多的假阳性（false positives），因为模型会保留更多的候选框。</li>
 <li><strong>较高的 <code>iou-thres</code></strong>：更严格地过滤掉重叠较多的框。这样可以减少假阳性，但可能会错过一些边界框，导致漏检（false negatives）。</li>
 </ul>
-<h3 id="举例"><a class="markdownIt-Anchor" href="#举例"></a> 举例：</h3>
+<h3 id="举例：">举例：</h3>
 <ul>
 <li>如果 <code>iou-thres</code> 设置为 <strong>0.4</strong>，那么对于任意两个预测框，它们的 IOU 大于 0.4 时，其中一个框会被移除。</li>
 <li>如果设置为 <strong>0.5</strong>，那么当两个框的重叠程度大于 50% 时，得分较低的框会被移除。</li>
 </ul>
 </blockquote>
-<h2 id="参考二"><a class="markdownIt-Anchor" href="#参考二"></a> 参考二</h2>
+<h2 id="参考二">参考二</h2>
 <p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/m0_73671341/article/details/134323033" >https://blog.csdn.net/m0_73671341/article/details/134323033<i class="fas fa-external-link-alt"></i></a></p>
 
                 </div>
@@ -419,7 +422,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8"><span class="nav-number">1.</span> <span class="nav-text"> 使用</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E6%95%B0%E7%90%86%E8%A7%A3"><span class="nav-number">2.</span> <span class="nav-text"> 参数理解</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#conf-thres"><span class="nav-number">2.1.</span> <span class="nav-text"> conf-thres</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#iou-thres"><span class="nav-number">2.2.</span> <span class="nav-text"> iou-thres</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%9D%9E%E6%9E%81%E5%A4%A7%E6%8A%91%E5%88%B6nms%E8%BF%87%E7%A8%8B"><span class="nav-number">2.2.1.</span> <span class="nav-text"> 非极大抑制（NMS）过程：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#iou-thres-%E5%8F%82%E6%95%B0%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">2.2.2.</span> <span class="nav-text"> iou-thres 参数的作用：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BE%E4%BE%8B"><span class="nav-number">2.2.3.</span> <span class="nav-text"> 举例：</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E4%BA%8C"><span class="nav-number">2.3.</span> <span class="nav-text"> 参考二</span></a></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">使用</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">参数理解</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#conf-thres"><span class="nav-number">2.1.</span> <span class="nav-text">conf-thres</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#iou-thres"><span class="nav-number">2.2.</span> <span class="nav-text">iou-thres</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%9D%9E%E6%9E%81%E5%A4%A7%E6%8A%91%E5%88%B6%EF%BC%88NMS%EF%BC%89%E8%BF%87%E7%A8%8B%EF%BC%9A"><span class="nav-number">2.2.1.</span> <span class="nav-text">非极大抑制（NMS）过程：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#iou-thres-%E5%8F%82%E6%95%B0%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A"><span class="nav-number">2.2.2.</span> <span class="nav-text">iou-thres 参数的作用：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BE%E4%BE%8B%EF%BC%9A"><span class="nav-number">2.2.3.</span> <span class="nav-text">举例：</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E4%BA%8C"><span class="nav-number">2.3.</span> <span class="nav-text">参考二</span></a></li></ol></li></ol>
     </div>
 </div>
 
@@ -572,7 +575,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%BD%BF%E7%94%A8"><span class="nav-number">1.</span> <span class="nav-text"> 使用</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%8F%82%E6%95%B0%E7%90%86%E8%A7%A3"><span class="nav-number">2.</span> <span class="nav-text"> 参数理解</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#conf-thres"><span class="nav-number">2.1.</span> <span class="nav-text"> conf-thres</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#iou-thres"><span class="nav-number">2.2.</span> <span class="nav-text"> iou-thres</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%9D%9E%E6%9E%81%E5%A4%A7%E6%8A%91%E5%88%B6nms%E8%BF%87%E7%A8%8B"><span class="nav-number">2.2.1.</span> <span class="nav-text"> 非极大抑制（NMS）过程：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#iou-thres-%E5%8F%82%E6%95%B0%E7%9A%84%E4%BD%9C%E7%94%A8"><span class="nav-number">2.2.2.</span> <span class="nav-text"> iou-thres 参数的作用：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BE%E4%BE%8B"><span class="nav-number">2.2.3.</span> <span class="nav-text"> 举例：</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E4%BA%8C"><span class="nav-number">2.3.</span> <span class="nav-text"> 参考二</span></a></li></ol></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">使用</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">参数理解</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#conf-thres"><span class="nav-number">2.1.</span> <span class="nav-text">conf-thres</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#iou-thres"><span class="nav-number">2.2.</span> <span class="nav-text">iou-thres</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%9D%9E%E6%9E%81%E5%A4%A7%E6%8A%91%E5%88%B6%EF%BC%88NMS%EF%BC%89%E8%BF%87%E7%A8%8B%EF%BC%9A"><span class="nav-number">2.2.1.</span> <span class="nav-text">非极大抑制（NMS）过程：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#iou-thres-%E5%8F%82%E6%95%B0%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A"><span class="nav-number">2.2.2.</span> <span class="nav-text">iou-thres 参数的作用：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%BE%E4%BE%8B%EF%BC%9A"><span class="nav-number">2.2.3.</span> <span class="nav-text">举例：</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E4%BA%8C"><span class="nav-number">2.3.</span> <span class="nav-text">参考二</span></a></li></ol></li></ol>
     </div>
 </div>
 
