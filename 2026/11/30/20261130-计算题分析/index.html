@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="keywords" content="Hexo Theme Keep">
+    <meta name="description" content="Hexo Theme Keep">
+    <meta name="author" content="明昧">
+    
+    <title>
+        
+            20261130 计算题分析 |
+        
+        行者无畏
+    </title>
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+        <link rel="shortcut icon" href="/images/logo.svg">
+    
+    
+<link rel="stylesheet" href="/font/css/fontawesome.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/regular.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/solid.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/brands.min.css">
+
+    
+    <script class="keep-theme-configurations">
+    const KEEP = window.KEEP || {}
+    KEEP.hexo_config = {"hostname":"flyingpuppyy.github.io","root":"/","language":"zh-Hans"}
+    KEEP.theme_config = {"base_info":{"primary_color":"#FA8072","title":"行者无畏","author":"明昧","avatar":"/images/tou.jpeg","logo":"/images/logo.svg","favicon":"/images/logo.svg"},"menu":{"home":"/","archives":"/archives","categories":"/categories"},"first_screen":{"enable":true,"background_img":"/images/bg.svg","background_img_dark":"/images/bg.svg","description":"没有一条路径通往真诚 真诚本身就是道路","hitokoto":false},"social_contact":{"enable":false,"links":{"github":null,"weixin":null,"qq":null,"weibo":null,"zhihu":null,"twitter":null,"x":null,"facebook":null,"email":null}},"scroll":{"progress_bar":false,"percent":false,"hide_header":true},"home":{"announcement":null,"category":false,"tag":false,"post_datetime":"updated"},"post":{"author_badge":{"enable":true,"level_badge":true,"custom_badge":["One","Two","Three"]},"word_count":{"wordcount":false,"min2read":false},"datetime_format":"YYYY-MM-DD HH:mm:ss","copyright_info":false,"share":false,"reward":{"enable":false,"img_link":null,"text":null}},"code_block":{"tools":{"enable":true,"style":"mac"},"highlight_theme":"obsidian"},"toc":{"enable":true,"number":true,"expand_all":true,"init_open":true,"layout":"right"},"website_count":{"busuanzi_count":{"enable":true,"site_uv":true,"site_pv":true,"page_pv":true}},"local_search":{"enable":false,"preload":false},"comment":{"enable":true,"use":"valine","valine":{"appid":"DYpeXIX0A58ayXv2jFns418I-gzGzoHsz","appkey":"aVeRlE1OlBTUKleFs6ZKOrga","server_urls":null,"placeholder":"╲╱__ ╭の╮ ┈不管结局如何ヾ 是否完美゛ .我都不会放弃!"},"gitalk":{"github_id":null,"github_admins":null,"repository":null,"client_id":null,"client_secret":null,"proxy":null},"twikoo":{"env_id":null,"region":null,"version":"1.6.21"},"waline":{"server_url":null,"reaction":false,"version":2},"giscus":{"repo":null,"repo_id":null,"category":"Announcements","category_id":null,"reactions_enabled":false},"artalk":{"server":null},"disqus":{"shortname":null}},"rss":{"enable":false},"lazyload":{"enable":false},"cdn":{"enable":false,"provider":"cdnjs"},"pjax":{"enable":false},"footer":{"since":2020,"word_count":false,"icp":{"enable":false,"record_code":null,"url":"https://beian.miit.gov.cn"},"site_deploy":{"enable":false,"provider":"github","url":null},"shields_style":{"enable":false,"custom":[{"link_url":null,"img_url":null}]}},"inject":{"enable":false,"css":[null],"js":[null]},"encrypt":{"enable":true},"markdown":{"preset":"default","render":{"html":true,"xhtmlOut":false,"langPrefix":"language-","breaks":true,"linkify":true,"typographer":true,"quotes":"“”‘’"},"enable_rules":null,"disable_rules":null,"plugins":["markdown-it-abbr","markdown-it-cjk-breaks","markdown-it-deflist","markdown-it-emoji","markdown-it-footnote","markdown-it-ins","markdown-it-mark","markdown-it-sub","markdown-it-sup",{"name":"markdown-it-container","options":"success"},{"name":"markdown-it-container","options":"tips"},{"name":"markdown-it-container","options":"warning"},{"name":"markdown-it-container","options":"danger"}],"anchors":{"level":2,"collisionSuffix":"","permalink":false,"permalinkClass":"header-anchor","permalinkSide":"left","permalinkSymbol":"¶","case":0,"separator":"-"}},"root":"","source_data":{},"version":"4.1.1"}
+    KEEP.language_ago = {"second":"%s seconds ago","minute":"%s minutes ago","hour":"%s hours ago","day":"%s days ago","week":"%s weeks ago","month":"%s months ago","year":"%s years ago"}
+    KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
+    KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
+  </script>
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+
+<body>
+<div class="progress-bar-container">
+    
+
+    
+</div>
+
+
+
+<main class="page-container border-box">
+    <!-- home first screen  -->
+    
+
+    <!-- page content -->
+    <div class="page-main-content border-box">
+        <div class="page-main-content-top">
+            
+<header class="header-wrapper">
+
+    <div class="border-box header-content">
+        <div class="left border-box">
+            
+                <a class="logo-image border-box" href="/">
+                    <img src="/images/logo.svg">
+                </a>
+            
+            <a class="site-name border-box" href="/">
+               行者无畏
+            </a>
+        </div>
+
+        <div class="right border-box">
+            <div class="pc">
+                <ul class="menu-list">
+                    
+                        
+                        <li class="menu-item">
+                            <a class=""
+                               href="/"
+                            >
+                                
+                                首页
+                            </a>
+                        </li>
+                    
+                        
+                        <li class="menu-item">
+                            <a class=""
+                               href="/archives"
+                            >
+                                
+                                归档
+                            </a>
+                        </li>
+                    
+                        
+                        <li class="menu-item">
+                            <a class=""
+                               href="/categories"
+                            >
+                                
+                                分类
+                            </a>
+                        </li>
+                    
+                    
+                </ul>
+            </div>
+            <div class="mobile">
+                
+                <div class="icon-item menu-bar">
+                    <div class="menu-bar-middle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-drawer">
+        <ul class="drawer-menu-list">
+            
+                
+                <li class="drawer-menu-item flex-center">
+                    <a class=""
+                       href="/"
+                    >首页</a>
+                </li>
+            
+                
+                <li class="drawer-menu-item flex-center">
+                    <a class=""
+                       href="/archives"
+                    >归档</a>
+                </li>
+            
+                
+                <li class="drawer-menu-item flex-center">
+                    <a class=""
+                       href="/categories"
+                    >分类</a>
+                </li>
+            
+        </ul>
+    </div>
+
+    <div class="window-mask"></div>
+
+</header>
+
+
+        </div>
+
+        <div class="page-main-content-middle border-box">
+
+            <div class="main-content border-box">
+                
+
+                    
+<div class="fade-in-down-animation">
+    <div class="post-page-container border-box">
+        <div class="post-content-container border-box">
+            
+
+            <div class="post-content-bottom border-box">
+                
+                    <div class="post-title">
+                        20261130 计算题分析
+                    </div>
+                
+
+                
+                    <div class="post-header border-box">
+                        
+                            <div class="avatar-box border-box">
+                                <img src="/images/tou.jpeg">
+                            </div>
+                        
+                        <div class="info-box">
+                            <div class="author border-box">
+                                <span class="name">明昧</span>
+                                
+                                    <span class="author-badge">Lv7</span>
+                                
+                            </div>
+                            <div class="meta-info border-box">
+                                
+
+<div class="post-meta-info-container border-box post">
+    <div class="post-meta-info border-box">
+        
+
+        
+            <span class="meta-info-item post-create-date">
+                <i class="icon fa-solid fa-calendar-plus"></i>&nbsp;
+                <span class="datetime">2026-11-30 00:17:43</span>
+            </span>
+
+            <span class="meta-info-item post-update-date">
+                <i class="icon fa-solid fa-file-pen"></i>&nbsp;
+                <span class="datetime" data-updated="Mon Nov 30 2026 00:19:31 GMT+0800">2026-11-30 00:19:31</span>
+            </span>
+        
+
+        
+
+        
+
+        
+        
+        
+        
+            <span class="meta-info-item post-pv">
+                <i class="icon fas fa-eye"></i>&nbsp;<span id="busuanzi_value_page_pv"></span>
+            </span>
+        
+    </div>
+
+    
+</div>
+
+                            </div>
+                        </div>
+                    </div>
+                
+
+                <div class="post-content keep-markdown-body">
+                    
+
+                    <div class="hbe hbe-container" id="hexo-blog-encrypt" data-wpm="Oh, this is an invalid password. Check and try again, please." data-whm="OOPS, these decrypted content may changed, but you can still have a look.">
+  <script id="hbeData" type="hbeData" data-hmacdigest="d91ac7175a42da0b5da41866e99e28039a97b5811acd980ccf28d7339fdf3e44">ce9091d77604aa659efc92a0832bb80ffe9fdc6d652a4dd4b5ba5cde5c58952b2575b6a78d3d5fb16b080a9414afa89bdde03c715c4bb05c906fccf7bdbb40932c385814874da62b533227938e31cc2b854ce6783d0bc452e4662ec2e4de4b3280b59e630a507d491ce4f378c1ef4837a4409481e0dabd5829ceaa52fa5e8fd7b2bb2bd182ea05e9e221c26a66ed5b1820675944482699f057b1bf178ad5b9f6358d10b7dbbced8a8580b8ac964262f8c023020ae1e5a2b8ecb221e74628f58053e820f8af8042919fab2a268de5cf8cd6e9a94dedcaaa5f7d93703c40837a3096b607b7bbacbb827f4ba8bb8bddede2a3006d5b11978ac433d1df822c8703bc1c606b63f47a385bb0a9ff651d6dcbbb006211864b26d14900c09308eb842a44fe1dba065551071605edd2ca30854a39c4f152e25c2f03c49b4cae2e42cd373f26bfb680278599c8cb566f8d433f00f3bee704d0f02466e948067c14179c2b5b461c8985871be01f1b05651c96772888d17061a7dcd82452e512d93d73ed650addadb558477a1071745fc799e74c181871c348ede5ba9b9b5c1bf8b5b4e4e8e2acbd312b61f6311966d75cc3ee96b23208846c641f5d7e6b81b59f7a730c217d30c8872f7e4c420e6d787b87d44cbf8ba2738c0fb9dc65a501975e078f18c7047ad847fe4cf346c8827419c0c67fe63e8393a908f875f35b8f3a8e3781901e4924a09ba3fd1f5c338e2bf6a9298a7f10757ba14dd67514d6289d1fda29773b1cfc7bec4f638e7bebc7102cf67002346f714235b16cd9f10233a0b6492159e56ee9c99aaa462f4bcee78c3943a08d6d7b710e029c3c15f05b58921a3a5de7857e243896347ba72dc1d0a9ba53a4b40845beef1558894dac208dfa4151c48dfb66c029352c551cf010652fb9cae7bd8658d2dd8e2a4577301ef1e41c0858797bb909a514f0757aab6e99dbe51f28c255bc3b9e94138f4e0e9739cfe7d2885f5f424e646bd9d2656f423ab8cff303a9cad3f1f42cba4a541507891ff852a152f4ed0daaa0c78f9b53a101c154d1969fb82560984637ee82f4fa37b312c4ddfeed435701bdd1450c5794b6a4098a6a6fbf06370003baa092be641d47e677964238b08666ad460efe2eb9055d0b97fa8884faa02139fb792b5e1bbffbf78dffa3616eb2e87df88e19f2f37868882c97707c38777b1be709991bd031d210bfbd4a4ed55604944480246de5d1f5f5772c2e8e05b17b08195eeeeb59d8e920b3170b36d92ccb3f254d0e9bb1f21fc4df0570278c385405388a563d37889a3cd539ac241176e3fb7cddad66acb81aebef03e18e62dfb58d102c53648453d414d8dc09ff0b9a16d4c620dd8c15993e37c6dfbed864fbce2324f5514184bafcf63c95335b2462661fa27367211092f0a9f9474c7e4208db3923bc2a1ed2b4abc9cc3aa3ca2f7c0ba193832967bb768cd4bd3047f5e500614453467fb1ad2fdd782919de8719a3a484014448f13c96e5e655323ece4eb913d8fe61b7516a6ea23fb92aba9d2d5f88d30f233a583083db010d8aba7227320a4a0830c959c49c1b3669ac23fa1875dc2a8a4aadbb84814fc0c6d6269a4d88f45625725d65f9a9dadb2f13488b1028e3e71a2846fda1467d76d6b34eafe61ab80e4be340dd105105da6eb61a52a4044b2ed7e0137faca64f9fe4b51a94820f11eb334840e1d4d18fdcafa214cfda9024e44976fcb7ea623c33aa662612fd6a32c6304e5db25b6dafbfd1f9cad6d45af71e0b377629b7594d0e7684057482a8be8ebcbff58f256b47c6023b019e510d5101f7065b39d9b6614ff7deef46b7e2e75471b9585b63e54556a59e235ec8fa9d1393c2fd0587bd1cf95fc8c60f0d126110fffcd289f8b9000231200d23c9fd0b63e082349522d257c4fe8ba426908ddb7471e7f70b7c758b49224f60f74b7d5768b4f9fccd41abf18801186c35c9b3becfd16c6cc7c915eb3ed1cf0eb631068ce8190d6ab5d71f3c3ae3bef0de920f09f4828cd9bbe4cb185b357d25ad2a6a7e0a13762bffc1af2f61ba5ff75bdcef3da02f0a1cf042d38995bc0b3d765fbd3a06183fe0e49750d6a37e7f6bc09bde38923b293af5988aa3111b26ad4b8fe7cc7ab79b94549bf429871bc570dc8784e01daeebf6d3edc022aeafe30980c61a0aedd5c8dc976c7e0e30dd21d2ccf2ccd9bd9395953c3d19248deafd55e96c73f1a37c01f73267d669115270c6926b0c0507b862c1513a8d7030f1007131fafc9ca6ab744d5ee4da33ec64bd570e6aaefc34bee852830a805c4e3dd6179aa7c8fb83301fdab062fe5375cd2d31a95e3ef56cde294b71e0c35ebc23a9e0bfc2a5f608890c695aee8378857ad25801b494010e316e793116af7476f107749a5c9ba8832895e9bfe94932b52f9c1a3d710caa9a6a76abc65c0258d696cc728cdacd6bba51caef8e6323d052774cacdeb15c429569a7ac76a27a3e84cb6d2a5f610e0520b4666d236e2ee2716a4b482dae3683cbc1f41a3cc52921e11b51254ddfe7646fea9ca20595f2ce995631d730cebfe6f34a3e1a7ed8c5c4acac5a63e8e32d5a011bf1cd0f656b9bddcf631a04c35585c5d2ded6f4ef39df696a7be3cdac1286e887c56630194b14500e215bba793405bca10e97c0e37ec5a741a9b73a9795bfc3fb2e562b98311ebe9192a18f7b958e6063603b7cfc81d648228b4716a7003595d43c67a49d8e64c5adf4bacdbb8d9934ebd5593530916b6593e6852eb5141fa9a6240f3facf7b441838680d4716b77e41da31411d4da10b6264b551d26517ceead7956cd570427b33077d0468a71fde593445d506ef4903e3e2fc0d4ea681df950c2ff3c58e414f24308478be5fc5e67814c19230902e9b554a47c3ff1b0ab34520d8621890ca4edfa7be13907ec9e4e2cf7c1e640e7bde20d783e2ffc3781dd4148d81773ba035c0a86d043da4a280afaa2b78e0ba3273b426201febcf3a8cb3f202c347f4e9e8767b77392a547691020cbcc0ee59ea1826799a053c98aa958effb3afd5f16d09147a32da5563b7dc23a438e8b71de0542e209e98edd70fac353d13c0293b25dd468ea3425ebb0bc83d3b439d92a82a5c9405a10d0f3ece2504646bcc2a06af04e0e051c5f03cbb4a1000c973745609acba3c43f6298bf5177fd42ec4b6bc86758837d1202f36cc2e09f518979c0164a9e6fb853abb35e2cae4fc16740a6341aa9d17633ce10880ce85da85d5d8b122b1d99f1c54e0a345052a69fefd2ee378393ca19f925b30c0c50b2e55408476e28d6d1c52585f582f9da4e9a2ea27683e892aaf836e53df3a97e0d8be1e6487f7ed4f8e3d11591e56a1a33e7c893c632d01526e07cb8c12c6f594aa986fc272522d68f6b961a86a212f3f0bfe9ba11c51ec1807df16bb7e156e92b4694e450903b6b37dfd1b77d90d27a2cc7102d311864345fccb708a7c3cb0da34b247946367b5a67bb97b4b4f7f7878ebf440a06e3866993d8d87994ba2457a9e4182b19f75eb5e45668b437cb5a71c71c37784ca42821d35a2b5df9cc359d987f61af68189b9c0d89ec3c8aa21527d65cfe7509cc7bd712c604bfb54abfc29148e98ecdb6dc9b4d80e9ddb1c0ef0b9bb62fc2bca68bab9dbb30a0eff4a4cfce13e064d1e10c71abd965dbf5cbfbd8befa7c1e6f4e911d0f471d21d3a59daf2e3bdb24d72a20a58562b44f7949b8956e56622883bb83fb62a4de6037dde7587d2e40803638eb8e21382c4bc727059c1b7682ca94a4e9179b6b5e8c153969cb806fcc6d4428cdd1f31d86b88f2be6b91259ba85fc954396a3b7575367b872bab8e3d3a033e8364e02cdafedb2cec6f82e8c3c3c0852c6c51316c6d9115211033dfb0ed140d279a2469cab57f66ec00b0cac4836c918c8c31ce6f306d8532e7f7bcf3fe52ae6fdbcfd225cfc26e1578f19d377bf7b4dbbd624b25e5617e1a1370687ff59b2faf8dcbd09ccaa73fe3052b6e657ece033c646d33a7e5d9ab6d8517d82d3c93f0e12968ad456ca9bf4339bcb29d8d23a6d95995b419fdfded17911241cf1bf51818e60aa3c31f26c13039d75c716ad82f7e0e520968f6e3d02d975189a7342365967bc79c64e01f9ab6b305351c47f1dcffffaafe289dac382103e463cded71f440c4f9a1d59ffaec74802f3637aa16b1ba4531c47215987707ae80d5716a963231565e80ebae88e68712882966675347ac02f1c231efb10e206b412cd85ea822ccbb027dd33d0671462e149b83a8e455aa9f484ca3f48b6b5516cb1522c626bfc0b9e80a56ae06daf0f8daf24d2cf2fcd41b9457f6b75977c490cc7d95cc0f36b58b707a57c6955eefe3fea7cf3105344dc011ef0ee08885130083b03237b8faddf55edd6c296719c814057c1d57dd16bf5900b53d52e4987da5e393a926232d30f678adf20dcffd4a77b0734f366c54031e2ca7e355cfab22c47dadff94cf0ea859140c205aca2b98fa3d23fe34e3e1d9df59bb2f97a7c45a03cd7a78cba445dfa6764171c896524289f30755388103e64d257c7b2b2fdc5759ec24979ef85091edc673e3e012f9d913ffc5bfd303a3cb99153f8d4fdb649b67590097cd23c728b4bfde11d6dd246ea1b597ae317ed510bc2a0d7116bd05168ee8c99d2f553ded7a42964c9aba05855a20fce69248609fa544f6a4caba6f4850ab0b2cfd3627084d4dd15cb2511011b04f09f4f8cd4f6023fea4d3af5d511839bb1e3ee935ad0166a58cbc05c56af0d0b47d36dc7b685f2cb6887a466b93aad062d12a1980393db85832b19e4104701caaecbb393e8e30629205e86d4b81734192b2099f69bfb17cf1e14b40935e240ac1e013f297bb0299f0678fdd841b3c6b2f0c2081609093731f27e757251cf633a0aeb32cccd7f90ed95fb3d4c207886bef8551e436b4a3248def4b6905535c15e4da78855bec82943dbd997ea8528b7c0769c403e35456e997b0840c71195344e31a7960c32d89ee6528003c9911568323672fa03e9eafeb1c17af1cc41474038dcff75d23e4f4d82c1de375d7b748c8058fceaac23aa946cb8b41a2f0f5e23fce8405412f1bfc0e0b8bfb976b234788606ec8d85dc456ee06040c88ed21e46a25be237e00e13b9ec46ebdf71fabb5ef28f6fa90e096e795aef04f976501b6a4997b7568170750a8c1fcddc2798fe98c82d69aa8e7356ae91cfd50e4499ef24480a33274bfc38af599d9a0328360d770263302a0d75de9a566173c44ada3ee5c648d0e11c5857f2ea234423c28ece4041b9df67a9574aaeb4e59fe279393028f27db53d0432e35ccceb1d95c7942cb26b110dd9a90cad2c7016989524d66aae8da5c34d14e2e3abe6141d6b9ebb1b83810a9bb7a6b892830c80be18b6477db0323917cbc2561d1b71d3aff810a5fedf46cc4c807a9da6e4d24c2e87d4adba766533ed1d00c3ffba3ea0b93c2bbd102d1685eaf8521efea3e57358ab69f26a171525965ca1c129c8d49898e5e6a38477c2eeb2057c9bb3b880a6b8436f712c5f0a2d9c477f49fcdff35f52fd5a2e83d34bf305d1e745ba90ec41b6b59ae059cf0a6c91db1c5fea22ea41ead90128f45b61d4045df08e4677a5386d8a306e9eaab45dfd3221556c7475f9ec0366725efac800932f5b3d11c2f3928aadc59f0c9646efbaf3407d37d148265523db70f27dadb2db2961f330b211d5afc7790288f5b51ce6bced5ba86db240905c3c00d044268eee8d3211856dc47fea9c520d266d5c07a07c9e6dc43d67b6934a96d23a9b14864fd745a33ab0e511adf2b3f270444bfcf682845a0a0a937c6ed7bd1ef7b2701435f89ac5dab7346308b8ec3ff6f3c1ca9c087eb5e936640b0a1fe104177b37737b6302ea19e8177e53103aa4a519809f045b2fe954f7664dc857269ea5fe9619b948b0671e5717909d3cf23980dd6c37f5910b128ef068b6d479f9d65ed5a49f1cbe6b8bb092deaf72e3a9fa5d1792299ec1af70708beb90e080056ad7a54c3eafd615780eafae107b5ed2352ca51bff3efe941e983b2389347f55c8026ca6aa2ff222dfffb70628c98e88ba1e55e9c832c266c888d34f0a80c1a7da531b745e013b6b00fe16b1e7dfe8e0b7e8cb111e79b9d6063f9b0c65d20f2fa93e7bf2a5be5780926fce34c6353be0fa7140b6894be4bb58b3b94786b76b92d1e6f798251bdad7e8782fcfed03ea34d5b269fffa63887b7f69650663848d8de2573192d5f9241bdbd643fff5a1739963ecdb32afb0a028f15463884bb9ea4aa6ccb41d771b9c6482ff974323e34c50863a4165ca0fc9372e6ab1c2d6cd3898dff395fbc44b76e0e55b1782232f50fce5803c93c638d3da7ea9d2c1fe8d37526b0372ffbe15a788105cc87555e53bf74721d5431b04a5719b06e053904bbff63d77791c3b1f239a0a4e58a9e1847c649d61e59442a0400318b0cb7f317a5ca3c79fc6a7e85149b2fe6ebe82c42facaae03d305c178b6710e52bd04b0d322f43189df8cb90af996d4f4d7d9b90916918a160bfa9bdcdf3a889cfe267a7d4001c5525813bd14b96d095d7491e6469d6e783f71a4dc13f072e1e48eabfa52b525fc20a094e8fcbc8689cb6ce1207f9ba2c958250a23d1edb45838c302da10502ced46c9d0f51321e30e4be9748bc196693b312ecc9b6a9f99597a38b3f1fbd782de2231cae27555576505ade03d476526a0f0820350862a61ad9327d51c9edfa754bc8b2bd3f35026f7e7779d01fb2e5f77bc15f5dbdf60f52cff5c174c1ed11f37061b0b0d7b002d59710fbc5cef3d895fcede4d5c9dd7250dc341eae767fdb6b0527b67c0c42ea353685f72e8af54456f4254b901e5e116e047207d17113399d40f75d996c201f0325835b8f474cccacc7068691b015a4da1da127c8ef31eb199b8386cc68f5cbbf912a304ed7f9f5bcadde890bbf2fcba409c3f636d0774bca0d155565825730b561f1646a39a201a1079a8798dc2f495897e4ddc8168bd55d7b69652bea2a69bcce55c072951401f77d3a5dbc2e6316490dbed4e1682fc48391c8ac9d621fce60edc3de3d30d93dc73b24582b7441e74366c25dd86b36bffb9da8efd5119be8a8a56d1616fa8db8907477c402a696fd8df4796e730d23ab1ba21c0b7f7aa22cd98708915cfdbf360c3349507776f532bdd6a9d851906bf54b53d9503837801a45a9b9f9264646a275931334635997fba62c278fb54015e4acf7b290282ea533a33812de544affd2a447f60041b71ef4d9a94944834f72f00eaaf7eb9323162c7ad303339094ca8c7aaa07f5918787b57d5a3df5e8941d9d98c6e1acbb8e2a69b166e4bb5d7a4deab4178dc2914a7e2b8b4a19d7370da253bfe7d7211ac8a5c964e7af13cc7dd804f50c98cf98d04cf5df90686eea4b347489ed4258afd0520c87abbfbaa5504e995a627cf1e43ee8f9735c0bf0420ebad427203bf1f1577030b7dfe20079d1b75a10bdfc6cc35663a6c5540a3ce7b386d1f701d0a7cca9d207ebae4d8c72994c64b6d2f79e919b5ef92e937cf582be9670091a8822a3d8ea9608bcd5bdec82c655d46447a4b28bcee9bd4cafd389c9d70017e79b7b37798ac9873608d20fca85d90b3204d50d39194c2bd34b9de954e8255f013c0f998e7d6bdaf5452a4a1775d0cf073c5938f92329b19ec9d27c6cca25f0da9598b09236d439921d4f89dd9e7e3188ff35d9f89aeb9138f2c458548f4f912e7db99b3c2bd38401da61ff245a55c8229c0b9baf76ffe6d7a62a735e6e3ed0c61882ba035fd3a336f71bf3607291e5a8fcf4dd1f9016c093b7d2b977a4ffe0ac48699fc041295ca58ff85233c452e2bea50cc125b3253bde2f37b6c2fdff2b70fc770b7b3442cbbdc321419dd17cb5d3a2fc6ed7d651db0f1b46124df525a5d4753cd79dfe27708307a131040da4f0d3d7454b6c5b5225eeee1f5c7580f1200b152f6396cb2506e38609d267cf5c55e8ec767b5a88aa844e0409afd73155e32dc03852200d39f89c878da57d1d76fbe67143c619ece1128695417c8514781169b7a84cfc7e961e93e215881c3e439edb3c72edac824366d35be2b35c0b23fd4079a0a46d9694dbef91726dd2e378e1d93fabcc99da0102419cc240532827c3c606bd6715d5334564e9a488537c76705796f89bf3ee83cb0b942e9fd9fd53221d7f3cf0cf1c22cd46fd3de4b02a08ad355fc644edd5284b6aec2ef4ca994d139936c82f276796081a78500169a8622078922cfca43d277b29b8a18c8ce7eb1534846eddd6563b0b8cc0464e0bd54b30605a7960a9a9fed54fa2d1cd01d96046cbbbef3534a6910c25298cfe8ad18ac0a0a8345cb3f8825c42f3eba4c198666e67e6874fbc6695ce6a9a8e996a00a29dca471c86180a31c7165329dfe2fd98e1b5ca40961bb12028a7ea584d0119ea8b428e2b0ceff07168772901e2e174672a509bb5ed7327b0bcab7d51d6c99b3a62f61e141ebd42168486f3e8c5e570c293c96906a776dfa4f632b7f4cac9239bd9f6e13926d516334a672d0ad4f714f3b86d3fe754fed39f791171ddb8cf393b6683002279a2253d26e9159b2d10b33938e1f1b412390975c60a1d2cc6f92fdeb956d7757841ea761b9f4153922ada8e33dc84fafabd5c60437ee2b74352e0a5a1d653d75f4d0e61d411dfc845118cc6c9738e462163a978b6fecd61254c697ec49664da44e2d9e887557d47bd5cc0d342caa3353bc6c47c4bd540fce48fd5c2f84d5160cf577843b87894ccfb7dd96c47059eb56805578af6eb6d9655148f15e5609560a433b5672f6f233e27fdd54723ce9329eccadfe0e0ceca5d5c088143ec606404234b7a6e4d212a805fb034a9922967db1f644d6ddd13d419d55de2553bafa88e37556a307d8a02aecae52af76f05c4cfc1789272ad9d33a34241d66a8c33278b933eb341c8ae97b3a641fcc8db732f9e8e7b6fac6a67204549b701af3f0fac94d2b0127f897fca04e866cd31e543bfa9053195dbef06d32cd6ace4e4091a978e9837c42169b5f39397590c2ac1fdabdbdf5d6e3f6e3dee08775e50ab829d936518f5c25b07a995209c97439ab2f581b1da09784f1b4bf205d33161195b3aa0d2fcefcac18ad7334bac85856c42a96d9bb9cb125cf933bcecf84774b04215ce912714a4063e5a5d8d2beb2cf710265f285e6cc1b00aa07313b71fee18e358eaf3e2d6d69ffc96a0880f769caf2ff2ca8f41898679c72f5c693a43d82e2616ededbe3dd81d6cd270df679e18ad6ab6051ee19815e3eb839a0fe41e9b9a96623f22509be4bf2bdd313d956838433432319484e8fb6d20b1917ccd052d27b927262a882ee9935037b2c4a1969ba9009971a0bf567e454c08542f70aba729e0b6a1dfffd8c98c2742bfa719f6a0feec2f9303911bfd8cda96bb47a915dc157865f308afe1aafe0a915b136fedd676f8f34806a9accdcbeed7e1ee95588cfa2834d605eb338359248df9f955d12ae26b8c360e6bb26b88a3ba63ed4c2eaa0f73a9d1c100be3a98f9a65b2c9dc0a4cf99fac2cc3472ac58424d6e568b3faeed6c0cd2d0cdd32eb43a9939579ef75268e703e01b87a01f45e5d295282ce03fd3cbffe2ffcf02da858deb788ca93972af7d5f7221d47d10e5a24e84af6d5e136fe26ea34b844e4243e345aceddad4af24a2ed78fe6b507200f36bc5d22726967e01a066cd6fff7f1ffe7f2f9b0d67fb61a5a471e909be58ea12f08855203df65296e0a00d6e74bc47375b749c5ff88596a5d72cbf5b74d65517256b7d97daacd181bb3809e76ea9ee38212e4f49c15ddee1ace3f0a00743a71578ca621dec483d6c7d2a392b91bedcbd75d9a9388148989c29e079f5c7b42f3cf4d11c1ad0afcc2f87</script>
+  <div class="hbe hbe-content">
+    <div class="hbe hbe-input hbe-input-default">
+      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">
+      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">
+        <span class="hbe hbe-input-label-content hbe-input-label-content-default">Hey, password is required here.</span>
+      </label>
+    </div>
+  </div>
+</div>
+<script data-pjax src="/lib/hbe.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">
+                </div>
+                
+
+                <div class="post-bottom-tags-and-share border-box">
+                    <div>
+                        
+                    </div>
+                    <div>
+                        
+                    </div>
+                </div>
+
+                
+
+                
+                    <div class="post-nav border-box">
+                        
+                        
+                            <div class="next-post">
+                                <a class="next"
+                                   rel="next"
+                                   href="/2026/11/26/20261126-%E7%AC%AC%E5%85%AD%E7%AB%A0-%E5%AE%8C%E5%85%A8%E7%AB%9E%E4%BA%89%E5%B8%82%E5%9C%BA/"
+                                   title="20261126 第六章 完全竞争市场"
+                                >
+                                    <span class="title flex-center">
+                                        <span class="post-nav-title-item text-ellipsis">20261126 第六章 完全竞争市场</span>
+                                        <span class="post-nav-item">下一篇</span>
+                                    </span>
+                                    <span class="right arrow-icon flex-center">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        
+                    </div>
+                
+
+                
+                    
+
+
+    <div class="comments-container border-box">
+        <div id="comments-anchor" class="comment-area-title border-box">
+            <i class="fas fa-comments"></i>&nbsp;评论
+        </div>
+        <div class="comment-plugin-fail border-box">
+    <span class="fail-tip">评论插件加载失败</span>
+    <button class="reload keep-button">点击重新加载</button>
+</div>
+<div class="comment-plugin-loading flex-center border-box">
+    <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
+    <span class="load-tip">正在加载评论插件</span>
+</div>
+<script data-pjax>
+  window.KeepCommentPlugin = {}
+  window.KeepCommentPlugin.hideLoading = () => {
+    const cplDom = document.querySelector('.comments-container .comment-plugin-loading')
+    cplDom.style.display = 'none'
+  }
+  window.KeepCommentPlugin.loadFailHandle = () => {
+    window.KeepCommentPlugin.hideLoading()
+    const cpfDom = document.querySelector('.comments-container .comment-plugin-fail')
+    cpfDom.style.display = 'flex'
+    cpfDom.querySelector('.reload').addEventListener('click', () => {
+      window.location.reload()
+    })
+  }
+</script>
+
+        
+            
+
+    <div class="valine-container">
+        <div id="vcomments"></div>
+        <script 
+                src="//cdn.jsdelivr.net/npm/valine@latest/dist/Valine.min.js"
+                async
+                onerror="window.KeepCommentPlugin.loadFailHandle()"
+        ></script>
+        <script 
+                async
+                onerror="window.KeepCommentPlugin.loadFailHandle()"
+        >
+          window.KeepCommentPlugin.initValine = () => {
+            const config = {
+              el: '#vcomments',
+              appId: 'DYpeXIX0A58ayXv2jFns418I-gzGzoHsz',
+              appKey: 'aVeRlE1OlBTUKleFs6ZKOrga',
+              meta: ['nick', 'mail', 'link'],
+              avatar: 'wavatar',
+              enableQQ: true,
+              placeholder: '╲╱__ ╭の╮ ┈不管结局如何ヾ 是否完美゛ .我都不会放弃!',
+              lang: 'zh-Hans'.toLowerCase()
+            }
+
+            if ('') {
+              config.serverURLs = ''
+            }
+
+            if (window?.Valine) {
+              new Valine(config)
+              window.KeepCommentPlugin.hideLoading()
+            } else {
+              setTimeout(() => {
+                window.KeepCommentPlugin.initValine()
+              }, 1000)
+            }
+          }
+
+          if ('false' === 'true') {
+            setTimeout(() => {
+              window.KeepCommentPlugin.initValine()
+            }, 1200)
+          } else {
+            window.addEventListener('DOMContentLoaded', window.KeepCommentPlugin.initValine)
+          }
+        </script>
+    </div>
+
+
+        
+    </div>
+
+
+
+
+
+                
+            </div>
+        </div>
+
+        
+            <div class="pc-post-toc right-toc">
+                <div class="post-toc-wrap border-box">
+    <div class="post-toc border-box">
+        
+    </div>
+</div>
+
+            </div>
+        
+    </div>
+</div>
+
+
+                
+            </div>
+        </div>
+
+        <div class="page-main-content-bottom border-box">
+            
+<footer class="footer border-box">
+    <div class="border-box website-info-box default">
+        
+            <div class="copyright-info info-item default">
+                &copy;&nbsp;<span>2020</span>&nbsp;-&nbsp;2026
+                
+                    &nbsp;<i class="fas fa-heart icon-animate"></i>&nbsp;&nbsp;<a href="/">明昧</a>
+                
+            </div>
+
+            <div class="theme-info info-item default">
+                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+            </div>
+
+            
+
+            
+        
+
+        <div class="count-item info-item default">
+            
+
+            
+                <span class="count-box border-box uv">
+                    <span class="item-type border-box">访客数</span>
+                    <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
+                </span>
+            
+
+            
+                <span class="count-box border-box pv">
+                    <span class="item-type border-box">访问量</span>
+                    <span class="item-value border-box pv" id="busuanzi_value_site_pv"></span>
+                </span>
+            
+        </div>
+    </div>
+</footer>
+
+        </div>
+    </div>
+
+    <!-- post tools -->
+    
+        <div class="post-tools right-toc">
+            <div class="post-tools-container border-box">
+    <ul class="tools-list border-box">
+        <!-- PC TOC show toggle -->
+        
+            <li class="tools-item flex-center toggle-show-toc">
+                <i class="fas fa-list"></i>
+            </li>
+        
+
+        <!-- PC go comment -->
+        
+            <li class="tools-item flex-center go-to-comments">
+                <i class="fas fa-comment"></i>
+                <span class="post-comments-count"></span>
+            </li>
+        
+
+        <!-- PC full screen -->
+        <li class="tools-item flex-center full-screen">
+            <i class="fa-solid fa-expand"></i>
+        </li>
+    </ul>
+</div>
+
+        </div>
+    
+
+    <!-- side tools -->
+    <div class="side-tools">
+        <div class="side-tools-container border-box ">
+    <ul class="side-tools-list side-tools-show-handle border-box">
+        <li class="tools-item tool-font-adjust-plus flex-center">
+            <i class="fas fa-search-plus"></i>
+        </li>
+
+        <li class="tools-item tool-font-adjust-minus flex-center">
+            <i class="fas fa-search-minus"></i>
+        </li>
+
+        <li class="tools-item tool-toggle-theme-mode flex-center">
+            <i class="fas fa-moon"></i>
+        </li>
+
+        <!-- rss -->
+        
+
+        <li class="tools-item tool-scroll-to-bottom flex-center">
+            <i class="fas fa-arrow-down"></i>
+        </li>
+    </ul>
+
+    <ul class="exposed-tools-list border-box">
+        
+            <li class="tools-item toggle-show-toc-tablet flex-center">
+                <i class="fas fa-list"></i>
+            </li>
+        
+
+        
+            <li class="tools-item go-to-comments-tablet flex-center">
+                <i class="fas fa-comment"></i>
+            </li>
+        
+
+        <li class="tools-item tool-toggle-show flex-center">
+            <i class="fas fa-cog fa-spin"></i>
+        </li>
+
+        <li class="tools-item tool-scroll-to-top flex-center show-arrow">
+            <i class="arrow fas fa-arrow-up"></i>
+            <span class="percent"></span>
+        </li>
+    </ul>
+</div>
+
+    </div>
+
+    <!-- image mask -->
+    <div class="zoom-in-image-mask">
+    <img class="zoom-in-image">
+</div>
+
+
+    <!-- local search -->
+    
+
+    <!-- tablet toc -->
+    
+        <div class="tablet-post-toc-mask">
+            <div class="tablet-post-toc">
+                <div class="post-toc-wrap border-box">
+    <div class="post-toc border-box">
+        
+    </div>
+</div>
+
+            </div>
+        </div>
+    
+</main>
+
+
+
+<!-- common -->
+
+<script src="/js/utils.js"></script>
+
+<script src="/js/header-shrink.js"></script>
+
+<script src="/js/back2top.js"></script>
+
+<script src="/js/toggle-theme.js"></script>
+
+<script src="/js/code-block.js"></script>
+
+<script src="/js/main.js"></script>
+
+<script src="/js/libs/anime.min.js"></script>
+
+
+<!-- local-search -->
+
+
+<!-- lazyload -->
+
+
+<div class="">
+    
+        <!-- post-helper -->
+        
+<script src="/js/post/post-helper.js"></script>
+
+
+        <!-- toc -->
+        
+            
+<script src="/js/post/toc.js"></script>
+
+        
+
+        <!-- copyright-info -->
+        
+
+        <!-- share -->
+        
+    
+
+    <!-- categories page -->
+    
+
+    <!-- links page -->
+    
+
+    <!-- photos page -->
+    
+
+    <!-- tools page -->
+    
+</div>
+
+<!-- mermaid -->
+
+
+<!-- pjax -->
+
+
+
+</body>
+</html>

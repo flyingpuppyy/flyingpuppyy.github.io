@@ -40,7 +40,7 @@
     KEEP.language_code_block = {"copy":"Copy code","copied":"Copied","fold":"Fold code block","folded":"Folded"}
     KEEP.language_copy_copyright = {"copy":"Copy copyright info","copied":"Copied","title":"Original post title","author":"Original post author","link":"Original post link"}
   </script>
-<meta name="generator" content="Hexo 7.2.0"></head>
+<meta name="generator" content="Hexo 7.3.0"></head>
 
 
 <body>
@@ -230,11 +230,11 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1>来源</h1>
+                    <h1 id="来源"><a class="markdownIt-Anchor" href="#来源"></a> 来源</h1>
 <p><a class="link"   target="_blank" rel="noopener" href="https://www.bilibili.com/opus/866452958431150130" >https://www.bilibili.com/opus/866452958431150130<i class="fas fa-external-link-alt"></i></a></p>
 <p><a class="link"   target="_blank" rel="noopener" href="https://www.bilibili.com/opus/912188403001327621" >https://www.bilibili.com/opus/912188403001327621<i class="fas fa-external-link-alt"></i></a></p>
-<h1>观点</h1>
-<h2 id="一">一</h2>
+<h1 id="观点"><a class="markdownIt-Anchor" href="#观点"></a> 观点</h1>
+<h2 id="一"><a class="markdownIt-Anchor" href="#一"></a> 一</h2>
 <p>01 irm steamcdk.run|iex 行为分析 该指令访问域名为steamcdk.run的网页并执行其脚本 在脚本中检测了管理员权限 接着，脚本尝试获取 Steam 的安装路径，并检查 Windows Defender 是否正在运行。如果 Windows Defender 正在运行，则将 Steam 安装路径添加到 Windows Defender 的排除路径中。然后从所给链接下载steamworks.exe到steam目录中最后运行该程序</p>
 <p>02 steamworks.exe行为分析 查看steamworks.exe的信息,是一个C++应用程序，选择运行steamworks.exe,会强制退出steam平台的进程。</p>
 <p>接着steamworks.exe释放python支持库到临时文件夹中，其中background.jpg等3张图片是steam序列号激活游戏的界面 由于此时steam已强制退出,不难猜<strong>到该界面正是刚刚提到的临时文件夹中的图片绘制而成。</strong></p>
@@ -246,8 +246,8 @@
 <blockquote>
 <p>以上内容除总结外均转自看雪社区《steam伪激活码原理分析》 原作者：Sunako</p>
 </blockquote>
-<h1>补救</h1>
-<h2 id="一-2">一</h2>
+<h1 id="补救"><a class="markdownIt-Anchor" href="#补救"></a> 补救</h1>
+<h2 id="一-2"><a class="markdownIt-Anchor" href="#一-2"></a> 一</h2>
 <p>被坑+1，还好只是输了powershell命令，看到大家的提醒后提供自己的方法：</p>
 <ol>
 <li>卸载steam并删除所有相关文件</li>
@@ -255,9 +255,9 @@
 <li>全盘搜索*.ps1/psc1/psm1三种类型的文件，搜索的时候上方会有搜索选项，选则修改日期为今天，将搜到的所有文件删除，我自己只搜到一个明显在输入powershell命令后看到的相关文件</li>
 <li>另外避雷🍑店铺“STEAM省钱小店”</li>
 </ol>
-<h2 id="二">二</h2>
+<h2 id="二"><a class="markdownIt-Anchor" href="#二"></a> 二</h2>
 <p>可以用Geek Uninstaller卸载steam，卸载之后会自动扫描有关注册表文件和其他文件。可一键清除 <a class="link"   target="_blank" rel="noopener" href="http://geekuninstaller.com/download" >geekuninstaller.com/download<i class="fas fa-external-link-alt"></i></a> 贴上一个官方的地址，打开后下载左边的Free免费版即可</p>
-<h1>复盘</h1>
+<h1 id="复盘"><a class="markdownIt-Anchor" href="#复盘"></a> 复盘</h1>
 <p>玩游戏别省那三瓜两枣的，服</p>
 
                 </div>
@@ -411,7 +411,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">观点</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80"><span class="nav-number">2.1.</span> <span class="nav-text">一</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">补救</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80-2"><span class="nav-number">3.1.</span> <span class="nav-text">一</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C"><span class="nav-number">3.2.</span> <span class="nav-text">二</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">复盘</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9D%A5%E6%BA%90"><span class="nav-number">1.</span> <span class="nav-text"> 来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A7%82%E7%82%B9"><span class="nav-number">2.</span> <span class="nav-text"> 观点</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80"><span class="nav-number">2.1.</span> <span class="nav-text"> 一</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A1%A5%E6%95%91"><span class="nav-number">3.</span> <span class="nav-text"> 补救</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80-2"><span class="nav-number">3.1.</span> <span class="nav-text"> 一</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C"><span class="nav-number">3.2.</span> <span class="nav-text"> 二</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%A4%8D%E7%9B%98"><span class="nav-number">4.</span> <span class="nav-text"> 复盘</span></a></li></ol>
     </div>
 </div>
 
@@ -564,7 +564,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">观点</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80"><span class="nav-number">2.1.</span> <span class="nav-text">一</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">补救</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80-2"><span class="nav-number">3.1.</span> <span class="nav-text">一</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C"><span class="nav-number">3.2.</span> <span class="nav-text">二</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">复盘</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9D%A5%E6%BA%90"><span class="nav-number">1.</span> <span class="nav-text"> 来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A7%82%E7%82%B9"><span class="nav-number">2.</span> <span class="nav-text"> 观点</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80"><span class="nav-number">2.1.</span> <span class="nav-text"> 一</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A1%A5%E6%95%91"><span class="nav-number">3.</span> <span class="nav-text"> 补救</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80-2"><span class="nav-number">3.1.</span> <span class="nav-text"> 一</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C"><span class="nav-number">3.2.</span> <span class="nav-text"> 二</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%A4%8D%E7%9B%98"><span class="nav-number">4.</span> <span class="nav-text"> 复盘</span></a></li></ol>
     </div>
 </div>
 
