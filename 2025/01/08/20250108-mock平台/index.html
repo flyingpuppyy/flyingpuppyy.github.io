@@ -87,7 +87,7 @@
                                href="/"
                             >
                                 
-                                首页
+                                HOME
                             </a>
                         </li>
                     
@@ -97,7 +97,7 @@
                                href="/archives"
                             >
                                 
-                                归档
+                                ARCHIVES
                             </a>
                         </li>
                     
@@ -107,7 +107,7 @@
                                href="/categories"
                             >
                                 
-                                分类
+                                CATEGORIES
                             </a>
                         </li>
                     
@@ -130,21 +130,21 @@
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/"
-                    >首页</a>
+                    >HOME</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/archives"
-                    >归档</a>
+                    >ARCHIVES</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/categories"
-                    >分类</a>
+                    >CATEGORIES</a>
                 </li>
             
         </ul>
@@ -233,50 +233,67 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h3 id="1-模拟硬件或外部设备：">1. <strong>模拟硬件或外部设备</strong>：</h3>
-<p>在硬件相关的开发中（如嵌入式系统、物联网设备、或集成硬件的应用程序），开发者可能无法每次都使用实际的硬件设备进行测试。因此，Mock 平台可以模拟硬件设备的行为，例如传感器、摄像头、GPS 模块等设备。这允许开发者在没有实际硬件的情况下进行功能测试。</p>
-<h4 id="示例：">示例：</h4>
+                    <h3 id="模拟硬件或外部设备">1.
+<strong>模拟硬件或外部设备</strong>：</h3>
+<p>在硬件相关的开发中（如嵌入式系统、物联网设备、或集成硬件的应用程序），开发者可能无法每次都使用实际的硬件设备进行测试。因此，Mock
+平台可以模拟硬件设备的行为，例如传感器、摄像头、GPS
+模块等设备。这允许开发者在没有实际硬件的情况下进行功能测试。</p>
+<h4 id="示例">示例：</h4>
 <ul>
 <li>在没有摄像头硬件的情况下，模拟摄像头输入的视频流。</li>
 <li>在没有 GPS 模块的情况下，模拟定位数据。</li>
 </ul>
-<h3 id="2-模拟网络服务-：">2. <strong>==模拟网络服务==</strong>：</h3>
-<p>Mock平台可以模拟网络服务、API或者外部依赖的响应。开发人员可以在没有真实网络服务或者外部 API 的情况下进行开发和测试。这有助于在不依赖外部服务的情况下进行独立的单元测试或集成测试。</p>
-<h4 id="示例：-2">示例：</h4>
+<h3 id="模拟网络服务">2. <strong>==模拟网络服务==</strong>：</h3>
+<p>Mock平台可以模拟网络服务、API或者外部依赖的响应。开发人员可以在没有真实网络服务或者外部
+API
+的情况下进行开发和测试。这有助于在不依赖外部服务的情况下进行独立的单元测试或集成测试。</p>
+<h4 id="示例-1">示例：</h4>
 <ul>
 <li>模拟一个 Web 服务返回 JSON 响应。</li>
 <li>模拟数据库查询的结果。</li>
 </ul>
-<h3 id="3-模拟接口和协议：">3. <strong>模拟接口和协议</strong>：</h3>
-<p>在分布式系统或微服务架构中，不同的服务之间通过接口和协议进行通信。Mock 平台可以模拟这些接口，确保各个服务之间的交互可以在测试环境中进行验证，而无需依赖于实际的远程服务或数据库。</p>
-<h4 id="示例：-3">示例：</h4>
+<h3 id="模拟接口和协议">3. <strong>模拟接口和协议</strong>：</h3>
+<p>在分布式系统或微服务架构中，不同的服务之间通过接口和协议进行通信。Mock
+平台可以模拟这些接口，确保各个服务之间的交互可以在测试环境中进行验证，而无需依赖于实际的远程服务或数据库。</p>
+<h4 id="示例-2">示例：</h4>
 <ul>
 <li>使用 Mock 服务器模拟 REST API，返回特定的响应。</li>
 <li>模拟 HTTP 请求和响应的延迟、错误等。</li>
 </ul>
-<h3 id="4-应用场景：">4. <strong>应用场景</strong>：</h3>
+<h3 id="应用场景">4. <strong>应用场景</strong>：</h3>
 <p>Mock 平台广泛应用于以下场景：</p>
 <ul>
 <li><strong>单元测试</strong>：在没有实际依赖的情况下测试某个组件的功能。</li>
 <li><strong>集成测试</strong>：确保多个组件在没有真实外部服务的情况下可以正确地协同工作。</li>
 <li><strong>性能测试</strong>：模拟大规模请求或数据，以评估系统的性能。</li>
-<li><strong>UI 测试</strong>：模拟后端服务返回的数据，测试前端界面的展示效果。</li>
+<li><strong>UI
+测试</strong>：模拟后端服务返回的数据，测试前端界面的展示效果。</li>
 </ul>
-<h3 id="5-Mock-工具和平台的示例：">5. <strong>Mock 工具和平台的示例</strong>：</h3>
+<h3 id="mock-工具和平台的示例">5. <strong>Mock
+工具和平台的示例</strong>：</h3>
 <ul>
-<li><strong>Mockito</strong>（用于 Java 编程语言）：一个流行的 Mocking 库，常用于 Java 单元测试中模拟接口和服务。</li>
-<li><strong>WireMock</strong>：一个用于模拟 HTTP API 服务的工具，可以在没有真实服务器的情况下模拟 REST API 服务。</li>
-<li><strong>MockServer</strong>：用于模拟 RESTful API 或其他 HTTP 服务的开源工具。</li>
-<li><strong>Postman Mock Server</strong>：Postman 提供的服务，用于模拟 API 响应。</li>
-<li><strong>Python的unittest.mock</strong>：用于在 Python 单元测试中模拟对象和服务的库。</li>
+<li><strong>Mockito</strong>（用于 Java 编程语言）：一个流行的 Mocking
+库，常用于 Java 单元测试中模拟接口和服务。</li>
+<li><strong>WireMock</strong>：一个用于模拟 HTTP API
+服务的工具，可以在没有真实服务器的情况下模拟 REST API 服务。</li>
+<li><strong>MockServer</strong>：用于模拟 RESTful API 或其他 HTTP
+服务的开源工具。</li>
+<li><strong>Postman Mock Server</strong>：Postman 提供的服务，用于模拟
+API 响应。</li>
+<li><strong>Python的unittest.mock</strong>：用于在 Python
+单元测试中模拟对象和服务的库。</li>
 </ul>
-<h3 id="6-Mock-与-Stub-的区别：">6. <strong>Mock 与 Stub 的区别</strong>：</h3>
+<h3 id="mock-与-stub-的区别">6. <strong>Mock 与 Stub
+的区别</strong>：</h3>
 <ul>
-<li><strong>Mock</strong>：主要用于验证调用和交互。例如，检查一个函数是否被正确调用，或者被调用了多少次。Mock 对象不仅可以模拟行为，还能记录交互信息。</li>
-<li><strong>Stub</strong>：主要用于提供预设的返回值，确保测试可以在没有实际实现的情况下执行。Stub 只关心返回预期的值，而不关心如何被调用。</li>
+<li><strong>Mock</strong>：主要用于验证调用和交互。例如，检查一个函数是否被正确调用，或者被调用了多少次。Mock
+对象不仅可以模拟行为，还能记录交互信息。</li>
+<li><strong>Stub</strong>：主要用于提供预设的返回值，确保测试可以在没有实际实现的情况下执行。Stub
+只关心返回预期的值，而不关心如何被调用。</li>
 </ul>
-<h3 id="总结：">总结：</h3>
-<p><strong>Mock 平台</strong>是一个用来模拟系统或组件行为的工具，广泛用于开发和测试中。它可以帮助开发人员在不依赖于实际硬件、外部服务或数据库的情况下进行功能验证、性能测试、错误模拟等工作，是确保软件质量和开发效率的重要工具。</p>
+<h3 id="总结">总结：</h3>
+<p><strong>Mock
+平台</strong>是一个用来模拟系统或组件行为的工具，广泛用于开发和测试中。它可以帮助开发人员在不依赖于实际硬件、外部服务或数据库的情况下进行功能验证、性能测试、错误模拟等工作，是确保软件质量和开发效率的重要工具。</p>
 
                 </div>
                 
@@ -306,7 +323,7 @@
                                     </span>
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20250108 暗黑星耀发动</span>
-                                        <span class="post-nav-item">上一篇</span>
+                                        <span class="post-nav-item">Prev posts</span>
                                     </span>
                                 </a>
                             </div>
@@ -320,7 +337,7 @@
                                 >
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20250108 擎羊星发作</span>
-                                        <span class="post-nav-item">下一篇</span>
+                                        <span class="post-nav-item">Next posts</span>
                                     </span>
                                     <span class="right arrow-icon flex-center">
                                         <i class="fas fa-chevron-right"></i>
@@ -337,15 +354,15 @@
 
     <div class="comments-container border-box">
         <div id="comments-anchor" class="comment-area-title border-box">
-            <i class="fas fa-comments"></i>&nbsp;评论
+            <i class="fas fa-comments"></i>&nbsp;Comments
         </div>
         <div class="comment-plugin-fail border-box">
-    <span class="fail-tip">评论插件加载失败</span>
-    <button class="reload keep-button">点击重新加载</button>
+    <span class="fail-tip">Comment plugin failed to load</span>
+    <button class="reload keep-button">Click to reload</button>
 </div>
 <div class="comment-plugin-loading flex-center border-box">
     <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
-    <span class="load-tip">正在加载评论插件</span>
+    <span class="load-tip">Loading comment plugin</span>
 </div>
 <script data-pjax>
   window.KeepCommentPlugin = {}
@@ -429,7 +446,10 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E6%A8%A1%E6%8B%9F%E7%A1%AC%E4%BB%B6%E6%88%96%E5%A4%96%E9%83%A8%E8%AE%BE%E5%A4%87%EF%BC%9A"><span class="nav-number">1.</span> <span class="nav-text">1. 模拟硬件或外部设备：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B%EF%BC%9A"><span class="nav-number">1.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E6%A8%A1%E6%8B%9F%E7%BD%91%E7%BB%9C%E6%9C%8D%E5%8A%A1-%EF%BC%9A"><span class="nav-number">2.</span> <span class="nav-text">2. &#x3D;&#x3D;模拟网络服务&#x3D;&#x3D;：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B%EF%BC%9A-2"><span class="nav-number">2.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E6%A8%A1%E6%8B%9F%E6%8E%A5%E5%8F%A3%E5%92%8C%E5%8D%8F%E8%AE%AE%EF%BC%9A"><span class="nav-number">3.</span> <span class="nav-text">3. 模拟接口和协议：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B%EF%BC%9A-3"><span class="nav-number">3.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%EF%BC%9A"><span class="nav-number">4.</span> <span class="nav-text">4. 应用场景：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-Mock-%E5%B7%A5%E5%85%B7%E5%92%8C%E5%B9%B3%E5%8F%B0%E7%9A%84%E7%A4%BA%E4%BE%8B%EF%BC%9A"><span class="nav-number">5.</span> <span class="nav-text">5. Mock 工具和平台的示例：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#6-Mock-%E4%B8%8E-Stub-%E7%9A%84%E5%8C%BA%E5%88%AB%EF%BC%9A"><span class="nav-number">6.</span> <span class="nav-text">6. Mock 与 Stub 的区别：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93%EF%BC%9A"><span class="nav-number">7.</span> <span class="nav-text">总结：</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A8%A1%E6%8B%9F%E7%A1%AC%E4%BB%B6%E6%88%96%E5%A4%96%E9%83%A8%E8%AE%BE%E5%A4%87"><span class="nav-number">1.</span> <span class="nav-text">1.
+模拟硬件或外部设备：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B"><span class="nav-number">1.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A8%A1%E6%8B%9F%E7%BD%91%E7%BB%9C%E6%9C%8D%E5%8A%A1"><span class="nav-number">2.</span> <span class="nav-text">2. &#x3D;&#x3D;模拟网络服务&#x3D;&#x3D;：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B-1"><span class="nav-number">2.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A8%A1%E6%8B%9F%E6%8E%A5%E5%8F%A3%E5%92%8C%E5%8D%8F%E8%AE%AE"><span class="nav-number">3.</span> <span class="nav-text">3. 模拟接口和协议：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B-2"><span class="nav-number">3.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="nav-number">4.</span> <span class="nav-text">4. 应用场景：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#mock-%E5%B7%A5%E5%85%B7%E5%92%8C%E5%B9%B3%E5%8F%B0%E7%9A%84%E7%A4%BA%E4%BE%8B"><span class="nav-number">5.</span> <span class="nav-text">5. Mock
+工具和平台的示例：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#mock-%E4%B8%8E-stub-%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="nav-number">6.</span> <span class="nav-text">6. Mock 与 Stub
+的区别：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">7.</span> <span class="nav-text">总结：</span></a></li></ol>
     </div>
 </div>
 
@@ -456,7 +476,7 @@
             </div>
 
             <div class="theme-info info-item default">
-                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+                Powered by&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;&&nbsp;Theme&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
             </div>
 
             
@@ -469,14 +489,14 @@
 
             
                 <span class="count-box border-box uv">
-                    <span class="item-type border-box">访客数</span>
+                    <span class="item-type border-box">Unique Visitor</span>
                     <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
                 </span>
             
 
             
                 <span class="count-box border-box pv">
-                    <span class="item-type border-box">访问量</span>
+                    <span class="item-type border-box">Page View</span>
                     <span class="item-value border-box pv" id="busuanzi_value_site_pv"></span>
                 </span>
             
@@ -582,7 +602,10 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E6%A8%A1%E6%8B%9F%E7%A1%AC%E4%BB%B6%E6%88%96%E5%A4%96%E9%83%A8%E8%AE%BE%E5%A4%87%EF%BC%9A"><span class="nav-number">1.</span> <span class="nav-text">1. 模拟硬件或外部设备：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B%EF%BC%9A"><span class="nav-number">1.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E6%A8%A1%E6%8B%9F%E7%BD%91%E7%BB%9C%E6%9C%8D%E5%8A%A1-%EF%BC%9A"><span class="nav-number">2.</span> <span class="nav-text">2. &#x3D;&#x3D;模拟网络服务&#x3D;&#x3D;：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B%EF%BC%9A-2"><span class="nav-number">2.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E6%A8%A1%E6%8B%9F%E6%8E%A5%E5%8F%A3%E5%92%8C%E5%8D%8F%E8%AE%AE%EF%BC%9A"><span class="nav-number">3.</span> <span class="nav-text">3. 模拟接口和协议：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B%EF%BC%9A-3"><span class="nav-number">3.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%EF%BC%9A"><span class="nav-number">4.</span> <span class="nav-text">4. 应用场景：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-Mock-%E5%B7%A5%E5%85%B7%E5%92%8C%E5%B9%B3%E5%8F%B0%E7%9A%84%E7%A4%BA%E4%BE%8B%EF%BC%9A"><span class="nav-number">5.</span> <span class="nav-text">5. Mock 工具和平台的示例：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#6-Mock-%E4%B8%8E-Stub-%E7%9A%84%E5%8C%BA%E5%88%AB%EF%BC%9A"><span class="nav-number">6.</span> <span class="nav-text">6. Mock 与 Stub 的区别：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93%EF%BC%9A"><span class="nav-number">7.</span> <span class="nav-text">总结：</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A8%A1%E6%8B%9F%E7%A1%AC%E4%BB%B6%E6%88%96%E5%A4%96%E9%83%A8%E8%AE%BE%E5%A4%87"><span class="nav-number">1.</span> <span class="nav-text">1.
+模拟硬件或外部设备：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B"><span class="nav-number">1.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A8%A1%E6%8B%9F%E7%BD%91%E7%BB%9C%E6%9C%8D%E5%8A%A1"><span class="nav-number">2.</span> <span class="nav-text">2. &#x3D;&#x3D;模拟网络服务&#x3D;&#x3D;：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B-1"><span class="nav-number">2.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A8%A1%E6%8B%9F%E6%8E%A5%E5%8F%A3%E5%92%8C%E5%8D%8F%E8%AE%AE"><span class="nav-number">3.</span> <span class="nav-text">3. 模拟接口和协议：</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%A4%BA%E4%BE%8B-2"><span class="nav-number">3.1.</span> <span class="nav-text">示例：</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="nav-number">4.</span> <span class="nav-text">4. 应用场景：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#mock-%E5%B7%A5%E5%85%B7%E5%92%8C%E5%B9%B3%E5%8F%B0%E7%9A%84%E7%A4%BA%E4%BE%8B"><span class="nav-number">5.</span> <span class="nav-text">5. Mock
+工具和平台的示例：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#mock-%E4%B8%8E-stub-%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="nav-number">6.</span> <span class="nav-text">6. Mock 与 Stub
+的区别：</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%80%BB%E7%BB%93"><span class="nav-number">7.</span> <span class="nav-text">总结：</span></a></li></ol>
     </div>
 </div>
 

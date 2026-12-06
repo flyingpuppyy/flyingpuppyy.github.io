@@ -87,7 +87,7 @@
                                href="/"
                             >
                                 
-                                首页
+                                HOME
                             </a>
                         </li>
                     
@@ -97,7 +97,7 @@
                                href="/archives"
                             >
                                 
-                                归档
+                                ARCHIVES
                             </a>
                         </li>
                     
@@ -107,7 +107,7 @@
                                href="/categories"
                             >
                                 
-                                分类
+                                CATEGORIES
                             </a>
                         </li>
                     
@@ -130,21 +130,21 @@
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/"
-                    >首页</a>
+                    >HOME</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/archives"
-                    >归档</a>
+                    >ARCHIVES</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/categories"
-                    >分类</a>
+                    >CATEGORIES</a>
                 </li>
             
         </ul>
@@ -233,48 +233,64 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <p>在 Ubuntu 系统中，将 <code>/home</code> 目录扩展到挂载点通常涉及将 <code>/home</code> 目录移动到一个单独的磁盘分区或外部存储设备上。 这样做的主要原因是为了以下几个方面：</p>
+                    <p>在 Ubuntu 系统中，将 <code>/home</code> 目录扩展到挂载点通常涉及将
+<code>/home</code> 目录移动到一个单独的磁盘分区或外部存储设备上。
+这样做的主要原因是为了以下几个方面：</p>
 <ul>
-<li><strong>更大的存储空间</strong>: 允许用户拥有比系统分区更大的 <code>/home</code> 目录，以便存储更多个人文件和数据。</li>
-<li><strong>数据安全</strong>: 如果系统分区出现问题需要重装， <code>/home</code> 目录位于单独的分区可以避免用户数据丢失。</li>
-<li><strong>灵活的磁盘管理</strong>: 可以更方便地管理磁盘空间，例如调整 <code>/home</code> 分区的大小，或者在不同的系统之间共享 <code>/home</code> 分区。</li>
+<li><strong>更大的存储空间</strong>: 允许用户拥有比系统分区更大的
+<code>/home</code> 目录，以便存储更多个人文件和数据。</li>
+<li><strong>数据安全</strong>: 如果系统分区出现问题需要重装，
+<code>/home</code> 目录位于单独的分区可以避免用户数据丢失。</li>
+<li><strong>灵活的磁盘管理</strong>: 可以更方便地管理磁盘空间，例如调整
+<code>/home</code> 分区的大小，或者在不同的系统之间共享
+<code>/home</code> 分区。</li>
 </ul>
 <p>以下是具体步骤和需要理解的关键概念：</p>
 <p><strong>1. 理解基本概念</strong></p>
 <ul>
-<li><strong>分区 (Partition)</strong>: 磁盘被划分为多个逻辑区域，每个区域就是一个分区。例如，<code>/dev/sda1</code>、<code>/dev/sdb2</code> 等。</li>
-<li><strong>挂载点 (Mount Point)</strong>:  操作系统将一个分区或存储设备与文件系统中的一个目录关联起来。 例如，将一个分区挂载到 <code>/home</code> 目录，意味着访问 <code>/home</code> 目录实际上是在访问该分区上的数据。</li>
-<li><strong><code>/home</code> 目录</strong>:  Ubuntu 中，用户的个人目录（例如 <code>/home/user1</code>, <code>/home/user2</code>）都位于 <code>/home</code> 目录下。</li>
+<li><strong>分区 (Partition)</strong>:
+磁盘被划分为多个逻辑区域，每个区域就是一个分区。例如，<code>/dev/sda1</code>、<code>/dev/sdb2</code>
+等。</li>
+<li><strong>挂载点 (Mount Point)</strong>:
+操作系统将一个分区或存储设备与文件系统中的一个目录关联起来。
+例如，将一个分区挂载到 <code>/home</code> 目录，意味着访问
+<code>/home</code> 目录实际上是在访问该分区上的数据。</li>
+<li><strong><code>/home</code> 目录</strong>: Ubuntu
+中，用户的个人目录（例如 <code>/home/user1</code>,
+<code>/home/user2</code>）都位于 <code>/home</code> 目录下。</li>
 </ul>
 <p><strong>2. 扩展 <code>/home</code> 的步骤 (大致流程)</strong></p>
-<p><strong>警告：以下操作可能导致数据丢失。 请务必备份所有重要数据。</strong></p>
-<ol>
-<li>
-<p><strong>准备一个新的分区或存储设备</strong>:  你需要一个未使用的分区或一个新的磁盘用于挂载 <code>/home</code> 目录。 可以使用 <code>fdisk</code>, <code>parted</code>, <code>gparted</code> 等工具进行分区。  例如，假设你创建了一个新的分区 <code>/dev/sdb1</code>。</p>
-</li>
-<li>
-<p><strong>创建文件系统</strong>:  在新分区上创建一个文件系统，例如 <code>ext4</code>。</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo mkfs.ext4 /dev/sdb1</span><br></pre></td></tr></table></figure>
-</li>
-<li>
-<p><strong>临时挂载新分区</strong>:  创建一个临时目录，并将新分区挂载到该目录。</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">sudo <span class="built_in">mkdir</span> /mnt/newhome</span><br><span class="line">sudo mount /dev/sdb1 /mnt/newhome</span><br></pre></td></tr></table></figure>
-</li>
-<li>
-<p><strong>复制 <code>/home</code> 目录的内容</strong>:  将当前 <code>/home</code> 目录的所有文件和目录复制到新的分区。  确保使用 <code>rsync</code> 命令，以保留文件权限和属性。</p>
+<p><strong>警告：以下操作可能导致数据丢失。
+请务必备份所有重要数据。</strong></p>
+<ol type="1">
+<li><p><strong>准备一个新的分区或存储设备</strong>:
+你需要一个未使用的分区或一个新的磁盘用于挂载 <code>/home</code> 目录。
+可以使用 <code>fdisk</code>, <code>parted</code>, <code>gparted</code>
+等工具进行分区。 例如，假设你创建了一个新的分区
+<code>/dev/sdb1</code>。</p></li>
+<li><p><strong>创建文件系统</strong>: 在新分区上创建一个文件系统，例如
+<code>ext4</code>。</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo mkfs.ext4 /dev/sdb1</span><br></pre></td></tr></table></figure></li>
+<li><p><strong>临时挂载新分区</strong>:
+创建一个临时目录，并将新分区挂载到该目录。</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">sudo <span class="built_in">mkdir</span> /mnt/newhome</span><br><span class="line">sudo mount /dev/sdb1 /mnt/newhome</span><br></pre></td></tr></table></figure></li>
+<li><p><strong>复制 <code>/home</code> 目录的内容</strong>: 将当前
+<code>/home</code> 目录的所有文件和目录复制到新的分区。 确保使用
+<code>rsync</code> 命令，以保留文件权限和属性。</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo rsync -avx /home/ /mnt/newhome/</span><br></pre></td></tr></table></figure>
 <ul>
 <li><code>-a</code>: 归档模式，保留所有文件属性（权限、时间戳等）。</li>
 <li><code>-v</code>: 详细模式，显示复制过程。</li>
-<li><code>-x</code>:  不要跨越文件系统。</li>
-</ul>
-</li>
-<li>
-<p><strong>备份 <code>/etc/fstab</code> 文件</strong>:  <code>/etc/fstab</code> 文件定义了系统启动时自动挂载的文件系统。  在修改它之前，务必备份。</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo <span class="built_in">cp</span> /etc/fstab /etc/fstab.bak</span><br></pre></td></tr></table></figure>
-</li>
-<li>
-<p><strong>修改 <code>/etc/fstab</code> 文件</strong>:  编辑 <code>/etc/fstab</code> 文件，添加一行来指定新分区作为 <code>/home</code> 目录挂载。  可以使用 <code>nano</code> 或 <code>vim</code> 编辑器。</p>
+<li><code>-x</code>: 不要跨越文件系统。</li>
+</ul></li>
+<li><p><strong>备份 <code>/etc/fstab</code> 文件</strong>:
+<code>/etc/fstab</code> 文件定义了系统启动时自动挂载的文件系统。
+在修改它之前，务必备份。</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo <span class="built_in">cp</span> /etc/fstab /etc/fstab.bak</span><br></pre></td></tr></table></figure></li>
+<li><p><strong>修改 <code>/etc/fstab</code> 文件</strong>: 编辑
+<code>/etc/fstab</code> 文件，添加一行来指定新分区作为
+<code>/home</code> 目录挂载。 可以使用 <code>nano</code> 或
+<code>vim</code> 编辑器。</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo nano /etc/fstab</span><br></pre></td></tr></table></figure>
 <p>添加类似下面的一行：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">/dev/sdb1 /home ext4 defaults 0 2</span><br></pre></td></tr></table></figure>
@@ -283,48 +299,71 @@
 <li><code>/home</code>: 挂载点。</li>
 <li><code>ext4</code>: 文件系统类型。</li>
 <li><code>defaults</code>: 默认挂载选项。</li>
-<li><code>0</code>:  <code>dump</code> 工具是否备份， <code>0</code> 表示不备份。</li>
-<li><code>2</code>:  文件系统检查顺序，根目录通常是 <code>1</code>， <code>/home</code> 可以是 <code>2</code>。</li>
-</ul>
-</li>
-<li>
-<p><strong>卸载当前 <code>/home</code> 目录</strong>:  必须以单用户模式执行此操作，以确保没有用户正在使用 <code>/home</code> 目录。  重启系统进入恢复模式 (Recovery Mode)。</p>
-<p>在恢复模式下，选择 “root” 进入 root shell。  然后卸载 <code>/home</code>。</p>
+<li><code>0</code>: <code>dump</code> 工具是否备份， <code>0</code>
+表示不备份。</li>
+<li><code>2</code>: 文件系统检查顺序，根目录通常是 <code>1</code>，
+<code>/home</code> 可以是 <code>2</code>。</li>
+</ul></li>
+<li><p><strong>卸载当前 <code>/home</code> 目录</strong>:
+必须以单用户模式执行此操作，以确保没有用户正在使用 <code>/home</code>
+目录。 重启系统进入恢复模式 (Recovery Mode)。</p>
+<p>在恢复模式下，选择 “root” 进入 root shell。 然后卸载
+<code>/home</code>。</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">umount /home</span><br></pre></td></tr></table></figure>
-<p><em>注意: 如果你直接使用 <code>reboot</code> 或 <code>shutdown</code> 等命令重启，可能会回到图形界面，无法完成卸载。 确保停留在 root shell 中进行后续操作。</em></p>
-</li>
-<li>
-<p><strong>挂载新的 <code>/home</code> 目录</strong>:  使用 <code>mount -a</code> 命令挂载 <code>/etc/fstab</code> 中定义的所有文件系统。  这会挂载你的新分区到 <code>/home</code> 目录。</p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">mount -a</span><br></pre></td></tr></table></figure>
-</li>
-<li>
-<p><strong>检查</strong>:  确认 <code>/home</code> 目录已正确挂载到新的分区。  可以使用 <code>df -h</code> 命令查看磁盘使用情况。</p>
-</li>
-<li>
-<p><strong>重启系统</strong>:  退出 root shell，然后选择 “resume” 正常启动系统。</p>
-</li>
-<li>
-<p><strong>删除旧的 <code>/home</code> 目录内容 (可选)</strong>:  如果一切正常，你可以删除旧的 <code>/home</code> 目录中的内容，以释放空间。  但是，在删除之前，请务必再次确认新 <code>/home</code> 目录中的数据完整无误。</p>
-<p><strong>非常重要：不要直接删除 /home 目录本身，只删除里面的内容！</strong></p>
-<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo <span class="built_in">rm</span> -rf /home/* /home/.*</span><br></pre></td></tr></table></figure>
-</li>
+<p><em>注意: 如果你直接使用 <code>reboot</code> 或 <code>shutdown</code>
+等命令重启，可能会回到图形界面，无法完成卸载。 确保停留在 root shell
+中进行后续操作。</em></p></li>
+<li><p><strong>挂载新的 <code>/home</code> 目录</strong>: 使用
+<code>mount -a</code> 命令挂载 <code>/etc/fstab</code>
+中定义的所有文件系统。 这会挂载你的新分区到 <code>/home</code>
+目录。</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">mount -a</span><br></pre></td></tr></table></figure></li>
+<li><p><strong>检查</strong>: 确认 <code>/home</code>
+目录已正确挂载到新的分区。 可以使用 <code>df -h</code>
+命令查看磁盘使用情况。</p></li>
+<li><p><strong>重启系统</strong>: 退出 root shell，然后选择 “resume”
+正常启动系统。</p></li>
+<li><p><strong>删除旧的 <code>/home</code> 目录内容 (可选)</strong>:
+如果一切正常，你可以删除旧的 <code>/home</code>
+目录中的内容，以释放空间。 但是，在删除之前，请务必再次确认新
+<code>/home</code> 目录中的数据完整无误。</p>
+<p><strong>非常重要：不要直接删除 /home
+目录本身，只删除里面的内容！</strong></p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo <span class="built_in">rm</span> -rf /home/* /home/.*</span><br></pre></td></tr></table></figure></li>
 </ol>
 <p><strong>3. 需要理解的关键点</strong></p>
 <ul>
-<li><strong>备份</strong>:  在进行任何磁盘操作之前，务必备份重要数据。 这是最重要的步骤。</li>
-<li><strong>文件系统类型</strong>:  选择合适的文件系统类型。  <code>ext4</code> 是一个常用的选择，但也有其他选项，如 <code>xfs</code> 或 <code>btrfs</code>，具体取决于你的需求。</li>
-<li><strong><code>/etc/fstab</code></strong>:  正确配置 <code>/etc/fstab</code> 文件至关重要，否则系统可能无法启动。</li>
-<li><strong>权限</strong>:  确保复制文件时保留了正确的权限，否则用户可能无法访问他们的文件。  <code>rsync -avx</code> 命令可以很好地处理权限问题。</li>
-<li><strong>单用户模式</strong>:  在卸载 <code>/home</code> 目录之前，必须进入单用户模式，以避免进程正在使用 <code>/home</code> 目录导致卸载失败。</li>
-<li><strong>检查</strong>:  挂载后，使用 <code>df -h</code> 命令检查挂载点和磁盘使用情况，以确保一切正常。</li>
+<li><strong>备份</strong>: 在进行任何磁盘操作之前，务必备份重要数据。
+这是最重要的步骤。</li>
+<li><strong>文件系统类型</strong>: 选择合适的文件系统类型。
+<code>ext4</code> 是一个常用的选择，但也有其他选项，如 <code>xfs</code>
+或 <code>btrfs</code>，具体取决于你的需求。</li>
+<li><strong><code>/etc/fstab</code></strong>: 正确配置
+<code>/etc/fstab</code> 文件至关重要，否则系统可能无法启动。</li>
+<li><strong>权限</strong>:
+确保复制文件时保留了正确的权限，否则用户可能无法访问他们的文件。
+<code>rsync -avx</code> 命令可以很好地处理权限问题。</li>
+<li><strong>单用户模式</strong>: 在卸载 <code>/home</code>
+目录之前，必须进入单用户模式，以避免进程正在使用 <code>/home</code>
+目录导致卸载失败。</li>
+<li><strong>检查</strong>: 挂载后，使用 <code>df -h</code>
+命令检查挂载点和磁盘使用情况，以确保一切正常。</li>
 </ul>
 <p><strong>简化和安全建议：</strong></p>
 <ul>
-<li><strong>使用 LVM (Logical Volume Management)</strong>：对于更高级的磁盘管理，可以考虑使用 LVM。  LVM 允许你动态调整分区大小，而无需重新分区和复制数据。  但 LVM 的配置比简单的分区更复杂。</li>
-<li><strong>在虚拟机中测试</strong>: 如果不熟悉分区操作，建议先在一个虚拟机中进行测试，以避免对真实系统造成损坏。</li>
+<li><strong>使用 LVM (Logical Volume
+Management)</strong>：对于更高级的磁盘管理，可以考虑使用 LVM。 LVM
+允许你动态调整分区大小，而无需重新分区和复制数据。 但 LVM
+的配置比简单的分区更复杂。</li>
+<li><strong>在虚拟机中测试</strong>:
+如果不熟悉分区操作，建议先在一个虚拟机中进行测试，以避免对真实系统造成损坏。</li>
 </ul>
 <p><strong>总结</strong></p>
-<p>将 Ubuntu 的 <code>/home</code> 目录扩展到挂载点是一个涉及分区、挂载和文件系统配置的过程。 理解这些基本概念，并仔细执行步骤，可以帮助你安全地扩展 <code>/home</code> 目录，并获得更大的存储空间和更灵活的磁盘管理。  <strong>务必在操作前备份数据，并在不熟悉的情况下寻求帮助。</strong></p>
+<p>将 Ubuntu 的 <code>/home</code>
+目录扩展到挂载点是一个涉及分区、挂载和文件系统配置的过程。
+理解这些基本概念，并仔细执行步骤，可以帮助你安全地扩展
+<code>/home</code> 目录，并获得更大的存储空间和更灵活的磁盘管理。
+<strong>务必在操作前备份数据，并在不熟悉的情况下寻求帮助。</strong></p>
 
                 </div>
                 
@@ -354,7 +393,7 @@
                                     </span>
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20250216 我于陈淅</span>
-                                        <span class="post-nav-item">上一篇</span>
+                                        <span class="post-nav-item">Prev posts</span>
                                     </span>
                                 </a>
                             </div>
@@ -368,7 +407,7 @@
                                 >
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20250214 思考</span>
-                                        <span class="post-nav-item">下一篇</span>
+                                        <span class="post-nav-item">Next posts</span>
                                     </span>
                                     <span class="right arrow-icon flex-center">
                                         <i class="fas fa-chevron-right"></i>
@@ -385,15 +424,15 @@
 
     <div class="comments-container border-box">
         <div id="comments-anchor" class="comment-area-title border-box">
-            <i class="fas fa-comments"></i>&nbsp;评论
+            <i class="fas fa-comments"></i>&nbsp;Comments
         </div>
         <div class="comment-plugin-fail border-box">
-    <span class="fail-tip">评论插件加载失败</span>
-    <button class="reload keep-button">点击重新加载</button>
+    <span class="fail-tip">Comment plugin failed to load</span>
+    <button class="reload keep-button">Click to reload</button>
 </div>
 <div class="comment-plugin-loading flex-center border-box">
     <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
-    <span class="load-tip">正在加载评论插件</span>
+    <span class="load-tip">Loading comment plugin</span>
 </div>
 <script data-pjax>
   window.KeepCommentPlugin = {}
@@ -504,7 +543,7 @@
             </div>
 
             <div class="theme-info info-item default">
-                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+                Powered by&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;&&nbsp;Theme&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
             </div>
 
             
@@ -517,14 +556,14 @@
 
             
                 <span class="count-box border-box uv">
-                    <span class="item-type border-box">访客数</span>
+                    <span class="item-type border-box">Unique Visitor</span>
                     <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
                 </span>
             
 
             
                 <span class="count-box border-box pv">
-                    <span class="item-type border-box">访问量</span>
+                    <span class="item-type border-box">Page View</span>
                     <span class="item-value border-box pv" id="busuanzi_value_site_pv"></span>
                 </span>
             

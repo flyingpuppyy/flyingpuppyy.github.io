@@ -87,7 +87,7 @@
                                href="/"
                             >
                                 
-                                首页
+                                HOME
                             </a>
                         </li>
                     
@@ -97,7 +97,7 @@
                                href="/archives"
                             >
                                 
-                                归档
+                                ARCHIVES
                             </a>
                         </li>
                     
@@ -107,7 +107,7 @@
                                href="/categories"
                             >
                                 
-                                分类
+                                CATEGORIES
                             </a>
                         </li>
                     
@@ -130,21 +130,21 @@
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/"
-                    >首页</a>
+                    >HOME</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/archives"
-                    >归档</a>
+                    >ARCHIVES</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/categories"
-                    >分类</a>
+                    >CATEGORIES</a>
                 </li>
             
         </ul>
@@ -233,66 +233,63 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1>等待硬盘到来之前</h1>
-<h1>挂载的理解</h1>
+                    <h1 id="等待硬盘到来之前">等待硬盘到来之前</h1>
+<h1 id="挂载的理解">挂载的理解</h1>
 <p>我可以这样理解吗？挂载就是在操作系统中给这块存储空间写一个访问的入口</p>
 <blockquote>
 <p>你的理解是基本正确的。挂载（Mount）在操作系统中的确可以理解为给这块存储空间（如硬盘、分区或网络存储等）写一个访问的入口。</p>
 <p>具体来说，挂载过程就是将一个存储设备或分区与操作系统文件系统中的某个目录（挂载点）相关联。这样，当用户访问这个目录时，实际上就是在访问那块存储设备或分区上的数据。</p>
 <p>以下是对挂载过程的一些进一步解释：</p>
-<ol>
-<li>
-<p>挂载点</p>
+<ol type="1">
+<li><p>挂载点</p>
 <p>：</p>
 <ul>
 <li>挂载点是操作系统文件系统中的一个空目录或已存在的目录，用于作为存储设备的访问入口。</li>
 <li>当存储设备挂载到这个目录后，用户可以通过访问这个目录来访问存储设备上的文件和数据。</li>
-</ul>
-</li>
-<li>
-<p>挂载过程</p>
+</ul></li>
+<li><p>挂载过程</p>
 <p>：</p>
 <ul>
 <li>操作系统会识别存储设备，并为其分配一个设备标识符（如/dev/sda1）。</li>
 <li>用户或系统管理员会选择或创建一个挂载点（如/mnt/mydisk）。</li>
 <li>通过挂载命令（如Linux下的<code>mount</code>命令），将存储设备与挂载点相关联。</li>
-</ul>
-</li>
-<li>
-<p>访问存储设备</p>
+</ul></li>
+<li><p>访问存储设备</p>
 <p>：</p>
 <ul>
 <li>挂载完成后，用户可以通过文件管理器或命令行工具访问挂载点，从而访问存储设备上的数据。</li>
 <li>操作系统会将用户对挂载点的访问请求转发到对应的存储设备。</li>
-</ul>
-</li>
-<li>
-<p>卸载过程</p>
+</ul></li>
+<li><p>卸载过程</p>
 <p>：</p>
 <ul>
 <li>当不再需要访问存储设备时，可以通过卸载命令（如Linux下的<code>umount</code>命令）将其从挂载点卸载。</li>
 <li>卸载后，操作系统将不再通过该挂载点访问存储设备。</li>
-</ul>
-</li>
+</ul></li>
 </ol>
 <p>因此，挂载就是在操作系统中为存储设备或分区创建一个访问入口，使用户能够方便地存取其上的数据。你的理解是准确的。</p>
 </blockquote>
-<h2 id="加装SSD固态">加装SSD固态</h2>
+<h2 id="加装ssd固态">加装SSD固态</h2>
 <p>具体教程看这个</p>
-<p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/Liangontheway/article/details/120214628" >https://blog.csdn.net/Liangontheway/article/details/120214628<i class="fas fa-external-link-alt"></i></a></p>
+<p>https://blog.csdn.net/Liangontheway/article/details/120214628</p>
 <blockquote>
 <p>小心风扇</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412241421211.png"  alt="image-20241224142137049"></p>
+<figure>
+<img 
+ src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412241421211.png" 
+alt="image-20241224142137049" >
+<figcaption aria-hidden="true">image-20241224142137049</figcaption>
+</figure>
 <p>看别人加装硬盘的图片，特别要注意这个风扇线，扭螺丝的时候尽量不要搞断，我们的加装是在风扇的背面进行的</p>
-<p><a class="link"   target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=x0TBTYw7HKs%EF%BC%88%E5%9B%BE%E7%89%87%E6%9D%A5%E6%BA%90%EF%BC%89" >https://www.youtube.com/watch?v=x0TBTYw7HKs（图片来源）<i class="fas fa-external-link-alt"></i></a></p>
+<p>https://www.youtube.com/watch?v=x0TBTYw7HKs（图片来源）</p>
 </blockquote>
 <h2 id="挂载相关命令">挂载相关命令</h2>
-<p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/qq_37768399/article/details/129582881" >https://blog.csdn.net/qq_37768399/article/details/129582881<i class="fas fa-external-link-alt"></i></a></p>
-<h1>暂时的参考</h1>
-<p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/qq_42768827/article/details/117073615" >https://blog.csdn.net/qq_42768827/article/details/117073615<i class="fas fa-external-link-alt"></i></a></p>
-<p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_44911075/article/details/124596877" >https://blog.csdn.net/weixin_44911075/article/details/124596877<i class="fas fa-external-link-alt"></i></a></p>
-<p><a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_49353445/article/details/129410427" >https://blog.csdn.net/weixin_49353445/article/details/129410427<i class="fas fa-external-link-alt"></i></a></p>
-<p><a class="link"   target="_blank" rel="noopener" href="https://peace0phmind.github.io/blog/blog/202010/add-nvme-ssd/" >https://peace0phmind.github.io/blog/blog/202010/add-nvme-ssd/<i class="fas fa-external-link-alt"></i></a></p>
+<p>https://blog.csdn.net/qq_37768399/article/details/129582881</p>
+<h1 id="暂时的参考">暂时的参考</h1>
+<p>https://blog.csdn.net/qq_42768827/article/details/117073615</p>
+<p>https://blog.csdn.net/weixin_44911075/article/details/124596877</p>
+<p>https://blog.csdn.net/weixin_49353445/article/details/129410427</p>
+<p>https://peace0phmind.github.io/blog/blog/202010/add-nvme-ssd/</p>
 
                 </div>
                 
@@ -322,7 +319,7 @@
                                     </span>
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20241224 固态硬盘分类 参数 采购</span>
-                                        <span class="post-nav-item">上一篇</span>
+                                        <span class="post-nav-item">Prev posts</span>
                                     </span>
                                 </a>
                             </div>
@@ -336,7 +333,7 @@
                                 >
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20241223 交叉编译之Linaro</span>
-                                        <span class="post-nav-item">下一篇</span>
+                                        <span class="post-nav-item">Next posts</span>
                                     </span>
                                     <span class="right arrow-icon flex-center">
                                         <i class="fas fa-chevron-right"></i>
@@ -353,15 +350,15 @@
 
     <div class="comments-container border-box">
         <div id="comments-anchor" class="comment-area-title border-box">
-            <i class="fas fa-comments"></i>&nbsp;评论
+            <i class="fas fa-comments"></i>&nbsp;Comments
         </div>
         <div class="comment-plugin-fail border-box">
-    <span class="fail-tip">评论插件加载失败</span>
-    <button class="reload keep-button">点击重新加载</button>
+    <span class="fail-tip">Comment plugin failed to load</span>
+    <button class="reload keep-button">Click to reload</button>
 </div>
 <div class="comment-plugin-loading flex-center border-box">
     <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
-    <span class="load-tip">正在加载评论插件</span>
+    <span class="load-tip">Loading comment plugin</span>
 </div>
 <script data-pjax>
   window.KeepCommentPlugin = {}
@@ -445,7 +442,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">等待硬盘到来之前</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">挂载的理解</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8A%A0%E8%A3%85SSD%E5%9B%BA%E6%80%81"><span class="nav-number">2.1.</span> <span class="nav-text">加装SSD固态</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%8C%82%E8%BD%BD%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">2.2.</span> <span class="nav-text">挂载相关命令</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">暂时的参考</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AD%89%E5%BE%85%E7%A1%AC%E7%9B%98%E5%88%B0%E6%9D%A5%E4%B9%8B%E5%89%8D"><span class="nav-number">1.</span> <span class="nav-text">等待硬盘到来之前</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%8C%82%E8%BD%BD%E7%9A%84%E7%90%86%E8%A7%A3"><span class="nav-number">2.</span> <span class="nav-text">挂载的理解</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8A%A0%E8%A3%85ssd%E5%9B%BA%E6%80%81"><span class="nav-number">2.1.</span> <span class="nav-text">加装SSD固态</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%8C%82%E8%BD%BD%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">2.2.</span> <span class="nav-text">挂载相关命令</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9A%82%E6%97%B6%E7%9A%84%E5%8F%82%E8%80%83"><span class="nav-number">3.</span> <span class="nav-text">暂时的参考</span></a></li></ol>
     </div>
 </div>
 
@@ -472,7 +469,7 @@
             </div>
 
             <div class="theme-info info-item default">
-                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+                Powered by&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;&&nbsp;Theme&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
             </div>
 
             
@@ -485,14 +482,14 @@
 
             
                 <span class="count-box border-box uv">
-                    <span class="item-type border-box">访客数</span>
+                    <span class="item-type border-box">Unique Visitor</span>
                     <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
                 </span>
             
 
             
                 <span class="count-box border-box pv">
-                    <span class="item-type border-box">访问量</span>
+                    <span class="item-type border-box">Page View</span>
                     <span class="item-value border-box pv" id="busuanzi_value_site_pv"></span>
                 </span>
             
@@ -598,7 +595,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">等待硬盘到来之前</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">挂载的理解</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8A%A0%E8%A3%85SSD%E5%9B%BA%E6%80%81"><span class="nav-number">2.1.</span> <span class="nav-text">加装SSD固态</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%8C%82%E8%BD%BD%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">2.2.</span> <span class="nav-text">挂载相关命令</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">暂时的参考</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AD%89%E5%BE%85%E7%A1%AC%E7%9B%98%E5%88%B0%E6%9D%A5%E4%B9%8B%E5%89%8D"><span class="nav-number">1.</span> <span class="nav-text">等待硬盘到来之前</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%8C%82%E8%BD%BD%E7%9A%84%E7%90%86%E8%A7%A3"><span class="nav-number">2.</span> <span class="nav-text">挂载的理解</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8A%A0%E8%A3%85ssd%E5%9B%BA%E6%80%81"><span class="nav-number">2.1.</span> <span class="nav-text">加装SSD固态</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%8C%82%E8%BD%BD%E7%9B%B8%E5%85%B3%E5%91%BD%E4%BB%A4"><span class="nav-number">2.2.</span> <span class="nav-text">挂载相关命令</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9A%82%E6%97%B6%E7%9A%84%E5%8F%82%E8%80%83"><span class="nav-number">3.</span> <span class="nav-text">暂时的参考</span></a></li></ol>
     </div>
 </div>
 

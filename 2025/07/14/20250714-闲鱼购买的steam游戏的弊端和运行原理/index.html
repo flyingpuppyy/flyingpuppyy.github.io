@@ -87,7 +87,7 @@
                                href="/"
                             >
                                 
-                                首页
+                                HOME
                             </a>
                         </li>
                     
@@ -97,7 +97,7 @@
                                href="/archives"
                             >
                                 
-                                归档
+                                ARCHIVES
                             </a>
                         </li>
                     
@@ -107,7 +107,7 @@
                                href="/categories"
                             >
                                 
-                                分类
+                                CATEGORIES
                             </a>
                         </li>
                     
@@ -130,21 +130,21 @@
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/"
-                    >首页</a>
+                    >HOME</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/archives"
-                    >归档</a>
+                    >ARCHIVES</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/categories"
-                    >分类</a>
+                    >CATEGORIES</a>
                 </li>
             
         </ul>
@@ -233,34 +233,51 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1>来源</h1>
-<p><a class="link"   target="_blank" rel="noopener" href="https://www.bilibili.com/opus/866452958431150130" >https://www.bilibili.com/opus/866452958431150130<i class="fas fa-external-link-alt"></i></a></p>
-<p><a class="link"   target="_blank" rel="noopener" href="https://www.bilibili.com/opus/912188403001327621" >https://www.bilibili.com/opus/912188403001327621<i class="fas fa-external-link-alt"></i></a></p>
-<h1>观点</h1>
+                    <h1 id="来源">来源</h1>
+<p>https://www.bilibili.com/opus/866452958431150130</p>
+<p>https://www.bilibili.com/opus/912188403001327621</p>
+<h1 id="观点">观点</h1>
 <h2 id="一">一</h2>
-<p>01 irm steamcdk.run|iex 行为分析 该指令访问域名为steamcdk.run的网页并执行其脚本 在脚本中检测了管理员权限 接着，脚本尝试获取 Steam 的安装路径，并检查 Windows Defender 是否正在运行。如果 Windows Defender 正在运行，则将 Steam 安装路径添加到 Windows Defender 的排除路径中。然后从所给链接下载steamworks.exe到steam目录中最后运行该程序</p>
-<p>02 steamworks.exe行为分析 查看steamworks.exe的信息,是一个C++应用程序，选择运行steamworks.exe,会强制退出steam平台的进程。</p>
-<p>接着steamworks.exe释放python支持库到临时文件夹中，其中background.jpg等3张图片是steam序列号激活游戏的界面 由于此时steam已强制退出,不难猜<strong>到该界面正是刚刚提到的临时文件夹中的图片绘制而成。</strong></p>
-<p>将某宝店家提供给我们的CDK提交,发现通过网络下载了文件2230650.zip 通过steamdb查询我们要激活的游戏TEVI,发现TEVI的ID正是2230650。</p>
+<p>01 irm steamcdk.run|iex 行为分析
+该指令访问域名为steamcdk.run的网页并执行其脚本 在脚本中检测了管理员权限
+接着，脚本尝试获取 Steam 的安装路径，并检查 Windows Defender
+是否正在运行。如果 Windows Defender 正在运行，则将 Steam 安装路径添加到
+Windows Defender
+的排除路径中。然后从所给链接下载steamworks.exe到steam目录中最后运行该程序</p>
+<p>02 steamworks.exe行为分析
+查看steamworks.exe的信息,是一个C++应用程序，选择运行steamworks.exe,会强制退出steam平台的进程。</p>
+<p>接着steamworks.exe释放python支持库到临时文件夹中，其中background.jpg等3张图片是steam序列号激活游戏的界面
+由于此时steam已强制退出,不难猜<strong>到该界面正是刚刚提到的临时文件夹中的图片绘制而成。</strong></p>
+<p>将某宝店家提供给我们的CDK提交,发现通过网络下载了文件2230650.zip
+通过steamdb查询我们要激活的游戏TEVI,发现TEVI的ID正是2230650。</p>
 <p>解压2230650.zip后得到的文件其中包含了TEVI的清单文件2230651_5704585057152086627.manifest和密钥文件。<strong>猜测是由steam免费入库工具SteamTools生成。</strong></p>
-<p>显然店家提供给我们的&quot;游戏CDK&quot;实际上是游戏的标识ID,通过该ID下载对应的游戏免费入库包。接着steamworks.exe将TEVI的清单文件2230651_5704585057152086627.manifest拷贝到steam目录下的depotcache文件夹中,并且修改了包括config.vdf在内的一部分配置文件</p>
-<p>03 User32.dll行为分析 显然User32.dll是为了劫持注入,在IDA中查看发现具有GreenLuma字符串。通过搜索引擎查找GreenLuma,发现这也是一个steam入库工具。显然steamworks.exe通过GreenLuma进行劫持注入,通过之前得到的TEVI的清单文件。2230651_5704585057152086627.manifest和密钥文件进行解锁 最后,弹出激活成功的窗口并重启steam</p>
-<p>总结：实际上这个东西是允许steamtools绕过Windows defender来修改steam的文件，然后用自带的虚假的登陆界面和激活界面来使玩家以为成功激活了游戏，而输入的“游戏代码”实际上是该游戏在Steam Tools的标识ID。所以归根结底就是通过一段代码免了以前还要下载Steam Tools这种免费入库方法，所以用的手段与以前那些廉价入库并没有变化。</p>
+<p>显然店家提供给我们的”游戏CDK”实际上是游戏的标识ID,通过该ID下载对应的游戏免费入库包。接着steamworks.exe将TEVI的清单文件2230651_5704585057152086627.manifest拷贝到steam目录下的depotcache文件夹中,并且修改了包括config.vdf在内的一部分配置文件</p>
+<p>03 User32.dll行为分析
+显然User32.dll是为了劫持注入,在IDA中查看发现具有GreenLuma字符串。通过搜索引擎查找GreenLuma,发现这也是一个steam入库工具。显然steamworks.exe通过GreenLuma进行劫持注入,通过之前得到的TEVI的清单文件。2230651_5704585057152086627.manifest和密钥文件进行解锁
+最后,弹出激活成功的窗口并重启steam</p>
+<p>总结：实际上这个东西是允许steamtools绕过Windows
+defender来修改steam的文件，然后用自带的虚假的登陆界面和激活界面来使玩家以为成功激活了游戏，而输入的“游戏代码”实际上是该游戏在Steam
+Tools的标识ID。所以归根结底就是通过一段代码免了以前还要下载Steam
+Tools这种免费入库方法，所以用的手段与以前那些廉价入库并没有变化。</p>
 <blockquote>
-<p>以上内容除总结外均转自看雪社区《steam伪激活码原理分析》 原作者：Sunako</p>
+<p>以上内容除总结外均转自看雪社区《steam伪激活码原理分析》
+原作者：Sunako</p>
 </blockquote>
-<h1>补救</h1>
-<h2 id="一-2">一</h2>
+<h1 id="补救">补救</h1>
+<h2 id="一-1">一</h2>
 <p>被坑+1，还好只是输了powershell命令，看到大家的提醒后提供自己的方法：</p>
-<ol>
+<ol type="1">
 <li>卸载steam并删除所有相关文件</li>
 <li>全盘搜索hid.dll文件并删除，一般是在steam文件夹下</li>
 <li>全盘搜索*.ps1/psc1/psm1三种类型的文件，搜索的时候上方会有搜索选项，选则修改日期为今天，将搜到的所有文件删除，我自己只搜到一个明显在输入powershell命令后看到的相关文件</li>
 <li>另外避雷🍑店铺“STEAM省钱小店”</li>
 </ol>
 <h2 id="二">二</h2>
-<p>可以用Geek Uninstaller卸载steam，卸载之后会自动扫描有关注册表文件和其他文件。可一键清除 <a class="link"   target="_blank" rel="noopener" href="http://geekuninstaller.com/download" >geekuninstaller.com/download<i class="fas fa-external-link-alt"></i></a> 贴上一个官方的地址，打开后下载左边的Free免费版即可</p>
-<h1>复盘</h1>
+<p>可以用Geek
+Uninstaller卸载steam，卸载之后会自动扫描有关注册表文件和其他文件。可一键清除
+geekuninstaller.com/download
+贴上一个官方的地址，打开后下载左边的Free免费版即可</p>
+<h1 id="复盘">复盘</h1>
 <p>玩游戏别省那三瓜两枣的，服</p>
 
                 </div>
@@ -291,7 +308,7 @@
                                     </span>
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20250731 中国火狐关闭but firefox继续用</span>
-                                        <span class="post-nav-item">上一篇</span>
+                                        <span class="post-nav-item">Prev posts</span>
                                     </span>
                                 </a>
                             </div>
@@ -305,7 +322,7 @@
                                 >
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20250518 AEP</span>
-                                        <span class="post-nav-item">下一篇</span>
+                                        <span class="post-nav-item">Next posts</span>
                                     </span>
                                     <span class="right arrow-icon flex-center">
                                         <i class="fas fa-chevron-right"></i>
@@ -322,15 +339,15 @@
 
     <div class="comments-container border-box">
         <div id="comments-anchor" class="comment-area-title border-box">
-            <i class="fas fa-comments"></i>&nbsp;评论
+            <i class="fas fa-comments"></i>&nbsp;Comments
         </div>
         <div class="comment-plugin-fail border-box">
-    <span class="fail-tip">评论插件加载失败</span>
-    <button class="reload keep-button">点击重新加载</button>
+    <span class="fail-tip">Comment plugin failed to load</span>
+    <button class="reload keep-button">Click to reload</button>
 </div>
 <div class="comment-plugin-loading flex-center border-box">
     <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
-    <span class="load-tip">正在加载评论插件</span>
+    <span class="load-tip">Loading comment plugin</span>
 </div>
 <script data-pjax>
   window.KeepCommentPlugin = {}
@@ -414,7 +431,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">观点</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80"><span class="nav-number">2.1.</span> <span class="nav-text">一</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">补救</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80-2"><span class="nav-number">3.1.</span> <span class="nav-text">一</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C"><span class="nav-number">3.2.</span> <span class="nav-text">二</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">复盘</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9D%A5%E6%BA%90"><span class="nav-number">1.</span> <span class="nav-text">来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A7%82%E7%82%B9"><span class="nav-number">2.</span> <span class="nav-text">观点</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80"><span class="nav-number">2.1.</span> <span class="nav-text">一</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A1%A5%E6%95%91"><span class="nav-number">3.</span> <span class="nav-text">补救</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80-1"><span class="nav-number">3.1.</span> <span class="nav-text">一</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C"><span class="nav-number">3.2.</span> <span class="nav-text">二</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%A4%8D%E7%9B%98"><span class="nav-number">4.</span> <span class="nav-text">复盘</span></a></li></ol>
     </div>
 </div>
 
@@ -441,7 +458,7 @@
             </div>
 
             <div class="theme-info info-item default">
-                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+                Powered by&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;&&nbsp;Theme&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
             </div>
 
             
@@ -454,14 +471,14 @@
 
             
                 <span class="count-box border-box uv">
-                    <span class="item-type border-box">访客数</span>
+                    <span class="item-type border-box">Unique Visitor</span>
                     <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
                 </span>
             
 
             
                 <span class="count-box border-box pv">
-                    <span class="item-type border-box">访问量</span>
+                    <span class="item-type border-box">Page View</span>
                     <span class="item-value border-box pv" id="busuanzi_value_site_pv"></span>
                 </span>
             
@@ -567,7 +584,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">观点</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80"><span class="nav-number">2.1.</span> <span class="nav-text">一</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">补救</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80-2"><span class="nav-number">3.1.</span> <span class="nav-text">一</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C"><span class="nav-number">3.2.</span> <span class="nav-text">二</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">复盘</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%9D%A5%E6%BA%90"><span class="nav-number">1.</span> <span class="nav-text">来源</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A7%82%E7%82%B9"><span class="nav-number">2.</span> <span class="nav-text">观点</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80"><span class="nav-number">2.1.</span> <span class="nav-text">一</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%A1%A5%E6%95%91"><span class="nav-number">3.</span> <span class="nav-text">补救</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80-1"><span class="nav-number">3.1.</span> <span class="nav-text">一</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C"><span class="nav-number">3.2.</span> <span class="nav-text">二</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%A4%8D%E7%9B%98"><span class="nav-number">4.</span> <span class="nav-text">复盘</span></a></li></ol>
     </div>
 </div>
 

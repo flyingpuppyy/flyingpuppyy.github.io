@@ -87,7 +87,7 @@
                                href="/"
                             >
                                 
-                                首页
+                                HOME
                             </a>
                         </li>
                     
@@ -97,7 +97,7 @@
                                href="/archives"
                             >
                                 
-                                归档
+                                ARCHIVES
                             </a>
                         </li>
                     
@@ -107,7 +107,7 @@
                                href="/categories"
                             >
                                 
-                                分类
+                                CATEGORIES
                             </a>
                         </li>
                     
@@ -130,21 +130,21 @@
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/"
-                    >首页</a>
+                    >HOME</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/archives"
-                    >归档</a>
+                    >ARCHIVES</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/categories"
-                    >分类</a>
+                    >CATEGORIES</a>
                 </li>
             
         </ul>
@@ -233,28 +233,35 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <p>在 Linux 系统中，加装硬盘后需要进行<strong>挂载</strong>，这是因为 Linux 将所有资源（包括硬件设备）视为文件，并组织在一个统一的目录树下。</p>
+                    <p>在 Linux 系统中，加装硬盘后需要进行<strong>挂载</strong>，这是因为
+Linux
+将所有资源（包括硬件设备）视为文件，并组织在一个统一的目录树下。</p>
 <p><strong>挂载是将新硬盘的文件系统连接到现有的目录结构中，使系统能够识别并访问硬盘上的数据。</strong></p>
 <p><strong>挂载的作用：</strong></p>
 <ul>
-<li>
-<p><strong>访问新硬盘的数据：</strong> 通过挂载，将新硬盘的文件系统与 Linux 的目录结构关联，用户可以通过指定的目录（挂载点）访问硬盘上的文件和数据。</p>
-</li>
-<li>
-<p><strong>统一管理文件系统：</strong> 挂载使得不同的存储设备（如硬盘、U 盘等）在同一目录树下呈现，方便用户管理和操作。</p>
-</li>
-<li>
-<p><strong>扩展存储空间：</strong> 通过挂载新硬盘，可以将其存储空间添加到系统中，满足更多的数据存储需求。</p>
-</li>
+<li><p><strong>访问新硬盘的数据：</strong>
+通过挂载，将新硬盘的文件系统与 Linux
+的目录结构关联，用户可以通过指定的目录（挂载点）访问硬盘上的文件和数据。</p></li>
+<li><p><strong>统一管理文件系统：</strong>
+挂载使得不同的存储设备（如硬盘、U
+盘等）在同一目录树下呈现，方便用户管理和操作。</p></li>
+<li><p><strong>扩展存储空间：</strong>
+通过挂载新硬盘，可以将其存储空间添加到系统中，满足更多的数据存储需求。</p></li>
 </ul>
-<h1>挂载的过程</h1>
-<ol>
-<li><strong>创建挂载点：</strong> 在系统中创建一个空目录，作为新硬盘的挂载点。例如，使用命令 <code>mkdir /mnt/mydisk</code> 创建一个挂载点。</li>
-<li><strong>执行挂载操作：</strong> 使用 <code>mount</code> 命令将新硬盘的分区挂载到创建的挂载点上。例如，<code>mount /dev/sdb1 /mnt/mydisk</code>。</li>
-<li><strong>访问硬盘数据：</strong> 挂载完成后，用户可以通过挂载点目录 <code>/mnt/mydisk</code> 访问新硬盘上的数据。</li>
+<h1 id="挂载的过程">挂载的过程</h1>
+<ol type="1">
+<li><strong>创建挂载点：</strong>
+在系统中创建一个空目录，作为新硬盘的挂载点。例如，使用命令
+<code>mkdir /mnt/mydisk</code> 创建一个挂载点。</li>
+<li><strong>执行挂载操作：</strong> 使用 <code>mount</code>
+命令将新硬盘的分区挂载到创建的挂载点上。例如，<code>mount /dev/sdb1 /mnt/mydisk</code>。</li>
+<li><strong>访问硬盘数据：</strong> 挂载完成后，用户可以通过挂载点目录
+<code>/mnt/mydisk</code> 访问新硬盘上的数据。</li>
 </ol>
-<p>需要注意的是，挂载操作通常需要管理员权限，执行相关命令时应确保具有足够的权限。此外，为了在系统重启后自动挂载新硬盘，可以将挂载信息添加到 <code>/etc/fstab</code> 文件中。</p>
-<p>总之，挂载是 Linux 系统中将新硬盘或其他存储设备整合到现有文件系统中的必要步骤，确保系统能够正确识别和使用新添加的存储资源。</p>
+<p>需要注意的是，挂载操作通常需要管理员权限，执行相关命令时应确保具有足够的权限。此外，为了在系统重启后自动挂载新硬盘，可以将挂载信息添加到
+<code>/etc/fstab</code> 文件中。</p>
+<p>总之，挂载是 Linux
+系统中将新硬盘或其他存储设备整合到现有文件系统中的必要步骤，确保系统能够正确识别和使用新添加的存储资源。</p>
 
                 </div>
                 
@@ -284,7 +291,7 @@
                                     </span>
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20241224 jetson-agx-Xavier yolov5配置大点</span>
-                                        <span class="post-nav-item">上一篇</span>
+                                        <span class="post-nav-item">Prev posts</span>
                                     </span>
                                 </a>
                             </div>
@@ -298,7 +305,7 @@
                                 >
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20241224 固态硬盘分类 参数 采购</span>
-                                        <span class="post-nav-item">下一篇</span>
+                                        <span class="post-nav-item">Next posts</span>
                                     </span>
                                     <span class="right arrow-icon flex-center">
                                         <i class="fas fa-chevron-right"></i>
@@ -315,15 +322,15 @@
 
     <div class="comments-container border-box">
         <div id="comments-anchor" class="comment-area-title border-box">
-            <i class="fas fa-comments"></i>&nbsp;评论
+            <i class="fas fa-comments"></i>&nbsp;Comments
         </div>
         <div class="comment-plugin-fail border-box">
-    <span class="fail-tip">评论插件加载失败</span>
-    <button class="reload keep-button">点击重新加载</button>
+    <span class="fail-tip">Comment plugin failed to load</span>
+    <button class="reload keep-button">Click to reload</button>
 </div>
 <div class="comment-plugin-loading flex-center border-box">
     <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
-    <span class="load-tip">正在加载评论插件</span>
+    <span class="load-tip">Loading comment plugin</span>
 </div>
 <script data-pjax>
   window.KeepCommentPlugin = {}
@@ -407,7 +414,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">挂载的过程</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%8C%82%E8%BD%BD%E7%9A%84%E8%BF%87%E7%A8%8B"><span class="nav-number">1.</span> <span class="nav-text">挂载的过程</span></a></li></ol>
     </div>
 </div>
 
@@ -434,7 +441,7 @@
             </div>
 
             <div class="theme-info info-item default">
-                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+                Powered by&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;&&nbsp;Theme&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
             </div>
 
             
@@ -447,14 +454,14 @@
 
             
                 <span class="count-box border-box uv">
-                    <span class="item-type border-box">访客数</span>
+                    <span class="item-type border-box">Unique Visitor</span>
                     <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
                 </span>
             
 
             
                 <span class="count-box border-box pv">
-                    <span class="item-type border-box">访问量</span>
+                    <span class="item-type border-box">Page View</span>
                     <span class="item-value border-box pv" id="busuanzi_value_site_pv"></span>
                 </span>
             
@@ -560,7 +567,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">挂载的过程</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%8C%82%E8%BD%BD%E7%9A%84%E8%BF%87%E7%A8%8B"><span class="nav-number">1.</span> <span class="nav-text">挂载的过程</span></a></li></ol>
     </div>
 </div>
 

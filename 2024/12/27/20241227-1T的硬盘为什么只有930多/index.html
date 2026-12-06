@@ -87,7 +87,7 @@
                                href="/"
                             >
                                 
-                                首页
+                                HOME
                             </a>
                         </li>
                     
@@ -97,7 +97,7 @@
                                href="/archives"
                             >
                                 
-                                归档
+                                ARCHIVES
                             </a>
                         </li>
                     
@@ -107,7 +107,7 @@
                                href="/categories"
                             >
                                 
-                                分类
+                                CATEGORIES
                             </a>
                         </li>
                     
@@ -130,21 +130,21 @@
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/"
-                    >首页</a>
+                    >HOME</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/archives"
-                    >归档</a>
+                    >ARCHIVES</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/categories"
-                    >分类</a>
+                    >CATEGORIES</a>
                 </li>
             
         </ul>
@@ -242,8 +242,9 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1>这种说法</h1>
-<p>如果十进制就1TB=1000G，如果<a class="link"   target="_blank" rel="noopener" href="https://zhida.zhihu.com/search?content_id=403670081&amp;content_type=Answer&amp;match_order=1&amp;q=%E4%BA%8C%E8%BF%9B%E5%88%B6&amp;zhida_source=entity" >二进制<i class="fas fa-external-link-alt"></i></a>就1TB=1024G，不过实质上移动硬盘显示不会有1000G，而是900多G少20%左右，这个是很正常的!</p>
+                    <h1 id="这种说法">这种说法</h1>
+<p>如果十进制就1TB=1000G，如果<a class="link" 
+ target="_blank" rel="noopener" href="https://zhida.zhihu.com/search?content_id=403670081&amp;content_type=Answer&amp;match_order=1&amp;q=二进制&amp;zhida_source=entity" >二进制<i class="fas fa-external-link-alt"></i></a>就1TB=1024G，不过实质上移动硬盘显示不会有1000G，而是900多G少20%左右，这个是很正常的!</p>
 <p>看下以下详细解析就明白了！</p>
 <p>1、1TB理论值：</p>
 <p>1TB=1024G</p>
@@ -255,34 +256,50 @@
 <p>1TB=1000X0.9313GB=931G（约值）</p>
 <blockquote>
 <p>作者：易我分区管理</p>
-<p>链接：<a class="link"   target="_blank" rel="noopener" href="https://www.zhihu.com/question/478492392/answer/2054736352" >https://www.zhihu.com/question/478492392/answer/2054736352<i class="fas fa-external-link-alt"></i></a></p>
+<p>链接：https://www.zhihu.com/question/478492392/answer/2054736352</p>
 <p>来源：知乎</p>
 <p>著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。</p>
 </blockquote>
-<h1>第二种说法</h1>
-<p>硬盘厂商说的1tb是1000进制，是从机械硬盘传下来的计算方式,windows上面的1tb实际上该叫tib，GB同理该叫GIB,它们是1024进制，1GB/1GIB=1000X1000X1000byte除以1024x1024x1024byte=0.931, 所以1tb=1000x0.931GIB=931GIB, 这是厂商所说的计算方式不同。</p>
+<h1 id="第二种说法">第二种说法</h1>
+<p>硬盘厂商说的1tb是1000进制，是从机械硬盘传下来的计算方式,windows上面的1tb实际上该叫tib，GB同理该叫GIB,它们是1024进制，1GB/1GIB=1000X1000X1000byte除以1024x1024x1024byte=0.931,
+所以1tb=1000x0.931GIB=931GIB, 这是厂商所说的计算方式不同。</p>
 <p>1t硬盘还有一种方案是按照1tb=1024x0.931=953GIB给的容量，但其实这些只是厂商拿来向用户解释的，比如有人不懂，然后买了硬盘后说容量不够，厂商就可以拿这些计算方式来解释。</p>
-<p>但实际上厂商的硬盘并没有偷工减料, 一般1tb都是1024gib，那为什么我们拿到的硬盘只有953或者931GIB呢，实际<strong>上少的那部分是被拿去做op空间了，op越大，硬盘性能越强，寿命越长，但对应的用户容量会变小</strong>，所以1t常见的931和953两种方案，只是厂商权衡容量和寿命的结果，即分别有71g和93g的op空间，厂商可以任意配置op空间，有些企业级硬盘为了安全性，甚至可以达到一半的op空间，即1t容量，只有一半可以用</p>
-<h1>SSD的OP空间</h1>
-<p>来源：<a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_40343504/article/details/83145713" >https://blog.csdn.net/weixin_40343504/article/details/83145713<i class="fas fa-external-link-alt"></i></a></p>
-<hr>
+<p>但实际上厂商的硬盘并没有偷工减料,
+一般1tb都是1024gib，那为什么我们拿到的硬盘只有953或者931GIB呢，实际<strong>上少的那部分是被拿去做op空间了，op越大，硬盘性能越强，寿命越长，但对应的用户容量会变小</strong>，所以1t常见的931和953两种方案，只是厂商权衡容量和寿命的结果，即分别有71g和93g的op空间，厂商可以任意配置op空间，有些企业级硬盘为了安全性，甚至可以达到一半的op空间，即1t容量，只有一半可以用</p>
+<h1 id="ssd的op空间">SSD的OP空间</h1>
+<p>来源：https://blog.csdn.net/weixin_40343504/article/details/83145713</p>
+<hr />
 <p>当你买了一块SSD，有没有发现其实你得到的容量并不是SSD标称的容量。比如你买的是128GB的SSD，你的得到的可使用容量肯定小于128GB，一般在120GB，甚至更小。到底是谁“偷”走了本应该属于你的容量呢？经过不懈努力，警察蜀黍已经找到“真凶”，就是OP，全称<strong>Over-Provisioning</strong>，中文名字叫做“预留空间”。</p>
 <p><strong>1. 预留空间OP是什么？</strong></p>
 <p>当一块SSD的数据写满时，需要额外的空间在启动垃圾回收之前接受新写入的数据，这块额外的空间，我们就称为预留空间。当然，这块预留空间是对用户不可见的。</p>
 <p>预留空间主要分为两个部分：</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271450478.png"  alt="image-20241227145018415"></p>
+<figure>
+<img 
+ src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271450478.png" 
+alt="image-20241227145018415" >
+<figcaption aria-hidden="true">image-20241227145018415</figcaption>
+</figure>
 <p>1)由于标称容量与NAND闪存计算差异造成的本征预留空间OP1。==市场上SSD标称的容量是按照千进制（1000）==来计算的，</p>
 <p>但是NAND闪存的容量是按照1024计算的。我们简单列个式子计算一下：</p>
 <blockquote>
-<p>市场SSD标称 1GB(GigaByte)= 1000MB= 1000<em>1000KB= 1000</em>1000<em>1000Byte= 10^9Byte (1,000,000,000Byte).</em></p>
-<p>NAND闪存 1GB(GibiByte)= 1024MB= 1024<em>1024KB =1024</em>1024*1024Byte =2^30Byte (1,073,741,824Byte).</p>
+<p>市场SSD标称 1GB(GigaByte)= 1000MB= 1000<em>1000KB=
+1000</em>1000<em>1000Byte= 10^9Byte (1,000,000,000Byte).</em></p>
+<p>NAND闪存 1GB(GibiByte)= 1024MB= 1024<em>1024KB
+=1024</em>1024*1024Byte =2^30Byte (1,073,741,824Byte).</p>
 </blockquote>
 <p>这两个计算方式之间正好相差7.37%。所以说SSD本征的预留空间就有7.37%。</p>
 <p>2）SSD由于性能要求而预留空间OP2，这部分也是标称OP。</p>
-<p>这个部分预留空间主要用于垃圾回收GC，存储SSD主控的固件（Firmware），备用数据块（Spare Blocks)等。</p>
+<p>这个部分预留空间主要用于垃圾回收GC，存储SSD主控的固件（Firmware），备用数据块（Spare
+Blocks)等。</p>
 <p>标称预留空间OP=（SSD物理总容量-用户数据空间）/用户数据空间</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271451325.png"  alt="image-20241227145103271"></p>
-<p>从上面这个表格中我们看到标称预留空间（Marketed OP）为0%的时候，其实这时的内部仍然有7%的本征预留空间。</p>
+<figure>
+<img 
+ src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271451325.png" 
+alt="image-20241227145103271" >
+<figcaption aria-hidden="true">image-20241227145103271</figcaption>
+</figure>
+<p>从上面这个表格中我们看到标称预留空间（Marketed
+OP）为0%的时候，其实这时的内部仍然有7%的本征预留空间。</p>
 <p><strong>2. 预留空间OP有什么好处？</strong></p>
 <p>预留空间牺牲了用户数据空间，那TA要是再没有什么好处，用户就真的要崩溃咯。</p>
 <p>其实预留空间OP的好处有很多：</p>
@@ -292,17 +309,29 @@
 <p>写放大WA这个名词最早是Intel和SiliconSystems在2008年提出。</p>
 <p>写放大的计算方法：</p>
 <p>WA=最终写入闪存的数据量/Host写入的数据量</p>
-<p>举个简单的例子：当Host要写入4KB数据时，最坏的状况就是一个数据块中没有可用空间，但是呢，这个数据块中有一些无效数据内容能够被擦除，这时主控的做法就是，把这个数据块中全部的数据搬到缓存，然后擦除这个块，在缓存里update整个数据块的内容，更新完成后，把最新的数据搬回数据块，整个操作造成的写放大: Host只需写4K数据，却带来了整个数据块（假设1024KB）的写操作，写放大就等于1024/4=256倍。</p>
+<p>举个简单的例子：当Host要写入4KB数据时，最坏的状况就是一个数据块中没有可用空间，但是呢，这个数据块中有一些无效数据内容能够被擦除，这时主控的做法就是，把这个数据块中全部的数据搬到缓存，然后擦除这个块，在缓存里update整个数据块的内容，更新完成后，把最新的数据搬回数据块，整个操作造成的写放大:
+Host只需写4K数据，却带来了整个数据块（假设1024KB）的写操作，写放大就等于1024/4=256倍。</p>
 <p>3）增加闪存使用寿命</p>
 <p>减少数据的搬迁，就是减少NAND闪存的读写次数，增加使用寿命。</p>
 <p>4）数据保护</p>
-<p>主要提供ECC之外的数据保护，比如R.A.I.S.E.(Redundant Array of Independent Silicon Elements)，由于用的少，这里就不详细介绍了。</p>
+<p>主要提供ECC之外的数据保护，比如R.A.I.S.E.(Redundant Array of
+Independent Silicon Elements)，由于用的少，这里就不详细介绍了。</p>
 <p><strong>3. 数据说话</strong></p>
 <p>用真实的测试数据来看看预留空间对SSD性能的影响。</p>
 <p>1）128KB持续写与预留空间OP的关系</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271451098.png"  alt="image-20241227145145048"></p>
+<figure>
+<img 
+ src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271451098.png" 
+alt="image-20241227145145048" >
+<figcaption aria-hidden="true">image-20241227145145048</figcaption>
+</figure>
 <p>2）4KB随机写与预留空间OP的关系</p>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271452791.png"  alt="image-20241227145201736"></p>
+<figure>
+<img 
+ src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202412271452791.png" 
+alt="image-20241227145201736" >
+<figcaption aria-hidden="true">image-20241227145201736</figcaption>
+</figure>
 
                 </div>
                 
@@ -332,7 +361,7 @@
                                     </span>
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20241230 代理的几种模式</span>
-                                        <span class="post-nav-item">上一篇</span>
+                                        <span class="post-nav-item">Prev posts</span>
                                     </span>
                                 </a>
                             </div>
@@ -346,7 +375,7 @@
                                 >
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20241227 帅</span>
-                                        <span class="post-nav-item">下一篇</span>
+                                        <span class="post-nav-item">Next posts</span>
                                     </span>
                                     <span class="right arrow-icon flex-center">
                                         <i class="fas fa-chevron-right"></i>
@@ -363,15 +392,15 @@
 
     <div class="comments-container border-box">
         <div id="comments-anchor" class="comment-area-title border-box">
-            <i class="fas fa-comments"></i>&nbsp;评论
+            <i class="fas fa-comments"></i>&nbsp;Comments
         </div>
         <div class="comment-plugin-fail border-box">
-    <span class="fail-tip">评论插件加载失败</span>
-    <button class="reload keep-button">点击重新加载</button>
+    <span class="fail-tip">Comment plugin failed to load</span>
+    <button class="reload keep-button">Click to reload</button>
 </div>
 <div class="comment-plugin-loading flex-center border-box">
     <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
-    <span class="load-tip">正在加载评论插件</span>
+    <span class="load-tip">Loading comment plugin</span>
 </div>
 <script data-pjax>
   window.KeepCommentPlugin = {}
@@ -455,7 +484,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">这种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">第二种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">SSD的OP空间</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%BF%99%E7%A7%8D%E8%AF%B4%E6%B3%95"><span class="nav-number">1.</span> <span class="nav-text">这种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%BA%8C%E7%A7%8D%E8%AF%B4%E6%B3%95"><span class="nav-number">2.</span> <span class="nav-text">第二种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#ssd%E7%9A%84op%E7%A9%BA%E9%97%B4"><span class="nav-number">3.</span> <span class="nav-text">SSD的OP空间</span></a></li></ol>
     </div>
 </div>
 
@@ -482,7 +511,7 @@
             </div>
 
             <div class="theme-info info-item default">
-                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+                Powered by&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;&&nbsp;Theme&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
             </div>
 
             
@@ -495,14 +524,14 @@
 
             
                 <span class="count-box border-box uv">
-                    <span class="item-type border-box">访客数</span>
+                    <span class="item-type border-box">Unique Visitor</span>
                     <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
                 </span>
             
 
             
                 <span class="count-box border-box pv">
-                    <span class="item-type border-box">访问量</span>
+                    <span class="item-type border-box">Page View</span>
                     <span class="item-value border-box pv" id="busuanzi_value_site_pv"></span>
                 </span>
             
@@ -608,7 +637,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">这种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">第二种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">SSD的OP空间</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E8%BF%99%E7%A7%8D%E8%AF%B4%E6%B3%95"><span class="nav-number">1.</span> <span class="nav-text">这种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%BA%8C%E7%A7%8D%E8%AF%B4%E6%B3%95"><span class="nav-number">2.</span> <span class="nav-text">第二种说法</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#ssd%E7%9A%84op%E7%A9%BA%E9%97%B4"><span class="nav-number">3.</span> <span class="nav-text">SSD的OP空间</span></a></li></ol>
     </div>
 </div>
 

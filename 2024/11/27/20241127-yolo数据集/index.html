@@ -87,7 +87,7 @@
                                href="/"
                             >
                                 
-                                首页
+                                HOME
                             </a>
                         </li>
                     
@@ -97,7 +97,7 @@
                                href="/archives"
                             >
                                 
-                                归档
+                                ARCHIVES
                             </a>
                         </li>
                     
@@ -107,7 +107,7 @@
                                href="/categories"
                             >
                                 
-                                分类
+                                CATEGORIES
                             </a>
                         </li>
                     
@@ -130,21 +130,21 @@
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/"
-                    >首页</a>
+                    >HOME</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/archives"
-                    >归档</a>
+                    >ARCHIVES</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/categories"
-                    >分类</a>
+                    >CATEGORIES</a>
                 </li>
             
         </ul>
@@ -233,25 +233,37 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1>数据集</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202411281351541.png"  alt="image-20241128135119417"></p>
+                    <h1 id="数据集">数据集</h1>
+<figure>
+<img 
+ src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202411281351541.png" 
+alt="image-20241128135119417" >
+<figcaption aria-hidden="true">image-20241128135119417</figcaption>
+</figure>
 <blockquote>
-<p><a class="link"   target="_blank" rel="noopener" href="https://github.com/ultralytics/yolov5" >https://github.com/ultralytics/yolov5<i class="fas fa-external-link-alt"></i></a></p>
+<p>https://github.com/ultralytics/yolov5</p>
 <blockquote>
 <p>里面有一些详细数据集制作的方式</p>
 <p>make sense：半自动化测试集软件</p>
 </blockquote>
 </blockquote>
 <ul>
-<li>
-<p>组织数据集目录</p>
-<h3 id="2-3-整理目录">2.3 整理目录</h3>
-<p>根据下面的示例整理列车和阀的图像和标签。YOLOv5 假定 <code>/coco128</code> 在 <code>/datasets</code> 通讯录 <strong>邻接</strong> 的 <code>/yolov5</code> 目录。 <strong>YOLOv5 为每个图像自动定位标签</strong> 的最后一个实例 <code>/images/</code> 在每个图像路径中使用 <code>/labels/</code>.例如</p>
-</li>
+<li><p>组织数据集目录</p>
+<h3 id="整理目录">2.3 整理目录</h3>
+<p>根据下面的示例整理列车和阀的图像和标签。YOLOv5 假定
+<code>/coco128</code> 在 <code>/datasets</code> 通讯录
+<strong>邻接</strong> 的 <code>/yolov5</code> 目录。 <strong>YOLOv5
+为每个图像自动定位标签</strong> 的最后一个实例 <code>/images/</code>
+在每个图像路径中使用 <code>/labels/</code>.例如</p></li>
 </ul>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">../datasets/coco128/images/im0.jpg  # image</span><br><span class="line">../datasets/coco128/labels/im0.txt  # label</span><br></pre></td></tr></table></figure>
-<h1>Object Detection</h1>
-<p><img   src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202411281539795.png"  alt="image-20241128153923659"></p>
+<h1 id="object-detection">Object Detection</h1>
+<figure>
+<img 
+ src="https://raw.githubusercontent.com/flyingpuppyy/pic/main/images/202411281539795.png" 
+alt="image-20241128153923659" >
+<figcaption aria-hidden="true">image-20241128153923659</figcaption>
+</figure>
 
                 </div>
                 
@@ -281,7 +293,7 @@
                                     </span>
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20241129 端口映射</span>
-                                        <span class="post-nav-item">上一篇</span>
+                                        <span class="post-nav-item">Prev posts</span>
                                     </span>
                                 </a>
                             </div>
@@ -295,7 +307,7 @@
                                 >
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20241127 YOLO</span>
-                                        <span class="post-nav-item">下一篇</span>
+                                        <span class="post-nav-item">Next posts</span>
                                     </span>
                                     <span class="right arrow-icon flex-center">
                                         <i class="fas fa-chevron-right"></i>
@@ -312,15 +324,15 @@
 
     <div class="comments-container border-box">
         <div id="comments-anchor" class="comment-area-title border-box">
-            <i class="fas fa-comments"></i>&nbsp;评论
+            <i class="fas fa-comments"></i>&nbsp;Comments
         </div>
         <div class="comment-plugin-fail border-box">
-    <span class="fail-tip">评论插件加载失败</span>
-    <button class="reload keep-button">点击重新加载</button>
+    <span class="fail-tip">Comment plugin failed to load</span>
+    <button class="reload keep-button">Click to reload</button>
 </div>
 <div class="comment-plugin-loading flex-center border-box">
     <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
-    <span class="load-tip">正在加载评论插件</span>
+    <span class="load-tip">Loading comment plugin</span>
 </div>
 <script data-pjax>
   window.KeepCommentPlugin = {}
@@ -404,7 +416,7 @@
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">数据集</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#2-3-%E6%95%B4%E7%90%86%E7%9B%AE%E5%BD%95"><span class="nav-number">1.0.1.</span> <span class="nav-text">2.3 整理目录</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">Object Detection</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E9%9B%86"><span class="nav-number">1.</span> <span class="nav-text">数据集</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B4%E7%90%86%E7%9B%AE%E5%BD%95"><span class="nav-number">1.0.1.</span> <span class="nav-text">2.3 整理目录</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#object-detection"><span class="nav-number">2.</span> <span class="nav-text">Object Detection</span></a></li></ol>
     </div>
 </div>
 
@@ -431,7 +443,7 @@
             </div>
 
             <div class="theme-info info-item default">
-                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+                Powered by&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;&&nbsp;Theme&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
             </div>
 
             
@@ -444,14 +456,14 @@
 
             
                 <span class="count-box border-box uv">
-                    <span class="item-type border-box">访客数</span>
+                    <span class="item-type border-box">Unique Visitor</span>
                     <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
                 </span>
             
 
             
                 <span class="count-box border-box pv">
-                    <span class="item-type border-box">访问量</span>
+                    <span class="item-type border-box">Page View</span>
                     <span class="item-value border-box pv" id="busuanzi_value_site_pv"></span>
                 </span>
             
@@ -557,7 +569,7 @@
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">数据集</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#2-3-%E6%95%B4%E7%90%86%E7%9B%AE%E5%BD%95"><span class="nav-number">1.0.1.</span> <span class="nav-text">2.3 整理目录</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">Object Detection</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E9%9B%86"><span class="nav-number">1.</span> <span class="nav-text">数据集</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B4%E7%90%86%E7%9B%AE%E5%BD%95"><span class="nav-number">1.0.1.</span> <span class="nav-text">2.3 整理目录</span></a></li></ol></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#object-detection"><span class="nav-number">2.</span> <span class="nav-text">Object Detection</span></a></li></ol>
     </div>
 </div>
 

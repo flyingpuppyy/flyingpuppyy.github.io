@@ -87,7 +87,7 @@
                                href="/"
                             >
                                 
-                                首页
+                                HOME
                             </a>
                         </li>
                     
@@ -97,7 +97,7 @@
                                href="/archives"
                             >
                                 
-                                归档
+                                ARCHIVES
                             </a>
                         </li>
                     
@@ -107,7 +107,7 @@
                                href="/categories"
                             >
                                 
-                                分类
+                                CATEGORIES
                             </a>
                         </li>
                     
@@ -130,21 +130,21 @@
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/"
-                    >首页</a>
+                    >HOME</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/archives"
-                    >归档</a>
+                    >ARCHIVES</a>
                 </li>
             
                 
                 <li class="drawer-menu-item flex-center">
                     <a class=""
                        href="/categories"
-                    >分类</a>
+                    >CATEGORIES</a>
                 </li>
             
         </ul>
@@ -233,23 +233,21 @@
                 <div class="post-content keep-markdown-body">
                     
 
-                    <h1>第一篇文章</h1>
-<p>原文链接：<a class="link"   target="_blank" rel="noopener" href="https://blog.csdn.net/super828/article/details/127839649" >https://blog.csdn.net/super828/article/details/127839649<i class="fas fa-external-link-alt"></i></a></p>
+                    <h1 id="第一篇文章">第一篇文章</h1>
+<p>原文链接：https://blog.csdn.net/super828/article/details/127839649</p>
 <p>上一篇文章我们成功编译了一个单文件，对于文件数量比较少的工程，这种方法还可以，但是如果文件非常对，到几百几千个文件，那这种通过终端使用GCC的方法显然不靠谱。</p>
 <p>这就引出了一个方法，利用一个编辑好的文件，可以按照提前规定的路径及方式编译源码文件，每次编译只要执行这个文件就可以了。然后工程师就实现了这个想法，这个文件就是本文要说的Makefile。</p>
 <p>当然大家要是习惯IDE编程，可能也都没太注意这个文件，但是事实上IDE也是有这么个文件，只不过已经被封装在图形界面之后了。但是既然我们之后要使用Linux编程，自然有需求去学习下Makefile的。</p>
-<h2 id="正文：">正文：</h2>
+<h2 id="正文">正文：</h2>
 <p><strong>这里以多个C文件为例子：main.c delay.c rtc.c</strong></p>
 <blockquote>
 <p>下面整个过程注意观察makefile解决了什么问题</p>
 </blockquote>
 <p>Makefile由来</p>
 <p>1.第一步先对其进行编译：这步的意思是对三个C文件进行编译，生成的可执行文件名字为main。</p>
-<pre><code>gcc main.c delay.c rtc.c -o main
-</code></pre>
+<pre><code>gcc main.c delay.c rtc.c -o main</code></pre>
 <p>2.需要验证这个执行文件的话。</p>
-<pre><code>./main
-</code></pre>
+<pre><code>./main</code></pre>
 <p>3.上述这个方法有一个很明显的问题，现在文件比较少，每次修改编译时间成本不明显，但是如果文件非常多的情况下，这种每次都一起编译的方式就会非常慢。</p>
 <p>所以我们想要的行为当然是，每次修改那个文件，就编译这个文件。</p>
 <p>下边的命令是先把文件编译为.o文件，-c 参数是只编译不链接。</p>
@@ -260,22 +258,23 @@ gcc -c delay.c
 
 gcc -c rtc.c
 
-gcc main.o delay.o rtc.o -o main
-</code></pre>
+gcc main.o delay.o rtc.o -o main</code></pre>
 <p>之后比如delay.c文件被修改，只需要单独编译delay.c即可。</p>
 <pre><code>gcc -c delay.c
 
-gcc main.o delay.o rtc.o -o main
-</code></pre>
+gcc main.o delay.o rtc.o -o main</code></pre>
 <p>4.然后这又引出一个问题，文件比较多的情况，我们根本不可能记得哪些文件修改过；</p>
 <p><strong>因此我们需要一个工具；</strong></p>
-<p><strong>1、如果工程没有编译过，那么工程中的所有.c 文件都要被编译并且链接成可执行程序。</strong></p>
-<p><strong>2、如果工程中只有个别 C 文件被修改了，那么只编译这些被修改的 C 文件即可。</strong></p>
-<p><strong>3、如果工程的头文件被修改了，那么我们需要编译所有引用这个头文件的 C 文件，并且链接成可执行文件。</strong></p>
+<p><strong>1、如果工程没有编译过，那么工程中的所有.c
+文件都要被编译并且链接成可执行程序。</strong></p>
+<p><strong>2、如果工程中只有个别 C 文件被修改了，那么只编译这些被修改的
+C 文件即可。</strong></p>
+<p><strong>3、如果工程的头文件被修改了，那么我们需要编译所有引用这个头文件的
+C 文件，并且链接成可执行文件。</strong></p>
 <p>然后这个工具就是Makefile，这也是Makefile的一个简单地发展过程。</p>
-<h1>makefiel 20241120了解</h1>
-<p><a class="link"   target="_blank" rel="noopener" href="https://seisman.github.io/how-to-write-makefile/overview.html" >https://seisman.github.io/how-to-write-makefile/overview.html<i class="fas fa-external-link-alt"></i></a></p>
-<p>F:\companyall\s57\product\ecdis-3.0\configure</p>
+<h1 id="makefiel-20241120了解">makefiel 20241120了解</h1>
+<p>https://seisman.github.io/how-to-write-makefile/overview.html</p>
+<p>F:</p>
 
                 </div>
                 
@@ -305,7 +304,7 @@ gcc main.o delay.o rtc.o -o main
                                     </span>
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20240719 qgis&amp;&amp;qt 安装</span>
-                                        <span class="post-nav-item">上一篇</span>
+                                        <span class="post-nav-item">Prev posts</span>
                                     </span>
                                 </a>
                             </div>
@@ -319,7 +318,7 @@ gcc main.o delay.o rtc.o -o main
                                 >
                                     <span class="title flex-center">
                                         <span class="post-nav-title-item text-ellipsis">20240717 基于QT的电子海图的实现与开发</span>
-                                        <span class="post-nav-item">下一篇</span>
+                                        <span class="post-nav-item">Next posts</span>
                                     </span>
                                     <span class="right arrow-icon flex-center">
                                         <i class="fas fa-chevron-right"></i>
@@ -336,15 +335,15 @@ gcc main.o delay.o rtc.o -o main
 
     <div class="comments-container border-box">
         <div id="comments-anchor" class="comment-area-title border-box">
-            <i class="fas fa-comments"></i>&nbsp;评论
+            <i class="fas fa-comments"></i>&nbsp;Comments
         </div>
         <div class="comment-plugin-fail border-box">
-    <span class="fail-tip">评论插件加载失败</span>
-    <button class="reload keep-button">点击重新加载</button>
+    <span class="fail-tip">Comment plugin failed to load</span>
+    <button class="reload keep-button">Click to reload</button>
 </div>
 <div class="comment-plugin-loading flex-center border-box">
     <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
-    <span class="load-tip">正在加载评论插件</span>
+    <span class="load-tip">Loading comment plugin</span>
 </div>
 <script data-pjax>
   window.KeepCommentPlugin = {}
@@ -428,7 +427,7 @@ gcc main.o delay.o rtc.o -o main
             <div class="pc-post-toc right-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">第一篇文章</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%AD%A3%E6%96%87%EF%BC%9A"><span class="nav-number">1.1.</span> <span class="nav-text">正文：</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">makefiel 20241120了解</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0"><span class="nav-number">1.</span> <span class="nav-text">第一篇文章</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%AD%A3%E6%96%87"><span class="nav-number">1.1.</span> <span class="nav-text">正文：</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#makefiel-20241120%E4%BA%86%E8%A7%A3"><span class="nav-number">2.</span> <span class="nav-text">makefiel 20241120了解</span></a></li></ol>
     </div>
 </div>
 
@@ -455,7 +454,7 @@ gcc main.o delay.o rtc.o -o main
             </div>
 
             <div class="theme-info info-item default">
-                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+                Powered by&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;&&nbsp;Theme&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
             </div>
 
             
@@ -468,14 +467,14 @@ gcc main.o delay.o rtc.o -o main
 
             
                 <span class="count-box border-box uv">
-                    <span class="item-type border-box">访客数</span>
+                    <span class="item-type border-box">Unique Visitor</span>
                     <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
                 </span>
             
 
             
                 <span class="count-box border-box pv">
-                    <span class="item-type border-box">访问量</span>
+                    <span class="item-type border-box">Page View</span>
                     <span class="item-value border-box pv" id="busuanzi_value_site_pv"></span>
                 </span>
             
@@ -581,7 +580,7 @@ gcc main.o delay.o rtc.o -o main
             <div class="tablet-post-toc">
                 <div class="post-toc-wrap border-box">
     <div class="post-toc border-box">
-        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">第一篇文章</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%AD%A3%E6%96%87%EF%BC%9A"><span class="nav-number">1.1.</span> <span class="nav-text">正文：</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">makefiel 20241120了解</span></a></li></ol>
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0"><span class="nav-number">1.</span> <span class="nav-text">第一篇文章</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%AD%A3%E6%96%87"><span class="nav-number">1.1.</span> <span class="nav-text">正文：</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#makefiel-20241120%E4%BA%86%E8%A7%A3"><span class="nav-number">2.</span> <span class="nav-text">makefiel 20241120了解</span></a></li></ol>
     </div>
 </div>
 
